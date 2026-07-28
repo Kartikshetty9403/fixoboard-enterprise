@@ -1,0 +1,60 @@
+{
+  "shared": {
+    "breadcrumb": {
+      "home": "Inicio",
+      "applications": "Aplicaciones"
+    },
+    "recommendedProducts": {
+      "sectionLabel": "Productos Recomendados",
+      "headingLine1": "Los Mejores Tableros para"
+    }
+  },
+  "kitchen": {
+    "breadcrumbCurrent": "Cocina",
+    "sectionLabel": "Cocina Modular y Almacenamiento",
+    "headingLine1": "Cocina",
+    "headingLine2": "de Excelencia.",
+    "description": "Tableros de grado industrial diseñados para resistir la humedad, el calor y el uso de alta frecuencia típico de los sistemas modernos de cocinas modulares.",
+    "pills": {
+      "moistureResistant": "Resistente a la Humedad",
+      "heatTolerant": "Tolerante al Calor",
+      "hygienicSurface": "Superficie Higiénica",
+      "antiBacterial": "Antibacteriano"
+    },
+    "featuresSection": {
+      "sectionLabel": "Diseñado para Cocinas",
+      "headingLine1": "Diseñado para",
+      "headingLine2": "Condiciones Exigentes.",
+      "cards": [
+        {
+          "key": "moisture",
+          "title": "Resistencia a la Humedad",
+          "desc": "Impermeable al vapor y a la exposición al agua cerca de fregaderos y electrodomésticos."
+        },
+        {
+          "key": "hygiene",
+          "title": "Acabado Higiénico",
+          "desc": "Superficie antibacteriana que previene el crecimiento de hongos en gabinetes húmedos."
+        },
+        {
+          "key": "heat",
+          "title": "Tolerancia al Calor",
+          "desc": "Estable a temperaturas ambientales de cocina cerca de hornos y estufas."
+        }
+      ]
+    },
+    "recommendedHeadingLine2": "Tu Cocina.",
+    "swatchSection": {
+      "sectionLabel": "Opciones Visuales de Acabado",
+      "title": "Paleta de Acabados",
+      "description": "Para Prelaminate Ply y acabados de fábrica, elige entre nuestras paletas de alto brillo y mate.",
+      "ctaLabel": "Solicitar Catálogo de Muestras",
+      "swatches": [
+        { "key": "pureWhite", "name": "Blanco Puro", "color": "#FFFFFF" },
+        { "key": "sleekGrey", "name": "Gris Elegante", "color": "#94A3B8" },
+        { "key": "modernOak", "name": "Roble Moderno", "color": "#B5A08A" },
+        { "key": "ebonyMatt", "name": "Ébano Mate", "color": "#1E293B" }
+      ]
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "shared": {
+    "breadcrumb": {
+      "home": "Accueil",
+      "applications": "Applications"
+    },
+    "recommendedProducts": {
+      "sectionLabel": "Produits Recommandés",
+      "headingLine1": "Les Meilleurs Panneaux pour"
+    }
+  },
+  "kitchen": {
+    "breadcrumbCurrent": "Cuisine",
+    "sectionLabel": "Cuisine Modulaire et Rangement",
+    "headingLine1": "Cuisine",
+    "headingLine2": "d'Excellence.",
+    "description": "Panneaux de qualité industrielle conçus pour résister à l'humidité, à la chaleur et à un usage fréquent typique des systèmes de cuisines modulaires modernes.",
+    "pills": {
+      "moistureResistant": "Résistant à l'Humidité",
+      "heatTolerant": "Résistant à la Chaleur",
+      "hygienicSurface": "Surface Hygiénique",
+      "antiBacterial": "Antibactérien"
+    },
+    "featuresSection": {
+      "sectionLabel": "Conçu pour les Cuisines",
+      "headingLine1": "Conçu pour des",
+      "headingLine2": "Conditions Difficiles.",
+      "cards": [
+        {
+          "key": "moisture",
+          "title": "Résistance à l'Humidité",
+          "desc": "Imperméable à la vapeur et à l'exposition à l'eau près des éviers et des appareils."
+        },
+        {
+          "key": "hygiene",
+          "title": "Finition Hygiénique",
+          "desc": "Surface antibactérienne qui empêche le développement de moisissures dans les meubles humides."
+        },
+        {
+          "key": "heat",
+          "title": "Tolérance à la Chaleur",
+          "desc": "Stable aux températures ambiantes de la cuisine près des fours et des plaques de cuisson."
+        }
+      ]
+    },
+    "recommendedHeadingLine2": "Votre Cuisine.",
+    "swatchSection": {
+      "sectionLabel": "Options de Teintes Visuelles",
+      "title": "Palette de Finitions",
+      "description": "Pour le Prelaminate Ply et les finitions d'usine, choisissez parmi nos palettes brillantes et mates.",
+      "ctaLabel": "Demander le Catalogue d'Échantillons",
+      "swatches": [
+        { "key": "pureWhite", "name": "Blanc Pur", "color": "#FFFFFF" },
+        { "key": "sleekGrey", "name": "Gris Élégant", "color": "#94A3B8" },
+        { "key": "modernOak", "name": "Chêne Moderne", "color": "#B5A08A" },
+        { "key": "ebonyMatt", "name": "Ébène Mat", "color": "#1E293B" }
+      ]
+    }
+  }
+}

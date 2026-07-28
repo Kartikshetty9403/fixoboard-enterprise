@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import { products } from "../../../data/products";
 import ProductCard from "../../../components/product/ProductCard";
 import {
@@ -16,17 +17,26 @@ import {
 const MotionDiv = motion.div as any;
 
 const KitchenApplicationPage: React.FC = () => {
+  const { t } = useTranslation("applications");
+
+  const featureCards = t("kitchen.featuresSection.cards", {
+    returnObjects: true,
+  }) as { key: string; title: string; desc: string }[];
+
+  const featureIcons: Record<string, React.ReactNode> = {
+    moisture: <Droplets size={24} className="text-brand-blue" />,
+    hygiene: <ShieldCheck size={24} className="text-brand-blue" />,
+    heat: <ThermometerSun size={24} className="text-brand-blue" />,
+  };
+
   const recommendedSlugs = ["pvc-wpc-ply", "prelaminate-ply"];
   const recommendedProducts = products.filter((p) =>
     recommendedSlugs.includes(p.slug),
   );
 
-  const swatches = [
-    { name: "Pure White", color: "#FFFFFF" },
-    { name: "Sleek Grey", color: "#94A3B8" },
-    { name: "Modern Oak", color: "#B5A08A" },
-    { name: "Ebony Matt", color: "#1E293B" },
-  ];
+  const swatches = t("kitchen.swatchSection.swatches", {
+    returnObjects: true,
+  }) as { key: string; name: string; color: string }[];
 
   return (
     <div className="min-h-screen">
@@ -47,50 +57,51 @@ const KitchenApplicationPage: React.FC = () => {
           >
             <div className="flex items-center justify-center gap-2 text-slate-400 text-xs mb-6">
               <Link to="/" className="hover:text-white transition-colors">
-                Home
+                {t("shared.breadcrumb.home")}
               </Link>
               <ChevronRight size={12} />
               <Link
                 to="/applications"
                 className="hover:text-white transition-colors"
               >
-                Applications
+                {t("shared.breadcrumb.applications")}
               </Link>
               <ChevronRight size={12} />
-              <span className="text-white">Kitchen</span>
+              <span className="text-white">
+                {t("kitchen.breadcrumbCurrent")}
+              </span>
             </div>
 
             <div className="flex items-center justify-center gap-2 mb-6">
               <div className="w-6 h-0.5 bg-brand-red" />
               <span className="text-brand-red text-xs font-semibold uppercase tracking-[0.25em]">
-                Modular Kitchen & Storage
+                {t("kitchen.sectionLabel")}
               </span>
             </div>
 
             <h1 className="font-display text-5xl md:text-6xl font-black text-white leading-tight mb-2">
-              Kitchen
+              {t("kitchen.headingLine1")}
             </h1>
             <h1 className="font-display text-5xl md:text-6xl font-black text-brand-red leading-tight mb-6">
-              Excellence.
+              {t("kitchen.headingLine2")}
             </h1>
 
             <p className="text-slate-300 text-lg max-w-2xl leading-relaxed mb-10 mx-auto">
-              Industrial grade boards designed to withstand moisture, heat, and
-              high-frequency usage typical in modern modular kitchen systems.
+              {t("kitchen.description")}
             </p>
 
             <div className="flex flex-wrap gap-3 justify-center">
-              {[
-                "Moisture Resistant",
-                "Heat Tolerant",
-                "Hygienic Surface",
-                "Anti-Bacterial",
-              ].map((pill) => (
+              {Object.entries(
+                t("kitchen.pills", { returnObjects: true }) as Record<
+                  string,
+                  string
+                >,
+              ).map(([key, label]) => (
                 <span
-                  key={pill}
+                  key={key}
                   className="px-4 py-2 rounded-full text-[11px] font-semibold uppercase tracking-wider border bg-white/10 text-white border-white/20"
                 >
-                  {pill}
+                  {label}
                 </span>
               ))}
             </div>
@@ -111,38 +122,22 @@ const KitchenApplicationPage: React.FC = () => {
             <div className="flex items-center justify-center gap-2 mb-6">
               <div className="w-6 h-0.5 bg-brand-blue" />
               <span className="text-brand-blue text-xs font-semibold uppercase tracking-[0.25em]">
-                Built for Kitchens
+                {t("kitchen.featuresSection.sectionLabel")}
               </span>
               <div className="w-6 h-0.5 bg-brand-blue" />
             </div>
             <h2 className="font-display text-3xl md:text-4xl font-black text-slate-900 leading-tight mb-2">
-              Engineered for
+              {t("kitchen.featuresSection.headingLine1")}
             </h2>
             <h2 className="font-display text-3xl md:text-4xl font-black text-brand-red leading-tight">
-              Harsh Conditions.
+              {t("kitchen.featuresSection.headingLine2")}
             </h2>
           </MotionDiv>
 
           <div className="grid lg:grid-cols-3 gap-8">
-            {[
-              {
-                icon: <Droplets size={24} className="text-brand-blue" />,
-                title: "Moisture Resistance",
-                desc: "Impervious to steam and water exposure near sinks and appliances.",
-              },
-              {
-                icon: <ShieldCheck size={24} className="text-brand-blue" />,
-                title: "Hygienic Finish",
-                desc: "Anti-bacterial surface that prevents fungal growth in humid cabinets.",
-              },
-              {
-                icon: <ThermometerSun size={24} className="text-brand-blue" />,
-                title: "Heat Tolerance",
-                desc: "Stable under ambient kitchen temperatures near ovens and hobs.",
-              },
-            ].map((card, idx) => (
+            {featureCards.map((card, idx) => (
               <MotionDiv
-                key={idx}
+                key={card.key}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -150,7 +145,7 @@ const KitchenApplicationPage: React.FC = () => {
                 className="p-8 bg-slate-50 rounded-2xl border border-slate-100 hover:shadow-lg transition-all duration-300 group"
               >
                 <div className="w-12 h-12 bg-brand-blue/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-brand-blue/20 transition-colors">
-                  {card.icon}
+                  {featureIcons[card.key]}
                 </div>
                 <h3 className="font-display text-xl font-black text-slate-900 mb-3">
                   {card.title}
@@ -178,14 +173,14 @@ const KitchenApplicationPage: React.FC = () => {
               <div className="flex items-center gap-2 mb-6">
                 <div className="w-6 h-0.5 bg-brand-red" />
                 <span className="text-brand-red text-xs font-semibold uppercase tracking-[0.25em]">
-                  Recommended Products
+                  {t("shared.recommendedProducts.sectionLabel")}
                 </span>
               </div>
               <h2 className="font-display text-3xl md:text-4xl font-black text-slate-900 leading-tight mb-2">
-                Best Boards for
+                {t("shared.recommendedProducts.headingLine1")}
               </h2>
               <h2 className="font-display text-3xl md:text-4xl font-black text-brand-red leading-tight mb-10">
-                Your Kitchen.
+                {t("kitchen.recommendedHeadingLine2")}
               </h2>
               <div className="space-y-6">
                 {recommendedProducts.map((p) => (
@@ -205,20 +200,19 @@ const KitchenApplicationPage: React.FC = () => {
               <div className="flex items-center gap-2 mb-4">
                 <div className="w-6 h-0.5 bg-brand-blue" />
                 <span className="text-brand-blue text-xs font-semibold uppercase tracking-[0.25em]">
-                  Visual Shade Options
+                  {t("kitchen.swatchSection.sectionLabel")}
                 </span>
               </div>
               <h3 className="font-display text-2xl font-black text-slate-900 mb-2">
-                Finish Palette
+                {t("kitchen.swatchSection.title")}
               </h3>
               <p className="text-slate-500 text-sm leading-relaxed mb-8">
-                For Prelaminate Ply and factory finishes, choose from our
-                high-gloss and matt palettes.
+                {t("kitchen.swatchSection.description")}
               </p>
 
               <div className="grid grid-cols-2 gap-5 mb-8">
-                {swatches.map((s, idx) => (
-                  <div key={idx} className="space-y-2">
+                {swatches.map((s) => (
+                  <div key={s.key} className="space-y-2">
                     <div
                       className="w-full h-20 rounded-xl border border-slate-200"
                       style={{ backgroundColor: s.color }}
@@ -230,12 +224,11 @@ const KitchenApplicationPage: React.FC = () => {
                 ))}
               </div>
 
-              {/* Secondary CTA button — dark bg, hovers to brand-red */}
               <Link
                 to="/contact"
                 className="inline-flex items-center gap-2 bg-brand-dark hover:bg-brand-red text-white px-6 py-3 rounded-xl text-sm font-bold uppercase tracking-wider transition-all duration-200 shadow-lg w-full justify-center"
               >
-                Request Swatch Catalog <ArrowRight size={15} />
+                {t("kitchen.swatchSection.ctaLabel")} <ArrowRight size={15} />
               </Link>
             </MotionDiv>
           </div>

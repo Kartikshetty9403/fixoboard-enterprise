@@ -1,0 +1,60 @@
+{
+  "shared": {
+    "breadcrumb": {
+      "home": "Home",
+      "applications": "Applications"
+    },
+    "recommendedProducts": {
+      "sectionLabel": "Recommended Products",
+      "headingLine1": "Best Boards for"
+    }
+  },
+  "kitchen": {
+    "breadcrumbCurrent": "Kitchen",
+    "sectionLabel": "Modular Kitchen & Storage",
+    "headingLine1": "Kitchen",
+    "headingLine2": "Excellence.",
+    "description": "Industrial grade boards designed to withstand moisture, heat, and high-frequency usage typical in modern modular kitchen systems.",
+    "pills": {
+      "moistureResistant": "Moisture Resistant",
+      "heatTolerant": "Heat Tolerant",
+      "hygienicSurface": "Hygienic Surface",
+      "antiBacterial": "Anti-Bacterial"
+    },
+    "featuresSection": {
+      "sectionLabel": "Built for Kitchens",
+      "headingLine1": "Engineered for",
+      "headingLine2": "Harsh Conditions.",
+      "cards": [
+        {
+          "key": "moisture",
+          "title": "Moisture Resistance",
+          "desc": "Impervious to steam and water exposure near sinks and appliances."
+        },
+        {
+          "key": "hygiene",
+          "title": "Hygienic Finish",
+          "desc": "Anti-bacterial surface that prevents fungal growth in humid cabinets."
+        },
+        {
+          "key": "heat",
+          "title": "Heat Tolerance",
+          "desc": "Stable under ambient kitchen temperatures near ovens and hobs."
+        }
+      ]
+    },
+    "recommendedHeadingLine2": "Your Kitchen.",
+    "swatchSection": {
+      "sectionLabel": "Visual Shade Options",
+      "title": "Finish Palette",
+      "description": "For Prelaminate Ply and factory finishes, choose from our high-gloss and matt palettes.",
+      "ctaLabel": "Request Swatch Catalog",
+      "swatches": [
+        { "key": "pureWhite", "name": "Pure White", "color": "#FFFFFF" },
+        { "key": "sleekGrey", "name": "Sleek Grey", "color": "#94A3B8" },
+        { "key": "modernOak", "name": "Modern Oak", "color": "#B5A08A" },
+        { "key": "ebonyMatt", "name": "Ebony Matt", "color": "#1E293B" }
+      ]
+    }
+  }
+}
