@@ -56,5 +56,62 @@
         { "key": "ebonyMatt", "name": "Ebony Matt", "color": "#1E293B" }
       ]
     }
+  },
+  "doors": {
+    "breadcrumbCurrent": "Doors",
+    "sectionLabel": "Residential & Commercial Doors",
+    "headingLine1": "Entrance",
+    "headingLine2": "Excellence.",
+    "description": "Why settle for wooden doors that rot and warp? WPC doors offer lifetime durability with zero maintenance.",
+    "pills": {
+      "termiteProof": "100% Termite Proof",
+      "moistureGuard": "Moisture Guard",
+      "noWarping": "No Warping",
+      "zeroMaintenance": "Zero Maintenance"
+    },
+    "benefitsSection": {
+      "sectionLabel": "Why WPC Doors",
+      "headingLine1": "Total Protection",
+      "headingLine2": "For Your Entries.",
+      "benefits": [
+        {
+          "key": "termite",
+          "title": "100% Termite Proof",
+          "desc": "Solid WPC material is naturally repellent to all wood-eating pests."
+        },
+        {
+          "key": "moisture",
+          "title": "Lifetime Moisture Guard",
+          "desc": "Ideal for bathroom doors where water exposure is constant."
+        },
+        {
+          "key": "warping",
+          "title": "No Warping or Cracking",
+          "desc": "Unlike natural wood, WPC remains dimensionally stable in all seasons."
+        }
+      ]
+    },
+    "designSection": {
+      "sectionLabel": "Design Possibilities",
+      "headingLine1": "From Minimalist",
+      "headingLine2": "To Ornate.",
+      "cards": [
+        {
+          "key": "plain",
+          "title": "Plain WPC",
+          "desc": "Sleek, modern, and ready for lamination or paint."
+        },
+        {
+          "key": "cnc",
+          "title": "CNC Designed",
+          "desc": "Deep routing for classical or abstract patterns."
+        },
+        {
+          "key": "decorative",
+          "title": "Decorative Finishes",
+          "desc": "Industrial foil bonding for wood-like texture."
+        }
+      ]
+    }
   }
 }

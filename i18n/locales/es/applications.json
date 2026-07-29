@@ -56,5 +56,62 @@
         { "key": "ebonyMatt", "name": "Ébano Mate", "color": "#1E293B" }
       ]
     }
+  },
+  "doors": {
+    "breadcrumbCurrent": "Puertas",
+    "sectionLabel": "Puertas Residenciales y Comerciales",
+    "headingLine1": "Entradas",
+    "headingLine2": "de Excelencia.",
+    "description": "¿Por qué conformarse con puertas de madera que se pudren y deforman? Las puertas WPC ofrecen durabilidad de por vida sin mantenimiento.",
+    "pills": {
+      "termiteProof": "100% a Prueba de Termitas",
+      "moistureGuard": "Protección contra Humedad",
+      "noWarping": "Sin Deformación",
+      "zeroMaintenance": "Sin Mantenimiento"
+    },
+    "benefitsSection": {
+      "sectionLabel": "Por Qué Puertas WPC",
+      "headingLine1": "Protección Total",
+      "headingLine2": "Para Tus Entradas.",
+      "benefits": [
+        {
+          "key": "termite",
+          "title": "100% a Prueba de Termitas",
+          "desc": "El material WPC sólido es naturalmente repelente a todas las plagas que se alimentan de madera."
+        },
+        {
+          "key": "moisture",
+          "title": "Protección Permanente contra Humedad",
+          "desc": "Ideal para puertas de baño donde la exposición al agua es constante."
+        },
+        {
+          "key": "warping",
+          "title": "Sin Deformación ni Grietas",
+          "desc": "A diferencia de la madera natural, el WPC permanece dimensionalmente estable en todas las estaciones."
+        }
+      ]
+    },
+    "designSection": {
+      "sectionLabel": "Posibilidades de Diseño",
+      "headingLine1": "De Minimalista",
+      "headingLine2": "A Ornamentado.",
+      "cards": [
+        {
+          "key": "plain",
+          "title": "WPC Liso",
+          "desc": "Elegante, moderno y listo para laminar o pintar."
+        },
+        {
+          "key": "cnc",
+          "title": "Diseño CNC",
+          "desc": "Fresado profundo para patrones clásicos o abstractos."
+        },
+        {
+          "key": "decorative",
+          "title": "Acabados Decorativos",
+          "desc": "Laminado industrial para textura similar a la madera."
+        }
+      ]
+    }
   }
 }

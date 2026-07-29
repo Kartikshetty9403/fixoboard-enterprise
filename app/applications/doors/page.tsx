@@ -2,6 +2,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
 import { products } from "../../../data/products";
+import { useTranslation } from "react-i18next";
 import {
   ShieldCheck,
   DoorOpen,
@@ -13,6 +14,22 @@ import {
 const MotionDiv = motion.div as any;
 
 const DoorsApplicationPage: React.FC = () => {
+  const { t } = useTranslation("applications");
+
+  const benefits = t("doors.benefitsSection.benefits", {
+    returnObjects: true,
+  }) as { key: string; title: string; desc: string }[];
+
+  const designCards = t("doors.designSection.cards", {
+    returnObjects: true,
+  }) as { key: string; title: string; desc: string }[];
+
+  const designIcons: Record<string, React.ReactNode> = {
+    plain: <DoorOpen size={24} className="text-brand-blue" />,
+    cnc: <Palette size={24} className="text-brand-blue" />,
+    decorative: <ShieldCheck size={24} className="text-brand-blue" />,
+  };
+
   return (
     <div className="min-h-screen">
       {/* SECTION 1: HERO */}
@@ -32,50 +49,49 @@ const DoorsApplicationPage: React.FC = () => {
           >
             <div className="flex items-center justify-center gap-2 text-slate-400 text-xs mb-6">
               <Link to="/" className="hover:text-white transition-colors">
-                Home
+                {t("shared.breadcrumb.home")}
               </Link>
               <ChevronRight size={12} />
               <Link
                 to="/applications"
                 className="hover:text-white transition-colors"
               >
-                Applications
+                {t("shared.breadcrumb.applications")}
               </Link>
               <ChevronRight size={12} />
-              <span className="text-white">Doors</span>
+              <span className="text-white">{t("doors.breadcrumbCurrent")}</span>
             </div>
 
             <div className="flex items-center justify-center gap-2 mb-6">
               <div className="w-6 h-0.5 bg-brand-red" />
               <span className="text-brand-red text-xs font-semibold uppercase tracking-[0.25em]">
-                Residential & Commercial Doors
+                {t("doors.sectionLabel")}
               </span>
             </div>
 
             <h1 className="font-display text-5xl md:text-6xl font-black text-white leading-tight mb-2">
-              Entrance
+              {t("doors.headingLine1")}
             </h1>
             <h1 className="font-display text-5xl md:text-6xl font-black text-brand-red leading-tight mb-6">
-              Excellence.
+              {t("doors.headingLine2")}
             </h1>
 
             <p className="text-slate-300 text-lg max-w-2xl leading-relaxed mb-10 mx-auto">
-              Why settle for wooden doors that rot and warp? WPC doors offer
-              lifetime durability with zero maintenance.
+              {t("doors.description")}
             </p>
 
             <div className="flex flex-wrap gap-3 justify-center">
-              {[
-                "100% Termite Proof",
-                "Moisture Guard",
-                "No Warping",
-                "Zero Maintenance",
-              ].map((pill) => (
+              {Object.entries(
+                t("doors.pills", { returnObjects: true }) as Record<
+                  string,
+                  string
+                >,
+              ).map(([key, label]) => (
                 <span
-                  key={pill}
+                  key={key}
                   className="px-4 py-2 rounded-full text-[11px] font-semibold uppercase tracking-wider border bg-white/10 text-white border-white/20"
                 >
-                  {pill}
+                  {label}
                 </span>
               ))}
             </div>
@@ -96,34 +112,21 @@ const DoorsApplicationPage: React.FC = () => {
               <div className="flex items-center gap-2 mb-6">
                 <div className="w-6 h-0.5 bg-brand-blue" />
                 <span className="text-brand-blue text-xs font-semibold uppercase tracking-[0.25em]">
-                  Why WPC Doors
+                  {t("doors.benefitsSection.sectionLabel")}
                 </span>
               </div>
 
               <h2 className="font-display text-3xl md:text-4xl font-black text-slate-900 leading-tight mb-2">
-                Total Protection
+                {t("doors.benefitsSection.headingLine1")}
               </h2>
               <h2 className="font-display text-3xl md:text-4xl font-black text-brand-red leading-tight mb-10">
-                For Your Entries.
+                {t("doors.benefitsSection.headingLine2")}
               </h2>
 
               <div className="space-y-4">
-                {[
-                  {
-                    title: "100% Termite Proof",
-                    desc: "Solid WPC material is naturally repellent to all wood-eating pests.",
-                  },
-                  {
-                    title: "Lifetime Moisture Guard",
-                    desc: "Ideal for bathroom doors where water exposure is constant.",
-                  },
-                  {
-                    title: "No Warping or Cracking",
-                    desc: "Unlike natural wood, WPC remains dimensionally stable in all seasons.",
-                  },
-                ].map((benefit, idx) => (
+                {benefits.map((benefit, idx) => (
                   <MotionDiv
-                    key={idx}
+                    key={benefit.key}
                     initial={{ opacity: 0, x: -10 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true }}
@@ -187,38 +190,22 @@ const DoorsApplicationPage: React.FC = () => {
             <div className="flex items-center justify-center gap-2 mb-6">
               <div className="w-6 h-0.5 bg-brand-blue" />
               <span className="text-brand-blue text-xs font-semibold uppercase tracking-[0.25em]">
-                Design Possibilities
+                {t("doors.designSection.sectionLabel")}
               </span>
               <div className="w-6 h-0.5 bg-brand-blue" />
             </div>
             <h2 className="font-display text-3xl md:text-4xl font-black text-slate-900 leading-tight mb-2">
-              From Minimalist
+              {t("doors.designSection.headingLine1")}
             </h2>
             <h2 className="font-display text-3xl md:text-4xl font-black text-brand-red leading-tight">
-              To Ornate.
+              {t("doors.designSection.headingLine2")}
             </h2>
           </MotionDiv>
 
           <div className="grid md:grid-cols-3 gap-8">
-            {[
-              {
-                icon: <DoorOpen size={24} className="text-brand-blue" />,
-                title: "Plain WPC",
-                desc: "Sleek, modern, and ready for lamination or paint.",
-              },
-              {
-                icon: <Palette size={24} className="text-brand-blue" />,
-                title: "CNC Designed",
-                desc: "Deep routing for classical or abstract patterns.",
-              },
-              {
-                icon: <ShieldCheck size={24} className="text-brand-blue" />,
-                title: "Decorative Finishes",
-                desc: "Industrial foil bonding for wood-like texture.",
-              },
-            ].map((card, idx) => (
+            {designCards.map((card, idx) => (
               <MotionDiv
-                key={idx}
+                key={card.key}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -226,7 +213,7 @@ const DoorsApplicationPage: React.FC = () => {
                 className="bg-white p-8 rounded-2xl border border-slate-100 hover:shadow-lg transition-all duration-300 group"
               >
                 <div className="w-12 h-12 bg-brand-blue/10 rounded-xl flex items-center justify-center mb-6 group-hover:bg-brand-blue/20 transition-colors">
-                  {card.icon}
+                  {designIcons[card.key]}
                 </div>
                 <h3 className="font-display text-xl font-black text-slate-900 mb-3">
                   {card.title}

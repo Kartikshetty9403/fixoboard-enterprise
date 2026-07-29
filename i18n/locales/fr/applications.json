@@ -56,5 +56,62 @@
         { "key": "ebonyMatt", "name": "Ébène Mat", "color": "#1E293B" }
       ]
     }
+  },
+  "doors": {
+    "breadcrumbCurrent": "Portes",
+    "sectionLabel": "Portes Résidentielles et Commerciales",
+    "headingLine1": "Entrées",
+    "headingLine2": "d'Excellence.",
+    "description": "Pourquoi se contenter de portes en bois qui pourrissent et se déforment ? Les portes WPC offrent une durabilité à vie sans entretien.",
+    "pills": {
+      "termiteProof": "100% Anti-Termites",
+      "moistureGuard": "Protection contre l'Humidité",
+      "noWarping": "Sans Déformation",
+      "zeroMaintenance": "Sans Entretien"
+    },
+    "benefitsSection": {
+      "sectionLabel": "Pourquoi les Portes WPC",
+      "headingLine1": "Protection Totale",
+      "headingLine2": "Pour Vos Entrées.",
+      "benefits": [
+        {
+          "key": "termite",
+          "title": "100% Anti-Termites",
+          "desc": "Le matériau WPC solide repousse naturellement tous les nuisibles xylophages."
+        },
+        {
+          "key": "moisture",
+          "title": "Protection Permanente contre l'Humidité",
+          "desc": "Idéal pour les portes de salle de bain où l'exposition à l'eau est constante."
+        },
+        {
+          "key": "warping",
+          "title": "Sans Déformation ni Fissures",
+          "desc": "Contrairement au bois naturel, le WPC reste dimensionnellement stable en toute saison."
+        }
+      ]
+    },
+    "designSection": {
+      "sectionLabel": "Possibilités de Design",
+      "headingLine1": "Du Minimaliste",
+      "headingLine2": "À l'Ornemental.",
+      "cards": [
+        {
+          "key": "plain",
+          "title": "WPC Uni",
+          "desc": "Élégant, moderne et prêt pour le laminage ou la peinture."
+        },
+        {
+          "key": "cnc",
+          "title": "Conception CNC",
+          "desc": "Fraisage profond pour motifs classiques ou abstraits."
+        },
+        {
+          "key": "decorative",
+          "title": "Finitions Décoratives",
+          "desc": "Placage industriel pour une texture imitation bois."
+        }
+      ]
+    }
   }
 }
