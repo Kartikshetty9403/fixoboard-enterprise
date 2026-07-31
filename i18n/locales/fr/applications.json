@@ -175,5 +175,57 @@
         }
       ]
     }
+  },
+  "office": {
+    "breadcrumbCurrent": "Bureau",
+    "sectionLabel": "Espaces de Travail Professionnels",
+    "headingLine1": "Postes de",
+    "headingLine2": "Travail de Bureau.",
+    "description": "Cloisons modulaires et postes de travail conçus pour la performance acoustique et la durabilité à long terme.",
+    "pills": {
+      "quickInstall": "Installation Rapide",
+      "noiseReduction": "Réduction du Bruit",
+      "leadFree": "Sans Plomb",
+      "zeroMaintenance": "Sans Entretien"
+    },
+    "cornerstoneSection": {
+      "sectionLabel": "Norme d'Entreprise",
+      "headingLine1": "Norme d'Entreprise",
+      "headingLine2": "Moderne.",
+      "intro": "Les produits Fixoboard sont de plus en plus spécifiés pour les aménagements d'entreprise en raison de leur faible entretien et de leur grande stabilité dimensionnelle.",
+      "miniCards": [
+        {
+          "key": "quickInstall",
+          "title": "Installation Rapide",
+          "desc": "Fraisage et découpe faciles pour les composants modulaires."
+        },
+        {
+          "key": "noiseReduction",
+          "title": "Réduction du Bruit",
+          "desc": "Le matériau composite dense offre une meilleure acoustique que le MDF fin."
+        }
+      ]
+    },
+    "advantagesSection": {
+      "sectionLabel": "Avantages Clés",
+      "headingLine1": "Pourquoi les Architectes",
+      "headingLine2": "Choisissent Fixoboard.",
+      "items": [
+        { "key": "maintenance", "text": "Aucun entretien requis." },
+        { "key": "wear", "text": "Haute résistance à l'usure quotidienne." },
+        {
+          "key": "cabling",
+          "text": "Compatible avec le câblage et le fraisage avancés."
+        },
+        {
+          "key": "leadFree",
+          "text": "Sans plomb pour un environnement de travail sain."
+        }
+      ]
+    },
+    "suggestedSection": {
+      "sectionLabel": "Matériaux Suggérés",
+      "headingLine2": "Votre Bureau."
+    }
   }
 }

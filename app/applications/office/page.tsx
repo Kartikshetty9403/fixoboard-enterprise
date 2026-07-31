@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import { products } from "../../../data/products";
 import ProductCard from "../../../components/product/ProductCard";
 import {
@@ -15,9 +16,24 @@ import {
 const MotionDiv = motion.div as any;
 
 const OfficeApplicationPage: React.FC = () => {
+  const { t } = useTranslation("applications");
+
   const officeProducts = products.filter((p) =>
     ["pvc-wpc-ply", "prelaminate-ply"].includes(p.slug),
   );
+
+  const miniCards = t("office.cornerstoneSection.miniCards", {
+    returnObjects: true,
+  }) as { key: string; title: string; desc: string }[];
+
+  const miniCardIcons: Record<string, React.ReactNode> = {
+    quickInstall: <Zap size={20} className="text-brand-blue" />,
+    noiseReduction: <ShieldAlert size={20} className="text-brand-blue" />,
+  };
+
+  const advantages = t("office.advantagesSection.items", {
+    returnObjects: true,
+  }) as { key: string; text: string }[];
 
   return (
     <div className="min-h-screen">
@@ -38,50 +54,51 @@ const OfficeApplicationPage: React.FC = () => {
           >
             <div className="flex items-center justify-center gap-2 text-slate-400 text-xs mb-6">
               <Link to="/" className="hover:text-white transition-colors">
-                Home
+                {t("shared.breadcrumb.home")}
               </Link>
               <ChevronRight size={12} />
               <Link
                 to="/applications"
                 className="hover:text-white transition-colors"
               >
-                Applications
+                {t("shared.breadcrumb.applications")}
               </Link>
               <ChevronRight size={12} />
-              <span className="text-white">Office</span>
+              <span className="text-white">
+                {t("office.breadcrumbCurrent")}
+              </span>
             </div>
 
             <div className="flex items-center justify-center gap-2 mb-6">
               <div className="w-6 h-0.5 bg-brand-red" />
               <span className="text-brand-red text-xs font-semibold uppercase tracking-[0.25em]">
-                Professional Workspaces
+                {t("office.sectionLabel")}
               </span>
             </div>
 
             <h1 className="font-display text-5xl md:text-6xl font-black text-white leading-tight mb-2">
-              Office
+              {t("office.headingLine1")}
             </h1>
             <h1 className="font-display text-5xl md:text-6xl font-black text-brand-red leading-tight mb-6">
-              Workstations.
+              {t("office.headingLine2")}
             </h1>
 
             <p className="text-slate-300 text-lg max-w-2xl leading-relaxed mb-10 mx-auto">
-              Modular partitions and workstations designed for acoustic
-              performance and long-term durability.
+              {t("office.description")}
             </p>
 
             <div className="flex flex-wrap gap-3 justify-center">
-              {[
-                "Quick Install",
-                "Noise Reduction",
-                "Lead-Free",
-                "Zero Maintenance",
-              ].map((pill) => (
+              {Object.entries(
+                t("office.pills", { returnObjects: true }) as Record<
+                  string,
+                  string
+                >,
+              ).map(([key, label]) => (
                 <span
-                  key={pill}
+                  key={key}
                   className="px-4 py-2 rounded-full text-[11px] font-semibold uppercase tracking-wider border bg-white/10 text-white border-white/20"
                 >
-                  {pill}
+                  {label}
                 </span>
               ))}
             </div>
@@ -103,38 +120,25 @@ const OfficeApplicationPage: React.FC = () => {
               <div className="flex items-center gap-2 mb-6">
                 <div className="w-6 h-0.5 bg-brand-blue" />
                 <span className="text-brand-blue text-xs font-semibold uppercase tracking-[0.25em]">
-                  Corporate Standard
+                  {t("office.cornerstoneSection.sectionLabel")}
                 </span>
               </div>
 
               <h2 className="font-display text-3xl md:text-4xl font-black text-slate-900 leading-tight mb-2">
-                Modern Corporate
+                {t("office.cornerstoneSection.headingLine1")}
               </h2>
               <h2 className="font-display text-3xl md:text-4xl font-black text-brand-red leading-tight mb-6">
-                Standard.
+                {t("office.cornerstoneSection.headingLine2")}
               </h2>
 
               <p className="text-slate-500 text-sm leading-relaxed mb-10">
-                Fixoboard products are increasingly specified for corporate
-                fit-outs due to their low maintenance and high dimensional
-                stability.
+                {t("office.cornerstoneSection.intro")}
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {[
-                  {
-                    icon: <Zap size={20} className="text-brand-blue" />,
-                    title: "Quick Install",
-                    desc: "Easy routing and cutting for modular components.",
-                  },
-                  {
-                    icon: <ShieldAlert size={20} className="text-brand-blue" />,
-                    title: "Noise Reduction",
-                    desc: "Dense composite material provides better acoustics than thin MDF.",
-                  },
-                ].map((item, idx) => (
+                {miniCards.map((item, idx) => (
                   <MotionDiv
-                    key={idx}
+                    key={item.key}
                     initial={{ opacity: 0, y: 10 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
@@ -142,7 +146,7 @@ const OfficeApplicationPage: React.FC = () => {
                     className="p-6 bg-slate-50 rounded-2xl border border-slate-100"
                   >
                     <div className="w-10 h-10 bg-brand-blue/10 rounded-xl flex items-center justify-center mb-4">
-                      {item.icon}
+                      {miniCardIcons[item.key]}
                     </div>
                     <h4 className="font-bold text-slate-900 text-sm mb-2">
                       {item.title}
@@ -165,26 +169,21 @@ const OfficeApplicationPage: React.FC = () => {
               <div className="flex items-center gap-2 mb-6">
                 <div className="w-6 h-0.5 bg-brand-red" />
                 <span className="text-brand-red text-xs font-semibold uppercase tracking-[0.25em]">
-                  Key Advantages
+                  {t("office.advantagesSection.sectionLabel")}
                 </span>
               </div>
 
               <h2 className="font-display text-3xl md:text-4xl font-black text-slate-900 leading-tight mb-2">
-                Why Architects
+                {t("office.advantagesSection.headingLine1")}
               </h2>
               <h2 className="font-display text-3xl md:text-4xl font-black text-brand-red leading-tight mb-8">
-                Choose Fixoboard.
+                {t("office.advantagesSection.headingLine2")}
               </h2>
 
               <div className="space-y-4">
-                {[
-                  "Zero maintenance requirements.",
-                  "High resistance to daily wear and tear.",
-                  "Compatible with advanced cabling and routing.",
-                  "Lead-free for a healthy work environment.",
-                ].map((adv, idx) => (
+                {advantages.map((adv, idx) => (
                   <MotionDiv
-                    key={idx}
+                    key={adv.key}
                     initial={{ opacity: 0, x: 10 }}
                     whileInView={{ opacity: 1, x: 0 }}
                     viewport={{ once: true }}
@@ -196,7 +195,7 @@ const OfficeApplicationPage: React.FC = () => {
                       className="text-brand-blue shrink-0 mt-0.5"
                     />
                     <span className="text-slate-700 text-sm leading-relaxed">
-                      {adv}
+                      {adv.text}
                     </span>
                   </MotionDiv>
                 ))}
@@ -219,15 +218,15 @@ const OfficeApplicationPage: React.FC = () => {
             <div className="flex items-center justify-center gap-2 mb-6">
               <div className="w-6 h-0.5 bg-brand-blue" />
               <span className="text-brand-blue text-xs font-semibold uppercase tracking-[0.25em]">
-                Suggested Materials
+                {t("office.suggestedSection.sectionLabel")}
               </span>
               <div className="w-6 h-0.5 bg-brand-blue" />
             </div>
             <h2 className="font-display text-3xl md:text-4xl font-black text-slate-900 leading-tight mb-2">
-              Best Boards for
+              {t("shared.recommendedProducts.headingLine1")}
             </h2>
             <h2 className="font-display text-3xl md:text-4xl font-black text-brand-red leading-tight">
-              Your Office.
+              {t("office.suggestedSection.headingLine2")}
             </h2>
           </MotionDiv>
 

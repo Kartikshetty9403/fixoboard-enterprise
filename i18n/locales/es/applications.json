@@ -175,5 +175,57 @@
         }
       ]
     }
+  },
+  "office": {
+    "breadcrumbCurrent": "Oficina",
+    "sectionLabel": "Espacios de Trabajo Profesionales",
+    "headingLine1": "Estaciones de",
+    "headingLine2": "Trabajo de Oficina.",
+    "description": "Particiones modulares y estaciones de trabajo diseñadas para rendimiento acústico y durabilidad a largo plazo.",
+    "pills": {
+      "quickInstall": "Instalación Rápida",
+      "noiseReduction": "Reducción de Ruido",
+      "leadFree": "Libre de Plomo",
+      "zeroMaintenance": "Sin Mantenimiento"
+    },
+    "cornerstoneSection": {
+      "sectionLabel": "Estándar Corporativo",
+      "headingLine1": "Estándar Corporativo",
+      "headingLine2": "Moderno.",
+      "intro": "Los productos Fixoboard se especifican cada vez más en acondicionamientos corporativos por su bajo mantenimiento y alta estabilidad dimensional.",
+      "miniCards": [
+        {
+          "key": "quickInstall",
+          "title": "Instalación Rápida",
+          "desc": "Fresado y corte sencillos para componentes modulares."
+        },
+        {
+          "key": "noiseReduction",
+          "title": "Reducción de Ruido",
+          "desc": "El material compuesto denso ofrece mejor acústica que el MDF delgado."
+        }
+      ]
+    },
+    "advantagesSection": {
+      "sectionLabel": "Ventajas Clave",
+      "headingLine1": "Por Qué los Arquitectos",
+      "headingLine2": "Eligen Fixoboard.",
+      "items": [
+        { "key": "maintenance", "text": "Cero requisitos de mantenimiento." },
+        { "key": "wear", "text": "Alta resistencia al desgaste diario." },
+        {
+          "key": "cabling",
+          "text": "Compatible con cableado y fresado avanzados."
+        },
+        {
+          "key": "leadFree",
+          "text": "Libre de plomo para un ambiente de trabajo saludable."
+        }
+      ]
+    },
+    "suggestedSection": {
+      "sectionLabel": "Materiales Sugeridos",
+      "headingLine2": "Tu Oficina."
+    }
   }
 }
