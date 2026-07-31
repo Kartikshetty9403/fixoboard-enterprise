@@ -113,5 +113,67 @@
         }
       ]
     }
+  },
+  "wardrobe": {
+    "breadcrumbCurrent": "Armoires",
+    "sectionLabel": "Rangement Résidentiel et Commercial",
+    "headingLine1": "Armoires et",
+    "headingLine2": "Placards.",
+    "description": "Solutions de rangement stables, résistantes au gonflement et esthétiques pour les projets résidentiels et commerciaux à fort trafic.",
+    "pills": {
+      "noSwelling": "Sans Gonflement",
+      "leadFree": "Sans Plomb",
+      "highScrewHolding": "Forte Tenue des Vis",
+      "cleanFinishes": "Finitions Nettes"
+    },
+    "useCasesSection": {
+      "sectionLabel": "Où C'est Utilisé",
+      "headingLine1": "Rangement pour Chaque",
+      "headingLine2": "Espace.",
+      "cards": [
+        {
+          "key": "bedrooms",
+          "title": "Chambres",
+          "desc": "Armoires élégantes et sans entretien qui conservent leur intégrité structurelle à vie."
+        },
+        {
+          "key": "bathrooms",
+          "title": "Salles de Bain",
+          "desc": "Meubles imperméables à l'humidité qui ne gonfleront pas et ne se délamineront pas en conditions humides."
+        },
+        {
+          "key": "hotels",
+          "title": "Hôtels",
+          "desc": "Unités de rangement à haute durabilité conçues pour un usage intensif et un retour sur investissement à long terme."
+        }
+      ]
+    },
+    "whyFixoboardSection": {
+      "sectionLabel": "Pourquoi FixoBoard",
+      "headingLine1": "Conçu pour Durer",
+      "headingLine2": "Toute une Vie.",
+      "checklist": [
+        {
+          "key": "noSwelling",
+          "title": "Sans Gonflement",
+          "desc": "Imperméable à l'humidité ambiante et au contact direct avec l'eau."
+        },
+        {
+          "key": "leadFree",
+          "title": "Sans Plomb",
+          "desc": "Rangement non toxique pour effets personnels et vêtements."
+        },
+        {
+          "key": "screwHolding",
+          "title": "Forte Tenue des Vis",
+          "desc": "Charnières et quincaillerie restent solides après des années d'utilisation."
+        },
+        {
+          "key": "cleanFinishes",
+          "title": "Finitions Nettes",
+          "desc": "Surfaces prélaminées lisses assemblées en usine."
+        }
+      ]
+    }
   }
 }

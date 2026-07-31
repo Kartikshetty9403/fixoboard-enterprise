@@ -113,5 +113,67 @@
         }
       ]
     }
+  },
+  "wardrobe": {
+    "breadcrumbCurrent": "Wardrobe",
+    "sectionLabel": "Living & Commercial Storage",
+    "headingLine1": "Wardrobes &",
+    "headingLine2": "Cabinets.",
+    "description": "Stable, swell-proof, and aesthetic storage solutions for residential and high-traffic commercial projects.",
+    "pills": {
+      "noSwelling": "No Swelling",
+      "leadFree": "Lead-Free",
+      "highScrewHolding": "High Screw Holding",
+      "cleanFinishes": "Clean Finishes"
+    },
+    "useCasesSection": {
+      "sectionLabel": "Where It's Used",
+      "headingLine1": "Storage for Every",
+      "headingLine2": "Space.",
+      "cards": [
+        {
+          "key": "bedrooms",
+          "title": "Bedrooms",
+          "desc": "Sleek, no-maintenance wardrobes that maintain structural integrity for life."
+        },
+        {
+          "key": "bathrooms",
+          "title": "Bathrooms",
+          "desc": "Moisture-proof cabinets that will not swell or delaminate under damp conditions."
+        },
+        {
+          "key": "hotels",
+          "title": "Hotels",
+          "desc": "High-durability storage units designed for heavy use and long-term ROI."
+        }
+      ]
+    },
+    "whyFixoboardSection": {
+      "sectionLabel": "Why FixoBoard",
+      "headingLine1": "Built to Last",
+      "headingLine2": "A Lifetime.",
+      "checklist": [
+        {
+          "key": "noSwelling",
+          "title": "No Swelling",
+          "desc": "Impervious to ambient humidity and direct moisture."
+        },
+        {
+          "key": "leadFree",
+          "title": "Lead Free",
+          "desc": "Non-toxic storage for personal items and clothing."
+        },
+        {
+          "key": "screwHolding",
+          "title": "High Screw Holding",
+          "desc": "Hinges and hardware remain secure after years of use."
+        },
+        {
+          "key": "cleanFinishes",
+          "title": "Clean Finishes",
+          "desc": "Smooth factory-bonded prelaminated surfaces."
+        }
+      ]
+    }
   }
 }

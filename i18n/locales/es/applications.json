@@ -113,5 +113,67 @@
         }
       ]
     }
+  },
+  "wardrobe": {
+    "breadcrumbCurrent": "Armarios",
+    "sectionLabel": "Almacenamiento Residencial y Comercial",
+    "headingLine1": "Armarios y",
+    "headingLine2": "Gabinetes.",
+    "description": "Soluciones de almacenamiento estables, resistentes a la hinchazón y estéticas para proyectos residenciales y comerciales de alto tráfico.",
+    "pills": {
+      "noSwelling": "Sin Hinchazón",
+      "leadFree": "Libre de Plomo",
+      "highScrewHolding": "Alta Sujeción de Tornillos",
+      "cleanFinishes": "Acabados Limpios"
+    },
+    "useCasesSection": {
+      "sectionLabel": "Dónde se Utiliza",
+      "headingLine1": "Almacenamiento para Cada",
+      "headingLine2": "Espacio.",
+      "cards": [
+        {
+          "key": "bedrooms",
+          "title": "Dormitorios",
+          "desc": "Armarios elegantes y sin mantenimiento que conservan su integridad estructural de por vida."
+        },
+        {
+          "key": "bathrooms",
+          "title": "Baños",
+          "desc": "Gabinetes a prueba de humedad que no se hincharán ni delaminarán en condiciones húmedas."
+        },
+        {
+          "key": "hotels",
+          "title": "Hoteles",
+          "desc": "Unidades de almacenamiento de alta durabilidad diseñadas para uso intensivo y retorno de inversión a largo plazo."
+        }
+      ]
+    },
+    "whyFixoboardSection": {
+      "sectionLabel": "Por Qué FixoBoard",
+      "headingLine1": "Construido para Durar",
+      "headingLine2": "Toda una Vida.",
+      "checklist": [
+        {
+          "key": "noSwelling",
+          "title": "Sin Hinchazón",
+          "desc": "Impermeable a la humedad ambiental y al contacto directo con el agua."
+        },
+        {
+          "key": "leadFree",
+          "title": "Libre de Plomo",
+          "desc": "Almacenamiento no tóxico para objetos personales y ropa."
+        },
+        {
+          "key": "screwHolding",
+          "title": "Alta Sujeción de Tornillos",
+          "desc": "Bisagras y herrajes permanecen firmes después de años de uso."
+        },
+        {
+          "key": "cleanFinishes",
+          "title": "Acabados Limpios",
+          "desc": "Superficies prelaminadas lisas unidas de fábrica."
+        }
+      ]
+    }
   }
 }
