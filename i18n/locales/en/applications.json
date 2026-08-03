@@ -348,5 +348,60 @@
         "label": "Pattern Designs"
       }
     }
+  },
+  "shuttering": {
+    "breadcrumbCurrent": "Shuttering",
+    "sectionLabel": "Industrial Construction Formwork",
+    "headingLine1": "Shuttering &",
+    "headingLine2": "Centering.",
+    "description": "Revolutionizing concrete construction with high-reusability WPC panels that eliminate water absorption and surface finishing costs.",
+    "pills": {
+      "reuses": "60+ Reuses",
+      "zeroWaterSoak": "Zero Water Soak",
+      "mirrorFinish": "Mirror Finish",
+      "alkaliResistant": "Alkali Resistant"
+    },
+    "featuresSection": {
+      "sectionLabel": "Why WPC for Formwork",
+      "headingLine1": "Built for the",
+      "headingLine2": "Toughest Sites.",
+      "cards": [
+        {
+          "key": "reusability",
+          "title": "High Reusability",
+          "desc": "Superior repetitions (up to 60) in concrete formwork compared to traditional ply."
+        },
+        {
+          "key": "zeroWaterSoak",
+          "title": "Zero Water Soak",
+          "desc": "Maintains weight and dimensions as it does not absorb water from concrete mix."
+        },
+        {
+          "key": "mirrorFinish",
+          "title": "Mirror Finish",
+          "desc": "Leaves a smooth, paint-ready concrete surface that requires zero extra plastering."
+        }
+      ]
+    },
+    "technicalSection": {
+      "sectionLabel": "Technical Superiority",
+      "headingLine1": "Where Traditional",
+      "headingLine2": "Plywood Fails.",
+      "description": "Standard construction plywood fails due to delamination. FixoBoard WPC panels remain structurally sound after multiple cycles.",
+      "checklist": [
+        {
+          "key": "alkaliResistant",
+          "text": "Alkali & Corrosion Resistant"
+        },
+        {
+          "key": "easyRemoval",
+          "text": "Easy Nail & Screw Removal"
+        },
+        {
+          "key": "zeroMaintenance",
+          "text": "Zero Maintenance Requirement"
+        }
+      ]
+    }
   }
 }
