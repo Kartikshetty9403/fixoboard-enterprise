@@ -400,5 +400,71 @@
         }
       ]
     }
+  },
+  "other": {
+    "breadcrumbCurrent": "Autres",
+    "sectionLabel": "Polyvalence Industrielle",
+    "headingLine1": "Au-delà du",
+    "headingLine2": "Traditionnel.",
+    "description": "Du commerce de détail aux environnements de soins de santé critiques, Fixoboard offre la certification et la durabilité nécessaires pour les infrastructures spécialisées.",
+    "pills": {
+      "sgsTested": "Testé par SGS",
+      "hospitalGrade": "Qualité Hospitalière",
+      "leadFree": "Sans Plomb",
+      "safetyCompliant": "Conforme aux Normes de Sécurité"
+    },
+    "sectorsSection": {
+      "sectionLabel": "Où Nous Sommes Utilisés",
+      "headingLine1": "Conçu pour Chaque",
+      "headingLine2": "Environnement.",
+      "cards": [
+        {
+          "key": "retail",
+          "title": "Intérieurs Commerciaux",
+          "desc": "Unités d'exposition et cloisons durables pour les magasins à fort trafic."
+        },
+        {
+          "key": "hospitals",
+          "title": "Hôpitaux",
+          "desc": "Surfaces antibactériennes et sans plomb, essentielles pour les zones cliniques."
+        },
+        {
+          "key": "schools",
+          "title": "Écoles",
+          "desc": "Mobilier résistant aux chocs qui supporte un usage quotidien intense."
+        },
+        {
+          "key": "commercial",
+          "title": "Commercial",
+          "desc": "Solutions durables de bardage et d'utilité pour les bâtiments publics."
+        }
+      ]
+    },
+    "certificationSection": {
+      "sectionLabel": "Certifié pour Usage Spécialisé",
+      "headingLine1": "Approuvé par les",
+      "headingLine2": "Industries Critiques.",
+      "description": "Fixoboard est souvent choisi pour les projets nécessitant une conformité environnementale et sécuritaire stricte.",
+      "checklist": [
+        {
+          "key": "sgsTested",
+          "text": "Testé en Laboratoire SGS"
+        },
+        {
+          "key": "hospitalHygiene",
+          "text": "Hygiène de Qualité Hospitalière"
+        },
+        {
+          "key": "safetyCompliance",
+          "text": "Conformité à la Sécurité Publique"
+        }
+      ],
+      "consultation": {
+        "sectionLabel": "Consultation d'Experts",
+        "heading": "Parlez à Notre Équipe Technique.",
+        "description": "Discutez de vos exigences institutionnelles spécifiques avec notre équipe technique afin d'identifier la densité et la dureté shore adaptées à votre projet.",
+        "cta": "Parler à un Expert Technique"
+      }
+    }
   }
 }

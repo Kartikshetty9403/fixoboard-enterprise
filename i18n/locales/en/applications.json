@@ -403,5 +403,71 @@
         }
       ]
     }
+  },
+  "other": {
+    "breadcrumbCurrent": "Other",
+    "sectionLabel": "Industrial Versatility",
+    "headingLine1": "Beyond",
+    "headingLine2": "The Traditional.",
+    "description": "From retail to critical healthcare environments, Fixoboard provides the necessary certification and durability for specialized infrastructure.",
+    "pills": {
+      "sgsTested": "SGS Tested",
+      "hospitalGrade": "Hospital Grade",
+      "leadFree": "Lead-Free",
+      "safetyCompliant": "Safety Compliant"
+    },
+    "sectorsSection": {
+      "sectionLabel": "Where We're Used",
+      "headingLine1": "Built for Every",
+      "headingLine2": "Environment.",
+      "cards": [
+        {
+          "key": "retail",
+          "title": "Retail Interiors",
+          "desc": "Durable display units and partitions for high-traffic stores."
+        },
+        {
+          "key": "hospitals",
+          "title": "Hospitals",
+          "desc": "Anti-bacterial and lead-free surfaces essential for clinical zones."
+        },
+        {
+          "key": "schools",
+          "title": "Schools",
+          "desc": "Impact-resistant furniture that withstands intense daily usage."
+        },
+        {
+          "key": "commercial",
+          "title": "Commercial",
+          "desc": "Long-term cladding and utility solutions for public buildings."
+        }
+      ]
+    },
+    "certificationSection": {
+      "sectionLabel": "Certified for Specialized Use",
+      "headingLine1": "Trusted by",
+      "headingLine2": "Critical Industries.",
+      "description": "Fixoboard is often selected for projects requiring strict environmental and safety compliance.",
+      "checklist": [
+        {
+          "key": "sgsTested",
+          "text": "SGS Laboratory Tested"
+        },
+        {
+          "key": "hospitalHygiene",
+          "text": "Hospital-Grade Hygiene"
+        },
+        {
+          "key": "safetyCompliance",
+          "text": "Public Safety Compliance"
+        }
+      ],
+      "consultation": {
+        "sectionLabel": "Expert Consultation",
+        "heading": "Talk to Our Technical Team.",
+        "description": "Discuss your specific institutional requirements with our technical team to identify the right density and shore hardness for your project.",
+        "cta": "Talk to a Tech Expert"
+      }
+    }
   }
 }
