@@ -282,5 +282,68 @@
         }
       ]
     }
+  },
+  "threeDPanels": {
+    "breadcrumbCurrent": "Paneles de Pared 3D",
+    "sectionLabel": "Elevación Decorativa de Pared",
+    "headingLine1": "Paneles de Pared 3D",
+    "headingLine2": "Para Interiores Modernos.",
+    "description": "Superficies texturizadas y resistentes a la humedad que añaden profundidad y lujo a los tratamientos de pared interior modernos.",
+    "pills": {
+      "moistureResistant": "Resistente a la Humedad",
+      "leadFree": "Libre de Plomo",
+      "easyInstallation": "Fácil Instalación",
+      "washableSurface": "Superficie Lavable"
+    },
+    "featuresSection": {
+      "sectionLabel": "Por Qué Elegir Paneles 3D",
+      "headingLine1": "Una Superficie Que Habla",
+      "headingLine2": "Por Sí Sola.",
+      "cards": [
+        {
+          "key": "richPatterns",
+          "title": "Patrones Ricos",
+          "desc": "Disponible en texturas de olas, ladrillo y geométricas que reaccionan bellamente a la iluminación direccional."
+        },
+        {
+          "key": "moistureResistant",
+          "title": "Resistente a la Humedad",
+          "desc": "A diferencia de los paneles de yeso o madera, FixoBoard no se pudrirá ni deteriorará en ambientes húmedos."
+        },
+        {
+          "key": "easyMaintenance",
+          "title": "Fácil Mantenimiento",
+          "desc": "Superficie lavable que permanece limpia e higiénica durante años sin tratamiento especial."
+        }
+      ]
+    },
+    "detailsSection": {
+      "sectionLabel": "Ventajas Técnicas",
+      "headingLine1": "Construido para",
+      "headingLine2": "Durar.",
+      "checklist": [
+        {
+          "key": "puPaint",
+          "text": "Compatible con pintura PU y acabados metálicos"
+        },
+        {
+          "key": "zeroShrinkage",
+          "text": "Cero contracción garantiza que las juntas permanezcan invisibles"
+        },
+        {
+          "key": "lightweight",
+          "text": "Paneles ligeros para una instalación rápida en pared"
+        },
+        {
+          "key": "leadFree",
+          "text": "No tóxico y libre de plomo para interiores residenciales"
+        }
+      ],
+      "cta": "Descargar Catálogo de Patrones",
+      "statBadge": {
+        "value": "12+",
+        "label": "Diseños de Patrones"
+      }
+    }
   }
 }

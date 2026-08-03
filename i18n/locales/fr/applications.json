@@ -282,5 +282,68 @@
         }
       ]
     }
+  },
+  "threeDPanels": {
+    "breadcrumbCurrent": "Panneaux Muraux 3D",
+    "sectionLabel": "Élévation Murale Décorative",
+    "headingLine1": "Panneaux Muraux 3D",
+    "headingLine2": "Pour Intérieurs Modernes.",
+    "description": "Surfaces texturées et résistantes à l'humidité qui ajoutent profondeur et luxe aux traitements muraux intérieurs modernes.",
+    "pills": {
+      "moistureResistant": "Résistant à l'Humidité",
+      "leadFree": "Sans Plomb",
+      "easyInstallation": "Installation Facile",
+      "washableSurface": "Surface Lavable"
+    },
+    "featuresSection": {
+      "sectionLabel": "Pourquoi Choisir les Panneaux 3D",
+      "headingLine1": "Une Surface Qui Parle",
+      "headingLine2": "D'Elle-Même.",
+      "cards": [
+        {
+          "key": "richPatterns",
+          "title": "Motifs Riches",
+          "desc": "Disponible en textures vagues, briques et géométriques qui réagissent magnifiquement à l'éclairage directionnel."
+        },
+        {
+          "key": "moistureResistant",
+          "title": "Résistant à l'Humidité",
+          "desc": "Contrairement aux panneaux de plâtre ou de bois, FixoBoard ne pourrira ni ne se détériorera dans les environnements humides."
+        },
+        {
+          "key": "easyMaintenance",
+          "title": "Entretien Facile",
+          "desc": "Surface lavable qui reste propre et hygiénique pendant des années sans traitement spécial."
+        }
+      ]
+    },
+    "detailsSection": {
+      "sectionLabel": "Avantages Techniques",
+      "headingLine1": "Conçu pour la",
+      "headingLine2": "Longévité.",
+      "checklist": [
+        {
+          "key": "puPaint",
+          "text": "Compatible avec la peinture PU et les finitions métalliques"
+        },
+        {
+          "key": "zeroShrinkage",
+          "text": "Rétrécissement nul garantissant des joints invisibles"
+        },
+        {
+          "key": "lightweight",
+          "text": "Panneaux légers pour une installation murale rapide"
+        },
+        {
+          "key": "leadFree",
+          "text": "Non toxique et sans plomb pour les intérieurs résidentiels"
+        }
+      ],
+      "cta": "Télécharger le Catalogue de Motifs",
+      "statBadge": {
+        "value": "12+",
+        "label": "Modèles de Motifs"
+      }
+    }
   }
 }

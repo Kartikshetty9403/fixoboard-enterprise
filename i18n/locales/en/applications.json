@@ -285,5 +285,68 @@
         }
       ]
     }
+  },
+  "threeDPanels": {
+    "breadcrumbCurrent": "3D Wall Panels",
+    "sectionLabel": "Decorative Wall Elevation",
+    "headingLine1": "3D Wall Panels",
+    "headingLine2": "For Modern Interiors.",
+    "description": "Textured, moisture-resistant surfaces that add depth and luxury to modern interior wall treatments.",
+    "pills": {
+      "moistureResistant": "Moisture Resistant",
+      "leadFree": "Lead-Free",
+      "easyInstallation": "Easy Installation",
+      "washableSurface": "Washable Surface"
+    },
+    "featuresSection": {
+      "sectionLabel": "Why Choose 3D Panels",
+      "headingLine1": "Surface That Speaks",
+      "headingLine2": "For Itself.",
+      "cards": [
+        {
+          "key": "richPatterns",
+          "title": "Rich Patterns",
+          "desc": "Available in wave, brick, and geometric textures that react beautifully to directional lighting."
+        },
+        {
+          "key": "moistureResistant",
+          "title": "Moisture Resistant",
+          "desc": "Unlike gypsum or wood panels, FixoBoard will not rot or decay in humid environments."
+        },
+        {
+          "key": "easyMaintenance",
+          "title": "Easy Maintenance",
+          "desc": "Washable surface that remains clean and hygienic for years without special treatment."
+        }
+      ]
+    },
+    "detailsSection": {
+      "sectionLabel": "Technical Advantages",
+      "headingLine1": "Built for",
+      "headingLine2": "Longevity.",
+      "checklist": [
+        {
+          "key": "puPaint",
+          "text": "Compatible with PU paint and metallic finishes"
+        },
+        {
+          "key": "zeroShrinkage",
+          "text": "Zero shrinkage ensures joint gaps remain invisible"
+        },
+        {
+          "key": "lightweight",
+          "text": "Lightweight panels for fast wall installation"
+        },
+        {
+          "key": "leadFree",
+          "text": "Non-toxic and Lead-Free for residential interiors"
+        }
+      ],
+      "cta": "Download Pattern Catalog",
+      "statBadge": {
+        "value": "12+",
+        "label": "Pattern Designs"
+      }
+    }
   }
 }
