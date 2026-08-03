@@ -227,5 +227,63 @@
       "sectionLabel": "Suggested Materials",
       "headingLine2": "Your Office."
     }
+  },
+  "wpcGrills": {
+    "breadcrumbCurrent": "WPC Grills",
+    "sectionLabel": "Decorative CNC Applications",
+    "headingLine1": "WPC",
+    "headingLine2": "Grills.",
+    "description": "Intricate CNC-cut decorative grills for interior partitions and exterior elevation treatments.",
+    "pills": {
+      "precisionCut": "Precision CNC Cut",
+      "uvResistant": "UV Resistant",
+      "lightweight": "Lightweight",
+      "directFinishing": "Direct Finishing"
+    },
+    "featuresSection": {
+      "sectionLabel": "Aesthetic Flexibility",
+      "headingLine1": "Crafted with",
+      "headingLine2": "Precision.",
+      "cards": [
+        {
+          "key": "cncCutting",
+          "title": "Precision CNC Cutting",
+          "desc": "Easily carve complex geometric or floral patterns with clean edges."
+        },
+        {
+          "key": "lightweight",
+          "title": "Lightweight Structure",
+          "desc": "Reduces load on mounting surfaces compared to metal or stone grills."
+        },
+        {
+          "key": "directFinishing",
+          "title": "Direct Finishing",
+          "desc": "Smooth material ready for high-gloss PU paint or natural wood textures."
+        }
+      ],
+      "statBadge": {
+        "value": "CNC",
+        "label": "Precision Cut"
+      }
+    },
+    "scopeSection": {
+      "sectionLabel": "Interior & Exterior Scope",
+      "headingLine1": "Durable in All",
+      "headingLine2": "Conditions.",
+      "cards": [
+        {
+          "key": "interior",
+          "badge": "Indoor",
+          "title": "Interior Partitions",
+          "desc": "Create airy, elegant dividers in living rooms or office lobbies that allow light while maintaining privacy."
+        },
+        {
+          "key": "exterior",
+          "badge": "Outdoor",
+          "title": "Exterior Elevation",
+          "desc": "UV-resistant WPC grills designed for duct coverings, balcony privacy screens, and modern architectural façades."
+        }
+      ]
+    }
   }
 }

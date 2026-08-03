@@ -227,5 +227,60 @@
       "sectionLabel": "Materiales Sugeridos",
       "headingLine2": "Tu Oficina."
     }
+  },
+  "wpcGrills": {
+    "breadcrumbCurrent": "Rejillas WPC",
+    "sectionLabel": "Aplicaciones Decorativas CNC",
+    "headingLine1": "Rejillas",
+    "headingLine2": "WPC.",
+    "description": "Rejillas decorativas cortadas con precisión CNC para particiones interiores y tratamientos de fachada exterior.",
+    "pills": {
+      "precisionCut": "Corte CNC de Precisión",
+      "uvResistant": "Resistente a UV",
+      "lightweight": "Ligero",
+      "directFinishing": "Acabado Directo"
+    },
+    "featuresSection": {
+      "sectionLabel": "Flexibilidad Estética",
+      "headingLine1": "Elaborado con",
+      "headingLine2": "Precisión.",
+      "cards": [
+        {
+          "key": "cncCutting",
+          "title": "Corte CNC de Precisión",
+          "desc": "Talle fácilmente patrones geométricos o florales complejos con bordes limpios."
+        },
+        {
+          "key": "lightweight",
+          "title": "Estructura Ligera",
+          "desc": "Reduce la carga sobre las superficies de montaje en comparación con rejillas de metal o piedra."
+        },
+        {
+          "key": "directFinishing",
+          "title": "Acabado Directo",
+          "desc": "Material liso listo para pintura PU de alto brillo o texturas de madera natural."
+        }
+      ],
+      "statBadge": { "value": "CNC", "label": "Corte de Precisión" }
+    },
+    "scopeSection": {
+      "sectionLabel": "Alcance Interior y Exterior",
+      "headingLine1": "Duradero en Todas las",
+      "headingLine2": "Condiciones.",
+      "cards": [
+        {
+          "key": "interior",
+          "badge": "Interior",
+          "title": "Particiones Interiores",
+          "desc": "Cree divisores elegantes y aireados en salas de estar o vestíbulos de oficina que permitan el paso de luz mientras mantienen la privacidad."
+        },
+        {
+          "key": "exterior",
+          "badge": "Exterior",
+          "title": "Elevación Exterior",
+          "desc": "Rejillas WPC resistentes a los rayos UV diseñadas para cubiertas de conductos, mamparas de privacidad de balcones y fachadas arquitectónicas modernas."
+        }
+      ]
+    }
   }
 }

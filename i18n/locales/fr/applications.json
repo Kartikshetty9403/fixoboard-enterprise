@@ -227,5 +227,60 @@
       "sectionLabel": "Matériaux Suggérés",
       "headingLine2": "Votre Bureau."
     }
+  },
+  "wpcGrills": {
+    "breadcrumbCurrent": "Grilles WPC",
+    "sectionLabel": "Applications Décoratives CNC",
+    "headingLine1": "Grilles",
+    "headingLine2": "WPC.",
+    "description": "Grilles décoratives découpées avec précision CNC pour cloisons intérieures et traitements de façade extérieure.",
+    "pills": {
+      "precisionCut": "Découpe CNC de Précision",
+      "uvResistant": "Résistant aux UV",
+      "lightweight": "Léger",
+      "directFinishing": "Finition Directe"
+    },
+    "featuresSection": {
+      "sectionLabel": "Flexibilité Esthétique",
+      "headingLine1": "Conçu avec",
+      "headingLine2": "Précision.",
+      "cards": [
+        {
+          "key": "cncCutting",
+          "title": "Découpe CNC de Précision",
+          "desc": "Sculptez facilement des motifs géométriques ou floraux complexes avec des bords nets."
+        },
+        {
+          "key": "lightweight",
+          "title": "Structure Légère",
+          "desc": "Réduit la charge sur les surfaces de fixation par rapport aux grilles en métal ou en pierre."
+        },
+        {
+          "key": "directFinishing",
+          "title": "Finition Directe",
+          "desc": "Matériau lisse prêt pour une peinture PU haute brillance ou des textures de bois naturel."
+        }
+      ],
+      "statBadge": { "value": "CNC", "label": "Découpe de Précision" }
+    },
+    "scopeSection": {
+      "sectionLabel": "Portée Intérieure et Extérieure",
+      "headingLine1": "Durable en Toutes",
+      "headingLine2": "Conditions.",
+      "cards": [
+        {
+          "key": "interior",
+          "badge": "Intérieur",
+          "title": "Cloisons Intérieures",
+          "desc": "Créez des séparations élégantes et aérées dans les salons ou halls de bureaux qui laissent passer la lumière tout en préservant l'intimité."
+        },
+        {
+          "key": "exterior",
+          "badge": "Extérieur",
+          "title": "Élévation Extérieure",
+          "desc": "Grilles WPC résistantes aux UV conçues pour les habillages de gaines, les écrans de confidentialité de balcon et les façades architecturales modernes."
+        }
+      ]
+    }
   }
 }
