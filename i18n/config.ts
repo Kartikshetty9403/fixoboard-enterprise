@@ -25,6 +25,9 @@ import frProducts from "./locales/fr/products.json";
 import enApplications from "./locales/en/applications.json";
 import esApplications from "./locales/es/applications.json";
 import frApplications from "./locales/fr/applications.json";
+import enCertifications from "./locales/en/certifications.json";
+import esCertifications from "./locales/es/certifications.json";
+import frCertifications from "./locales/fr/certifications.json";
 
 i18n
   .use(LanguageDetector)
@@ -37,6 +40,7 @@ i18n
         about: enAbout,
         products: enProducts,
         applications: enApplications,
+        certifications: enCertifications,
       },
       es: {
         common: esCommon,
@@ -44,6 +48,7 @@ i18n
         about: esAbout,
         products: esProducts,
         applications: esApplications,
+        certifications: esCertifications,
       },
       fr: {
         common: frCommon,
@@ -51,6 +56,7 @@ i18n
         about: frAbout,
         products: frProducts,
         applications: frApplications,
+        certifications: frCertifications,
       },
       ar: { common: arCommon },
       zh: { common: zhCommon },

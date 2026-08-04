@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+import { useTranslation } from "react-i18next";
 import {
   ShieldCheck,
   FileText,
@@ -23,99 +24,56 @@ const MotionDiv = motion.div as any;
 
 const CertificationsPage: React.FC = () => {
   const [openTest, setOpenTest] = useState<number | null>(0);
+  const { t } = useTranslation("certifications");
 
   const trustCards = [
-    {
-      icon: <Activity />,
-      title: "Mechanical Strength",
-      desc: "High-load performance tested under extreme pressure.",
-    },
-    {
-      icon: <Flame />,
-      title: "Fire Safety",
-      desc: "Self-extinguishing materials certified for safety.",
-    },
-    {
-      icon: <Zap />,
-      title: "Electrical Safety",
-      desc: "Excellent dielectric strength for safe installations.",
-    },
-    {
-      icon: <Thermometer />,
-      title: "Thermal Stability",
-      desc: "Maintains structural integrity in varying temperatures.",
-    },
-    {
-      icon: <Layers />,
-      title: "Structural Integrity",
-      desc: "Superior density and bonding for long-term use.",
-    },
+    { key: "mechanical", icon: <Activity /> },
+    { key: "fire", icon: <Flame /> },
+    { key: "electrical", icon: <Zap /> },
+    { key: "thermal", icon: <Thermometer /> },
+    { key: "structural", icon: <Layers /> },
   ];
 
   const testResults = [
     {
-      title: "Impact Strength",
-      test: "Charpy Notched Impact Strength Test",
+      key: "impactStrength",
       standard: "ASTM D6110-18",
       result: "16 J/m (Complete break)",
-      explanation:
-        "Demonstrates the board’s ability to withstand sudden impact without brittle failure, ensuring durability during installation and use.",
     },
     {
-      title: "Heat Resistance",
-      test: "Deflection Temperature Under Load",
+      key: "heatResistance",
       standard: "ASTM D648-18 (Method B)",
       result: "56.5°C",
-      explanation:
-        "Confirms thermal stability under load, making the product suitable for kitchens, interiors, and warm environments.",
     },
     {
-      title: "Electrical Insulation",
-      test: "Dielectric Breakdown Voltage & Strength",
+      key: "electricalInsulation",
       standard: "ASTM D149-09",
       result: "Voltage: 33.36 kV | Strength: 10.86 kV/mm",
-      explanation:
-        "Indicates strong electrical insulation properties, enhancing safety in residential and commercial installations.",
     },
     {
-      title: "Flexural Properties",
-      test: "Flexural Strength & Modulus",
+      key: "flexuralProperties",
       standard: "ASTM D790-17",
       result: "Strength: 14.5 MPa | Modulus: 1100 MPa",
-      explanation:
-        "Shows excellent load-bearing capacity and stiffness, ensuring structural reliability under bending stress.",
     },
     {
-      title: "Fire Behavior",
-      test: "Horizontal Burning Test",
+      key: "fireBehavior",
       standard: "ASTM D635-14",
       result: "Rate: 0 mm/min | Classification: HB",
-      explanation:
-        "Confirms fire resistance and self-extinguishing behavior, significantly improving safety in interior applications.",
     },
     {
-      title: "Falling Weight Impact",
-      test: "Striker Impacted By A Falling Weight",
+      key: "fallingWeightImpact",
       standard: "ASTM D5420-16",
       result: "Mean Failure Energy: 5.9 J",
-      explanation:
-        "Demonstrates high resistance against sudden heavy impact loads, proving material toughness.",
     },
     {
-      title: "Tensile Properties",
-      test: "Tensile Modulus & Strength",
+      key: "tensileProperties",
       standard: "ASTM D638-14",
       result: "Modulus: 1150 MPa | Strength: 10.5 MPa",
-      explanation:
-        "Confirms material flexibility and strength balance, preventing cracking and breakage during stress.",
     },
     {
-      title: "Screw Withdrawal Resistance",
-      test: "Resistance to Screw Withdrawal",
+      key: "screwWithdrawal",
       standard: "ASTM D1037-12",
       result: "Screw Withdrawal Strength: 1027 N",
-      explanation:
-        "Ensures excellent screw-holding capacity, making the product highly reliable and carpenter-friendly.",
     },
   ];
 
@@ -143,49 +101,47 @@ const CertificationsPage: React.FC = () => {
             {/* Breadcrumb — centered */}
             <div className="flex items-center justify-center gap-2 text-slate-400 text-xs mb-6">
               <Link to="/" className="hover:text-white transition-colors">
-                Home
+                {t("common:nav.home")}
               </Link>
               <ChevronRight size={12} />
-              <span className="text-white">Certifications</span>
+              <span className="text-white">{t("hero.breadcrumbCurrent")}</span>
             </div>
 
             {/* Section label — centered with lines on both sides */}
             <div className="flex items-center justify-center gap-2 mb-6">
               <div className="w-6 h-0.5 bg-brand-blue" />
               <span className="text-brand-blue text-xs font-semibold uppercase tracking-[0.25em]">
-                Quality Assurance
+                {t("hero.sectionLabel")}
               </span>
               <div className="w-6 h-0.5 bg-brand-blue" />
             </div>
 
             {/* Two-line heading — white + red */}
             <h1 className="font-display text-4xl md:text-5xl font-black text-white leading-tight mb-2">
-              Tested. Certified.
+              {t("hero.headingLine1")}
             </h1>
             <h1 className="font-display text-4xl md:text-5xl font-black text-brand-red leading-tight mb-6">
-              Trusted Worldwide.
+              {t("hero.headingLine2")}
             </h1>
 
             {/* Supporting paragraph */}
             <p className="text-slate-400 text-lg max-w-2xl mx-auto leading-relaxed mb-10">
-              Fixoboard PVC / WPC products are independently tested by globally
-              recognized laboratories to ensure safety, durability, and
-              international quality standards.
+              {t("hero.description")}
             </p>
 
             {/* Stat pills — SGS, ASTM, ISO */}
             <div className="flex flex-wrap justify-center gap-3">
-              {[
-                "SGS Certified",
-                "ASTM Standards",
-                "ISO Compliant",
-                "Lead-Free",
-              ].map((pill) => (
+              {Object.entries(
+                t("hero.pills", { returnObjects: true }) as Record<
+                  string,
+                  string
+                >,
+              ).map(([key, label]) => (
                 <span
-                  key={pill}
+                  key={key}
                   className="px-4 py-2 rounded-full text-[11px] font-semibold uppercase tracking-wider border bg-brand-blue/10 text-brand-blue border-brand-blue/20"
                 >
-                  {pill}
+                  {label}
                 </span>
               ))}
             </div>
@@ -201,15 +157,15 @@ const CertificationsPage: React.FC = () => {
             <div className="flex items-center justify-center gap-2 mb-6">
               <div className="w-6 h-0.5 bg-brand-blue" />
               <span className="text-brand-blue text-xs font-semibold uppercase tracking-[0.25em]">
-                Compliance Overview
+                {t("overview.sectionLabel")}
               </span>
               <div className="w-6 h-0.5 bg-brand-blue" />
             </div>
             <h2 className="font-display text-3xl md:text-4xl font-black text-slate-900 leading-tight mb-2">
-              Independently Tested.
+              {t("overview.headingLine1")}
             </h2>
             <h2 className="font-display text-3xl md:text-4xl font-black text-brand-blue leading-tight">
-              Internationally Compliant.
+              {t("overview.headingLine2")}
             </h2>
           </div>
 
@@ -217,7 +173,7 @@ const CertificationsPage: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
             {trustCards.map((card, idx) => (
               <MotionDiv
-                key={idx}
+                key={card.key}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -231,10 +187,10 @@ const CertificationsPage: React.FC = () => {
                   })}
                 </div>
                 <h3 className="font-display font-black text-slate-900 text-sm mb-2">
-                  {card.title}
+                  {t(`overview.cards.${card.key}.title`)}
                 </h3>
                 <p className="text-slate-500 text-xs leading-relaxed">
-                  {card.desc}
+                  {t(`overview.cards.${card.key}.desc`)}
                 </p>
               </MotionDiv>
             ))}
@@ -259,29 +215,31 @@ const CertificationsPage: React.FC = () => {
                 <div className="flex items-center gap-2 mb-6">
                   <div className="w-6 h-0.5 bg-brand-blue" />
                   <span className="text-brand-blue text-xs font-semibold uppercase tracking-[0.25em]">
-                    Primary Report
+                    {t("featured.report.sectionLabel")}
                   </span>
                 </div>
 
                 <h3 className="font-display text-2xl font-black text-white leading-tight mb-8">
-                  SGS Test
+                  {t("featured.report.headingLine1")}
                   <br />
-                  <span className="text-brand-red">Report.</span>
+                  <span className="text-brand-red">
+                    {t("featured.report.headingLine2")}
+                  </span>
                 </h3>
 
                 {/* Report details */}
                 <div className="space-y-5 mb-8">
                   {[
-                    { label: "Testing Agency", value: "SGS India Pvt. Ltd." },
-                    { label: "Report No.", value: "MAN:HL:1048003979" },
-                    { label: "Standard", value: "ASTM Standards" },
+                    { key: "testingAgency", value: "SGS India Pvt. Ltd." },
+                    { key: "reportNo", value: "MAN:HL:1048003979" },
+                    { key: "standard", value: "ASTM Standards" },
                   ].map((item) => (
                     <div
-                      key={item.label}
+                      key={item.key}
                       className="border-b border-white/10 pb-4"
                     >
                       <span className="text-slate-400 text-[10px] font-semibold uppercase tracking-widest block mb-1">
-                        {item.label}
+                        {t(`featured.report.labels.${item.key}`)}
                       </span>
                       <span className="text-white font-semibold text-sm">
                         {item.value}
@@ -293,7 +251,7 @@ const CertificationsPage: React.FC = () => {
                 {/* CTA */}
                 <button className="w-full inline-flex items-center justify-center gap-2 bg-brand-blue hover:bg-brand-blue-dark text-white px-6 py-3 rounded-xl text-sm font-bold uppercase tracking-wider transition-all duration-200">
                   <Download size={15} />
-                  View Full Report
+                  {t("featured.report.cta")}
                 </button>
               </MotionDiv>
             </div>
@@ -310,25 +268,24 @@ const CertificationsPage: React.FC = () => {
                 <div className="flex items-center gap-2 mb-6">
                   <div className="w-6 h-0.5 bg-brand-red" />
                   <span className="text-brand-red text-xs font-semibold uppercase tracking-[0.25em]">
-                    Test Results
+                    {t("featured.results.sectionLabel")}
                   </span>
                 </div>
                 <h2 className="font-display text-3xl font-black text-slate-900 leading-tight mb-2">
-                  Key Performance
+                  {t("featured.results.headingLine1")}
                 </h2>
                 <h2 className="font-display text-3xl font-black text-brand-red leading-tight mb-3">
-                  Metrics.
+                  {t("featured.results.headingLine2")}
                 </h2>
                 <p className="text-slate-500 text-sm leading-relaxed">
-                  Independently verified laboratory results for FixoBoard
-                  PVC/WPC Ply.
+                  {t("featured.results.description")}
                 </p>
               </MotionDiv>
 
               <div className="space-y-3">
                 {testResults.map((item, idx) => (
                   <MotionDiv
-                    key={idx}
+                    key={item.key}
                     initial={{ opacity: 0, y: 10 }}
                     whileInView={{ opacity: 1, y: 0 }}
                     viewport={{ once: true }}
@@ -339,7 +296,6 @@ const CertificationsPage: React.FC = () => {
                         : "bg-white border-slate-200"
                     }`}
                   >
-                    {/* Accordion header */}
                     <button
                       onClick={() => setOpenTest(openTest === idx ? null : idx)}
                       className="w-full px-6 py-5 flex items-center justify-between text-left"
@@ -362,7 +318,7 @@ const CertificationsPage: React.FC = () => {
                                 : "text-slate-900"
                             }`}
                           >
-                            {item.title}
+                            {t(`featured.accordion.items.${item.key}.title`)}
                           </h4>
                           <span className="text-[10px] text-slate-400 uppercase tracking-widest">
                             {item.standard}
@@ -379,7 +335,6 @@ const CertificationsPage: React.FC = () => {
                       />
                     </button>
 
-                    {/* Accordion body */}
                     <AnimatePresence>
                       {openTest === idx && (
                         <MotionDiv
@@ -391,7 +346,7 @@ const CertificationsPage: React.FC = () => {
                           <div className="px-6 pb-6 pt-2 grid md:grid-cols-2 gap-6">
                             <div className="bg-slate-50 rounded-xl p-5 border border-slate-100">
                               <span className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-brand-blue mb-2">
-                                Test Result
+                                {t("featured.accordion.labels.result")}
                               </span>
                               <p className="font-display font-black text-slate-900 text-lg leading-tight">
                                 {item.result}
@@ -399,10 +354,12 @@ const CertificationsPage: React.FC = () => {
                             </div>
                             <div>
                               <span className="block text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-400 mb-2">
-                                What It Means
+                                {t("featured.accordion.labels.meaning")}
                               </span>
                               <p className="text-sm text-slate-600 leading-relaxed">
-                                {item.explanation}
+                                {t(
+                                  `featured.accordion.items.${item.key}.explanation`,
+                                )}
                               </p>
                             </div>
                           </div>
@@ -425,53 +382,29 @@ const CertificationsPage: React.FC = () => {
             <div className="flex items-center gap-2 mb-6">
               <div className="w-6 h-0.5 bg-brand-blue" />
               <span className="text-brand-blue text-xs font-semibold uppercase tracking-[0.25em]">
-                Additional Evidence
+                {t("otherCerts.sectionLabel")}
               </span>
             </div>
             <h2 className="font-display text-3xl md:text-4xl font-black text-slate-900 leading-tight mb-2">
-              Other Test
+              {t("otherCerts.headingLine1")}
             </h2>
             <h2 className="font-display text-3xl md:text-4xl font-black text-brand-blue leading-tight">
-              Certificates.
+              {t("otherCerts.headingLine2")}
             </h2>
           </div>
 
           {/* Cards grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              {
-                title: "Tensile Strength Report",
-                body: "SGS India",
-                type: "Mechanical",
-              },
-              {
-                title: "Fire Safety (HB) Report",
-                body: "ASTM Labs",
-                type: "Safety",
-              },
-              {
-                title: "Lead-Free Validation",
-                body: "Third Party QC",
-                type: "Health",
-              },
-              {
-                title: "Screw Holding Capacity",
-                body: "In-House QC",
-                type: "Industrial",
-              },
-              {
-                title: "Electrical Insulation",
-                body: "SGS India",
-                type: "Safety",
-              },
-              {
-                title: "Heat Deflection (HDT)",
-                body: "SGS Labs",
-                type: "Thermal",
-              },
+              { key: "tensileStrength" },
+              { key: "fireSafety" },
+              { key: "leadFree" },
+              { key: "screwHolding" },
+              { key: "electricalInsulation" },
+              { key: "heatDeflection" },
             ].map((cert, idx) => (
               <MotionDiv
-                key={idx}
+                key={cert.key}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -480,7 +413,7 @@ const CertificationsPage: React.FC = () => {
               >
                 <div className="flex justify-between items-start mb-6">
                   <span className="px-3 py-1 rounded-full text-[10px] font-semibold uppercase tracking-wider border bg-brand-blue/10 text-brand-blue border-brand-blue/20">
-                    {cert.type}
+                    {t(`otherCerts.cards.${cert.key}.type`)}
                   </span>
                   <FileText
                     className="text-slate-600 group-hover:text-brand-blue transition-colors"
@@ -488,17 +421,19 @@ const CertificationsPage: React.FC = () => {
                   />
                 </div>
                 <h4 className="font-display font-black text-white text-lg leading-tight mb-2">
-                  {cert.title}
+                  {t(`otherCerts.cards.${cert.key}.title`)}
                 </h4>
                 <p className="text-xs text-slate-400 mb-8">
-                  Verified by {cert.body}
+                  {t("otherCerts.verifiedBy", {
+                    body: t(`otherCerts.cards.${cert.key}.body`),
+                  })}
                 </p>
                 <div className="flex items-center gap-4">
                   <button className="inline-flex items-center gap-2 text-brand-blue text-xs font-semibold hover:gap-3 transition-all duration-200">
-                    View <ExternalLink size={13} />
+                    {t("otherCerts.actions.view")} <ExternalLink size={13} />
                   </button>
                   <button className="inline-flex items-center gap-2 text-slate-400 text-xs font-semibold hover:text-white transition-colors">
-                    PDF <Download size={13} />
+                    {t("otherCerts.actions.pdf")} <Download size={13} />
                   </button>
                 </div>
               </MotionDiv>
@@ -515,40 +450,28 @@ const CertificationsPage: React.FC = () => {
             <div className="flex items-center justify-center gap-2 mb-6">
               <div className="w-6 h-0.5 bg-brand-red" />
               <span className="text-brand-red text-xs font-semibold uppercase tracking-[0.25em]">
-                Why It Matters
+                {t("whyMatters.sectionLabel")}
               </span>
               <div className="w-6 h-0.5 bg-brand-red" />
             </div>
             <h2 className="font-display text-3xl md:text-4xl font-black text-white leading-tight mb-2">
-              Why These Certifications
+              {t("whyMatters.headingLine1")}
             </h2>
             <h2 className="font-display text-3xl md:text-4xl font-black text-brand-red leading-tight">
-              Matter.
+              {t("whyMatters.headingLine2")}
             </h2>
           </div>
 
           {/* 4 benefit points */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {[
-              {
-                title: "Safer Interiors",
-                desc: "Lead-free and fire-resistant certifications ensure a healthy and safe environment for occupants.",
-              },
-              {
-                title: "Longer Lifespan",
-                desc: "Mechanical strength tests guarantee that the product won't warp, crack, or rot over decades.",
-              },
-              {
-                title: "Architectural Trust",
-                desc: "Standardized data allows architects to specify Fixoboard with scientific confidence.",
-              },
-              {
-                title: "Global Compliance",
-                desc: "Our ASTM and SGS testing ensures compatibility with international building codes and standards.",
-              },
+              { key: "saferInteriors" },
+              { key: "longerLifespan" },
+              { key: "architecturalTrust" },
+              { key: "globalCompliance" },
             ].map((item, idx) => (
               <MotionDiv
-                key={idx}
+                key={item.key}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -561,10 +484,10 @@ const CertificationsPage: React.FC = () => {
                 />
                 <div>
                   <h4 className="font-display font-black text-white text-lg mb-2">
-                    {item.title}
+                    {t(`whyMatters.cards.${item.key}.title`)}
                   </h4>
                   <p className="text-slate-400 text-sm leading-relaxed">
-                    {item.desc}
+                    {t(`whyMatters.cards.${item.key}.desc`)}
                   </p>
                 </div>
               </MotionDiv>
@@ -591,22 +514,21 @@ const CertificationsPage: React.FC = () => {
               <div className="flex items-center justify-center gap-2 mb-6">
                 <div className="w-6 h-0.5 bg-brand-red" />
                 <span className="text-brand-red text-xs font-semibold uppercase tracking-[0.25em]">
-                  Get Started
+                  {t("cta.sectionLabel")}
                 </span>
                 <div className="w-6 h-0.5 bg-brand-red" />
               </div>
 
               {/* Heading */}
               <h2 className="font-display text-3xl md:text-4xl font-black text-white leading-tight mb-2">
-                Ready for Certified,
+                {t("cta.headingLine1")}
               </h2>
               <h2 className="font-display text-3xl md:text-4xl font-black text-brand-red leading-tight mb-6">
-                Future-Ready Materials?
+                {t("cta.headingLine2")}
               </h2>
 
               <p className="text-slate-400 text-sm max-w-xl mx-auto leading-relaxed mb-10">
-                Download our full test reports or speak directly with our
-                technical team to specify Fixoboard with confidence.
+                {t("cta.description")}
               </p>
 
               {/* CTAs */}
@@ -615,11 +537,11 @@ const CertificationsPage: React.FC = () => {
                   to="/contact"
                   className="inline-flex items-center gap-2 bg-brand-red hover:bg-brand-red-dark text-white px-6 py-3 rounded-xl text-sm font-bold uppercase tracking-wider transition-all hover:scale-[1.02] shadow-lg shadow-brand-red/20"
                 >
-                  Contact Technical Team <ArrowRight size={15} />
+                  {t("cta.primaryButton")} <ArrowRight size={15} />
                 </Link>
                 <button className="inline-flex items-center gap-2 bg-white/10 border border-white/10 hover:bg-white/20 text-white px-6 py-3 rounded-xl text-sm font-bold uppercase tracking-wider transition-all">
                   <Download size={15} />
-                  Download All Certificates
+                  {t("cta.secondaryButton")}
                 </button>
               </div>
             </div>

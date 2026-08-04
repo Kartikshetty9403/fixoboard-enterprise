@@ -1,0 +1,182 @@
+{
+  "hero": {
+    "breadcrumbCurrent": "Certificaciones",
+    "sectionLabel": "Garantía de Calidad",
+    "headingLine1": "Probado. Certificado.",
+    "headingLine2": "Confiable en Todo el Mundo.",
+    "description": "Los productos Fixoboard PVC / WPC son probados de forma independiente por laboratorios reconocidos a nivel mundial para garantizar seguridad, durabilidad y estándares de calidad internacionales.",
+    "pills": {
+      "sgs": "Certificado SGS",
+      "astm": "Estándares ASTM",
+      "iso": "Conforme ISO",
+      "leadFree": "Libre de Plomo"
+    }
+  },
+  "overview": {
+    "sectionLabel": "Resumen de Cumplimiento",
+    "headingLine1": "Probado Independientemente.",
+    "headingLine2": "Conforme Internacionalmente.",
+    "cards": {
+      "mechanical": {
+        "title": "Resistencia Mecánica",
+        "desc": "Rendimiento de alta carga probado bajo presión extrema."
+      },
+      "fire": {
+        "title": "Seguridad contra Incendios",
+        "desc": "Materiales autoextinguibles certificados por seguridad."
+      },
+      "electrical": {
+        "title": "Seguridad Eléctrica",
+        "desc": "Excelente rigidez dieléctrica para instalaciones seguras."
+      },
+      "thermal": {
+        "title": "Estabilidad Térmica",
+        "desc": "Mantiene la integridad estructural en temperaturas variables."
+      },
+      "structural": {
+        "title": "Integridad Estructural",
+        "desc": "Densidad y adhesión superiores para un uso a largo plazo."
+      }
+    }
+  },
+  "featured": {
+    "report": {
+      "sectionLabel": "Informe Principal",
+      "headingLine1": "Informe de Prueba",
+      "headingLine2": "SGS.",
+      "labels": {
+        "testingAgency": "Agencia de Pruebas",
+        "reportNo": "N.º de Informe",
+        "standard": "Norma"
+      },
+      "cta": "Ver Informe Completo"
+    },
+    "results": {
+      "sectionLabel": "Resultados de Pruebas",
+      "headingLine1": "Métricas Clave de",
+      "headingLine2": "Rendimiento.",
+      "description": "Resultados de laboratorio verificados de forma independiente para FixoBoard PVC/WPC Ply."
+    },
+    "accordion": {
+      "labels": {
+        "result": "Resultado de la Prueba",
+        "meaning": "Qué Significa"
+      },
+      "items": {
+        "impactStrength": {
+          "title": "Resistencia al Impacto",
+          "test": "Prueba de Resistencia al Impacto Charpy con Entalla",
+          "explanation": "Demuestra la capacidad del panel para soportar impactos repentinos sin fallo frágil, garantizando durabilidad durante la instalación y el uso."
+        },
+        "heatResistance": {
+          "title": "Resistencia al Calor",
+          "test": "Temperatura de Deflexión Bajo Carga",
+          "explanation": "Confirma la estabilidad térmica bajo carga, haciendo el producto adecuado para cocinas, interiores y ambientes cálidos."
+        },
+        "electricalInsulation": {
+          "title": "Aislamiento Eléctrico",
+          "test": "Voltaje y Resistencia de Ruptura Dieléctrica",
+          "explanation": "Indica propiedades de aislamiento eléctrico sólidas, mejorando la seguridad en instalaciones residenciales y comerciales."
+        },
+        "flexuralProperties": {
+          "title": "Propiedades de Flexión",
+          "test": "Resistencia y Módulo de Flexión",
+          "explanation": "Muestra una excelente capacidad de carga y rigidez, garantizando fiabilidad estructural bajo esfuerzo de flexión."
+        },
+        "fireBehavior": {
+          "title": "Comportamiento ante el Fuego",
+          "test": "Prueba de Combustión Horizontal",
+          "explanation": "Confirma la resistencia al fuego y el comportamiento autoextinguible, mejorando significativamente la seguridad en aplicaciones interiores."
+        },
+        "fallingWeightImpact": {
+          "title": "Impacto de Peso en Caída",
+          "test": "Impacto de Percutor por Peso en Caída",
+          "explanation": "Demuestra alta resistencia contra cargas de impacto pesadas repentinas, comprobando la resistencia del material."
+        },
+        "tensileProperties": {
+          "title": "Propiedades de Tracción",
+          "test": "Módulo y Resistencia a la Tracción",
+          "explanation": "Confirma el equilibrio entre flexibilidad y resistencia del material, evitando grietas y roturas bajo esfuerzo."
+        },
+        "screwWithdrawal": {
+          "title": "Resistencia a la Extracción de Tornillos",
+          "test": "Resistencia a la Extracción de Tornillos",
+          "explanation": "Garantiza una excelente capacidad de retención de tornillos, haciendo el producto altamente fiable y fácil de trabajar para carpinteros."
+        }
+      }
+    }
+  },
+  "otherCerts": {
+    "sectionLabel": "Evidencia Adicional",
+    "headingLine1": "Otros Certificados",
+    "headingLine2": "de Prueba.",
+    "verifiedBy": "Verificado por {{body}}",
+    "actions": {
+      "view": "Ver",
+      "pdf": "PDF"
+    },
+    "cards": {
+      "tensileStrength": {
+        "title": "Informe de Resistencia a la Tracción",
+        "body": "SGS India",
+        "type": "Mecánico"
+      },
+      "fireSafety": {
+        "title": "Informe de Seguridad contra Incendios (HB)",
+        "body": "ASTM Labs",
+        "type": "Seguridad"
+      },
+      "leadFree": {
+        "title": "Validación Libre de Plomo",
+        "body": "Control de Calidad Externo",
+        "type": "Salud"
+      },
+      "screwHolding": {
+        "title": "Capacidad de Retención de Tornillos",
+        "body": "Control de Calidad Interno",
+        "type": "Industrial"
+      },
+      "electricalInsulation": {
+        "title": "Aislamiento Eléctrico",
+        "body": "SGS India",
+        "type": "Seguridad"
+      },
+      "heatDeflection": {
+        "title": "Deflexión Térmica (HDT)",
+        "body": "SGS Labs",
+        "type": "Térmico"
+      }
+    }
+  },
+  "whyMatters": {
+    "sectionLabel": "Por Qué Importa",
+    "headingLine1": "Por Qué Estas Certificaciones",
+    "headingLine2": "Importan.",
+    "cards": {
+      "saferInteriors": {
+        "title": "Interiores Más Seguros",
+        "desc": "Las certificaciones libres de plomo y resistentes al fuego garantizan un entorno saludable y seguro para los ocupantes."
+      },
+      "longerLifespan": {
+        "title": "Mayor Vida Útil",
+        "desc": "Las pruebas de resistencia mecánica garantizan que el producto no se deformará, agrietará ni pudrirá durante décadas."
+      },
+      "architecturalTrust": {
+        "title": "Confianza Arquitectónica",
+        "desc": "Los datos estandarizados permiten a los arquitectos especificar Fixoboard con confianza científica."
+      },
+      "globalCompliance": {
+        "title": "Cumplimiento Global",
+        "desc": "Nuestras pruebas ASTM y SGS garantizan la compatibilidad con códigos y normas de construcción internacionales."
+      }
+    }
+  },
+  "cta": {
+    "sectionLabel": "Comenzar",
+    "headingLine1": "¿Listo para Materiales",
+    "headingLine2": "Certificados y Preparados para el Futuro?",
+    "description": "Descargue nuestros informes de prueba completos o hable directamente con nuestro equipo técnico para especificar Fixoboard con confianza.",
+    "primaryButton": "Contactar al Equipo Técnico",
+    "secondaryButton": "Descargar Todos los Certificados"
+  }
+}
