@@ -1,0 +1,24 @@
+{
+  "hero": {
+    "breadcrumbCurrent": "Noticias",
+    "sectionLabel": "Últimas Actualizaciones",
+    "headingLine1": "Noticias y",
+    "headingLine2": "Actualizaciones.",
+    "description": "Últimos anuncios, lanzamientos de productos y logros industriales de Fixoboard."
+  },
+  "filters": {
+    "all": "Todas las Actualizaciones",
+    "company": "Empresa",
+    "product": "Producto",
+    "certification": "Certificación",
+    "event": "Evento",
+    "press": "Prensa"
+  },
+  "card": {
+    "readMore": "Leer Más"
+  },
+  "grid": {
+    "emptyTitle": "No se Encontraron Actualizaciones.",
+    "emptyDescription": "Mantente atento a los últimos logros industriales de Fixoboard."
+  }
+}

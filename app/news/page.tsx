@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import {
   ChevronRight,
   Calendar,
@@ -14,6 +15,7 @@ import { NewsItem } from "../../types/product";
 const MotionDiv = motion.div as any;
 
 const NewsListingPage: React.FC = () => {
+  const { t } = useTranslation("news");
   const [items, setItems] = useState<NewsItem[]>([]);
   const [filter, setFilter] = useState<string>("All");
 
@@ -32,13 +34,16 @@ const NewsListingPage: React.FC = () => {
   );
 
   const categories = [
-    "All",
-    "Company",
-    "Product",
-    "Certification",
-    "Event",
-    "Press",
+    { value: "All", labelKey: "filters.all" },
+    { value: "Company", labelKey: "filters.company" },
+    { value: "Product", labelKey: "filters.product" },
+    { value: "Certification", labelKey: "filters.certification" },
+    { value: "Event", labelKey: "filters.event" },
+    { value: "Press", labelKey: "filters.press" },
   ];
+
+  const categoryLabelKey = (value: string) =>
+    categories.find((c) => c.value === value)?.labelKey ?? "filters.all";
 
   const formatDate = (dateStr: string) => {
     return new Date(dateStr).toLocaleDateString("en-US", {
@@ -70,32 +75,31 @@ const NewsListingPage: React.FC = () => {
             {/* Breadcrumb */}
             <div className="flex items-center justify-center gap-2 text-slate-400 text-xs mb-6">
               <Link to="/" className="hover:text-white transition-colors">
-                Home
+                {t("common:nav.home")}
               </Link>
               <ChevronRight size={12} />
-              <span className="text-white">News</span>
+              <span className="text-white">{t("hero.breadcrumbCurrent")}</span>
             </div>
 
             {/* Section label */}
             <div className="flex items-center justify-center gap-2 mb-6">
               <div className="w-6 h-0.5 bg-brand-blue" />
               <span className="text-brand-blue text-xs font-semibold uppercase tracking-[0.25em]">
-                Latest Updates
+                {t("hero.sectionLabel")}
               </span>
               <div className="w-6 h-0.5 bg-brand-blue" />
             </div>
 
             {/* Two-line heading */}
             <h1 className="font-display text-4xl md:text-5xl font-black text-white leading-tight mb-2">
-              News &
+              {t("hero.headingLine1")}
             </h1>
             <h1 className="font-display text-4xl md:text-5xl font-black text-brand-red leading-tight mb-6">
-              Updates.
+              {t("hero.headingLine2")}
             </h1>
 
             <p className="text-slate-400 text-lg max-w-2xl mx-auto leading-relaxed">
-              Latest announcements, product launches, and industrial
-              achievements from Fixoboard.
+              {t("hero.description")}
             </p>
           </MotionDiv>
         </div>
@@ -107,15 +111,15 @@ const NewsListingPage: React.FC = () => {
           <div className="flex flex-wrap gap-3">
             {categories.map((cat) => (
               <button
-                key={cat}
-                onClick={() => setFilter(cat)}
+                key={cat.value}
+                onClick={() => setFilter(cat.value)}
                 className={`px-5 py-2 rounded-full text-[11px] font-semibold uppercase tracking-wider border transition-all duration-200 ${
-                  filter === cat
+                  filter === cat.value
                     ? "bg-brand-blue text-white border-brand-blue shadow-lg"
                     : "bg-white text-slate-500 border-slate-200 hover:border-brand-blue hover:text-brand-blue"
                 }`}
               >
-                {cat === "All" ? "All Updates" : cat}
+                {t(cat.labelKey)}
               </button>
             ))}
           </div>
@@ -151,7 +155,7 @@ const NewsListingPage: React.FC = () => {
                       />
                       <div className="absolute top-4 left-4">
                         <span className="px-3 py-1 rounded-full text-[10px] font-semibold uppercase tracking-wider border bg-brand-blue/20 text-brand-blue border-brand-blue/30 backdrop-blur">
-                          {item.category}
+                          {t(categoryLabelKey(item.category))}
                         </span>
                       </div>
                     </Link>
@@ -192,7 +196,7 @@ const NewsListingPage: React.FC = () => {
                           to={`/news/${item.slug}`}
                           className="inline-flex items-center gap-2 text-sm font-semibold text-brand-blue hover:gap-4 transition-all duration-200"
                         >
-                          Read More <ArrowRight size={14} />
+                          {t("card.readMore")} <ArrowRight size={14} />
                         </Link>
                       </div>
                     </div>
@@ -207,10 +211,10 @@ const NewsListingPage: React.FC = () => {
                 <Newspaper size={28} />
               </div>
               <h3 className="font-display font-black text-slate-900 text-xl mb-2">
-                No Updates Found.
+                {t("grid.emptyTitle")}
               </h3>
               <p className="text-slate-500 text-sm">
-                Stay tuned for the latest industrial highlights from Fixoboard.
+                {t("grid.emptyDescription")}
               </p>
             </div>
           )}
