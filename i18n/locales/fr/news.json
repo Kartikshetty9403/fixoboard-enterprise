@@ -20,5 +20,27 @@
   "grid": {
     "emptyTitle": "Aucune Nouvelle Trouvée.",
     "emptyDescription": "Restez à l'écoute des dernières réalisations industrielles de Fixoboard."
+  },
+  "detail": {
+    "cta": {
+      "sectionLabel": "Restez Connecté",
+      "headingLine1": "Restez à la Pointe avec",
+      "headingLine2": "les Nouvelles Industrielles.",
+      "description": "Contactez notre équipe technique ou demandez un devis pour votre prochain projet.",
+      "contactButton": "Contacter l'Équipe Technique",
+      "allNewsButton": "Toutes les Actualités"
+    }
+  },
+  "meta": {
+    "readTime": "3 Min de Lecture"
+  },
+  "share": {
+    "button": "Partager l'Article"
+  },
+  "related": {
+    "sectionLabel": "Fraîchement Ajouté par Fixoboard",
+    "headingLine1": "Actualités",
+    "headingLine2": "Similaires.",
+    "viewAll": "Voir Toutes les Actualités"
   }
 }

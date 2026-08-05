@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from "react";
 import { useParams, Link, useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
+import { useTranslation } from "react-i18next";
 import {
   ChevronRight,
   Calendar,
@@ -16,6 +17,7 @@ import { NewsItem } from "../../../types/product";
 const MotionDiv = motion.div as any;
 
 const NewsDetailPage: React.FC = () => {
+  const { t } = useTranslation("news");
   const { slug } = useParams<{ slug: string }>();
   const navigate = useNavigate();
   const [item, setItem] = useState<NewsItem | null>(null);
@@ -87,11 +89,11 @@ const NewsDetailPage: React.FC = () => {
             {/* Breadcrumb */}
             <div className="flex items-center justify-center gap-2 text-slate-400 text-xs mb-6">
               <Link to="/" className="hover:text-white transition-colors">
-                Home
+                {t("common:nav.home")}
               </Link>
               <ChevronRight size={12} />
               <Link to="/news" className="hover:text-white transition-colors">
-                News
+                {t("hero.breadcrumbCurrent")}
               </Link>
               <ChevronRight size={12} />
               <span className="text-white truncate max-w-[200px]">
@@ -124,7 +126,7 @@ const NewsDetailPage: React.FC = () => {
               <div className="flex items-center gap-2">
                 <Clock size={13} className="text-brand-blue" />
                 <span className="text-xs font-semibold uppercase tracking-wider">
-                  3 Min Read
+                  {t("detail.meta.readTime")}
                 </span>
               </div>
             </div>
@@ -202,7 +204,7 @@ const NewsDetailPage: React.FC = () => {
             {/* Share button */}
             <button className="inline-flex items-center gap-2 bg-brand-dark hover:bg-brand-red text-white px-6 py-3 rounded-xl text-sm font-bold uppercase tracking-wider transition-all duration-200 shadow-lg">
               <Share2 size={15} />
-              Share Article
+              {t("detail.share.button")}
             </button>
           </div>
         </div>
@@ -218,21 +220,22 @@ const NewsDetailPage: React.FC = () => {
                 <div className="flex items-center gap-2 mb-6">
                   <div className="w-6 h-0.5 bg-brand-red" />
                   <span className="text-brand-red text-xs font-semibold uppercase tracking-[0.25em]">
-                    Fresh from Fixoboard
+                    {t("detail.related.sectionLabel")}
                   </span>
                 </div>
                 <h2 className="font-display text-3xl md:text-4xl font-black text-slate-900 leading-tight mb-2">
-                  Related
+                  {t("detail.related.headingLine1")}
                 </h2>
                 <h2 className="font-display text-3xl md:text-4xl font-black text-brand-red leading-tight">
-                  News.
+                  {t("detail.related.headingLine2")}
                 </h2>
               </div>
               <Link
                 to="/news"
                 className="inline-flex items-center gap-2 text-sm font-semibold text-brand-blue hover:gap-4 transition-all duration-200"
               >
-                View All Updates <ArrowLeft size={14} className="rotate-180" />
+                {t("detail.related.viewAll")}{" "}
+                <ArrowLeft size={14} className="rotate-180" />
               </Link>
             </div>
 
@@ -295,22 +298,21 @@ const NewsDetailPage: React.FC = () => {
               <div className="flex items-center justify-center gap-2 mb-6">
                 <div className="w-6 h-0.5 bg-brand-red" />
                 <span className="text-brand-red text-xs font-semibold uppercase tracking-[0.25em]">
-                  Stay Connected
+                  {t("detail.cta.sectionLabel")}
                 </span>
                 <div className="w-6 h-0.5 bg-brand-red" />
               </div>
 
               {/* Heading */}
               <h2 className="font-display text-3xl md:text-4xl font-black text-white leading-tight mb-2">
-                Stay Ahead with
+                {t("detail.cta.headingLine1")}
               </h2>
               <h2 className="font-display text-3xl md:text-4xl font-black text-brand-red leading-tight mb-6">
-                Industrial Updates.
+                {t("detail.cta.headingLine2")}
               </h2>
 
               <p className="text-slate-400 text-sm max-w-xl mx-auto leading-relaxed mb-10">
-                Get in touch with our technical team or request pricing for your
-                next project.
+                {t("detail.cta.description")}
               </p>
 
               {/* CTAs */}
@@ -319,7 +321,7 @@ const NewsDetailPage: React.FC = () => {
                   to="/contact"
                   className="inline-flex items-center gap-2 bg-brand-red hover:bg-brand-red-dark text-white px-6 py-3 rounded-xl text-sm font-bold uppercase tracking-wider transition-all hover:scale-[1.02] shadow-lg shadow-brand-red/20"
                 >
-                  Contact Technical Team{" "}
+                  {t("detail.cta.contactButton")}{" "}
                   <ArrowLeft size={15} className="rotate-180" />
                 </Link>
                 <Link
@@ -327,7 +329,7 @@ const NewsDetailPage: React.FC = () => {
                   className="inline-flex items-center gap-2 bg-white/10 border border-white/10 hover:bg-white/20 text-white px-6 py-3 rounded-xl text-sm font-bold uppercase tracking-wider transition-all duration-200"
                 >
                   <Newspaper size={15} />
-                  All News Updates
+                  {t("detail.cta.allNewsButton")}
                 </Link>
               </div>
             </div>

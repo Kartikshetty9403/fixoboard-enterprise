@@ -20,5 +20,27 @@
   "grid": {
     "emptyTitle": "No Updates Found.",
     "emptyDescription": "Stay tuned for the latest industrial highlights from Fixoboard."
+  },
+  "detail": {
+    "cta": {
+      "sectionLabel": "Stay Connected",
+      "headingLine1": "Stay Ahead with",
+      "headingLine2": "Industrial Updates.",
+      "description": "Get in touch with our technical team or request pricing for your next project.",
+      "contactButton": "Contact Technical Team",
+      "allNewsButton": "All News Updates"
+    }
+  },
+  "meta": {
+    "readTime": "3 Min Read"
+  },
+  "share": {
+    "button": "Share Article"
+  },
+  "related": {
+    "sectionLabel": "Fresh from Fixoboard",
+    "headingLine1": "Related",
+    "headingLine2": "News.",
+    "viewAll": "View All Updates"
   }
 }
