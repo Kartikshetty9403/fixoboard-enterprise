@@ -1,0 +1,20 @@
+{
+  "hero": {
+    "breadcrumbCurrent": "Gallery",
+    "sectionLabel": "Visual Showcase",
+    "headingLine1": "Our Work in",
+    "headingLine2": "Every Detail.",
+    "description": "A visual showcase of Fixoboard products, applications, and industrial installations across the globe."
+  },
+  "filters": {
+    "all": "All Visuals",
+    "product": "Product",
+    "application": "Application",
+    "manufacturing": "Manufacturing",
+    "installation": "Installation"
+  },
+  "grid": {
+    "emptyTitle": "No Visuals Found.",
+    "emptyDescription": "Gallery will be updated soon with new project highlights."
+  }
+}

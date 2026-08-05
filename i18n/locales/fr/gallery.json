@@ -1,0 +1,20 @@
+{
+  "hero": {
+    "breadcrumbCurrent": "Galerie",
+    "sectionLabel": "Vitrine Visuelle",
+    "headingLine1": "Notre Travail en",
+    "headingLine2": "Chaque Détail.",
+    "description": "Une vitrine visuelle des produits, applications et installations industrielles Fixoboard à travers le monde."
+  },
+  "filters": {
+    "all": "Toutes les Images",
+    "product": "Produit",
+    "application": "Application",
+    "manufacturing": "Fabrication",
+    "installation": "Installation"
+  },
+  "grid": {
+    "emptyTitle": "Aucune Image Trouvée.",
+    "emptyDescription": "La galerie sera bientôt mise à jour avec de nouveaux projets."
+  }
+}

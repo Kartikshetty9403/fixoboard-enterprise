@@ -1,0 +1,20 @@
+{
+  "hero": {
+    "breadcrumbCurrent": "Galería",
+    "sectionLabel": "Muestra Visual",
+    "headingLine1": "Nuestro Trabajo en",
+    "headingLine2": "Cada Detalle.",
+    "description": "Una muestra visual de los productos, aplicaciones e instalaciones industriales de Fixoboard en todo el mundo."
+  },
+  "filters": {
+    "all": "Todas las Imágenes",
+    "product": "Producto",
+    "application": "Aplicación",
+    "manufacturing": "Fabricación",
+    "installation": "Instalación"
+  },
+  "grid": {
+    "emptyTitle": "No se Encontraron Imágenes.",
+    "emptyDescription": "La galería se actualizará pronto con nuevos proyectos destacados."
+  }
+}
