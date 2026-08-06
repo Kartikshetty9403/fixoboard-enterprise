@@ -1,0 +1,103 @@
+{
+  "hero": {
+    "breadcrumbCurrent": "Contact",
+    "sectionLabel": "Contactez-Nous",
+    "headingLine1": "Construisons Quelque Chose",
+    "headingLine2": "de Durable Ensemble.",
+    "description": "Que vous soyez architecte, entrepreneur ou distributeur, nous sommes là pour vous aider. Contactez-nous et notre équipe vous répondra sous 24 heures."
+  },
+  "infoCards": {
+    "sectionLabel": "Nous Contacter",
+    "headingLine1": "Nous Sommes Toujours",
+    "headingLine2": "Là Pour Vous.",
+    "cards": {
+      "call": "Appelez-Nous",
+      "email": "Écrivez-Nous",
+      "visit": "Rendez-Nous Visite"
+    }
+  },
+  "inquiryForm": {
+    "sectionLabel": "Demandes",
+    "headingLine1": "Demandez un Devis",
+    "headingLine2": "ou Posez-Nous une Question.",
+    "cardTitle": "Demande / Devis",
+    "labels": {
+      "name": "Votre Nom *",
+      "email": "Adresse E-mail *",
+      "phone": "Numéro de Téléphone *",
+      "company": "Entreprise (Facultatif)",
+      "message": "Message *"
+    },
+    "placeholders": {
+      "name": "Nom Complet",
+      "email": "email@entreprise.com",
+      "phone": "+91 XXXXX XXXXX",
+      "company": "Nom de l'Entreprise",
+      "message": "Décrivez les exigences de votre projet, les quantités nécessaires ou toute question..."
+    },
+    "success": {
+      "title": "Merci !",
+      "message": "Votre demande a bien été reçue. Notre équipe technique vous contactera sous 24 heures."
+    },
+    "submitButton": "Envoyer la Demande",
+    "submittingButton": "Envoi en cours..."
+  },
+  "distributor": {
+    "title": "Devenez Partenaire",
+    "titleAccent": "Devenez Distributeur.",
+    "description": "Rejoignez le réseau PVC/WPC le plus innovant d'Inde. Nous nous développons dans plus de 20 états et recherchons des partenaires engagés pour grandir avec la Révolution Verte.",
+    "checklist": {
+      "support": "Soutien Industriel",
+      "marketing": "Supports Marketing",
+      "logistics": "Assistance Logistique"
+    },
+    "applyButton": "Demander un Partenariat",
+    "applySubject": "Demande de Partenariat",
+    "whatsapp": {
+      "title": "Connexion Directe",
+      "description": "Besoin d'une assistance technique immédiate ? Discutez directement avec notre équipe.",
+      "button": "Discuter sur WhatsApp"
+    }
+  },
+  "careers": {
+    "sectionLabel": "Carrières",
+    "headingLine1": "Travaillez Avec",
+    "headingLine2": "Nous.",
+    "description": "Rejoignez Atlantic Polymers Pvt. Ltd. et participez à l'avenir des matériaux de construction. Nous recherchons toujours des personnes motivées qui souhaitent évoluer avec nous.",
+    "cardTitle": "Postuler",
+    "labels": {
+      "fullName": "Nom Complet *",
+      "postAppliedFor": "Poste Souhaité *",
+      "email": "Adresse E-mail *",
+      "phone": "Numéro de Téléphone *",
+      "coverMessage": "Message de Motivation",
+      "upload": "Téléverser votre CV (PDF / DOC)"
+    },
+    "placeholders": {
+      "fullName": "Votre Nom",
+      "postAppliedFor": "ex. Responsable des Ventes Régional",
+      "email": "email@exemple.com",
+      "phone": "+91 XXXXX XXXXX",
+      "coverMessage": "Parlez-nous de votre expérience et de pourquoi vous souhaitez nous rejoindre..."
+    },
+    "upload": {
+      "prompt": "Cliquez pour téléverser votre CV",
+      "hint": "PDF, DOC ou DOCX — max 5 Mo"
+    },
+    "success": {
+      "title": "Candidature Envoyée !",
+      "message": "Notre équipe RH examinera votre profil et vous recontactera bientôt."
+    },
+    "submitButton": "Envoyer la Candidature",
+    "submittingButton": "Envoi en cours..."
+  },
+  "map": {
+    "sectionLabel": "Nous Trouver",
+    "headingLine1": "Venez Visiter Notre",
+    "headingLine2": "Bureau.",
+    "card": {
+      "title": "Notre Bureau",
+      "directionsLabel": "Itinéraire"
+    }
+  }
+}

@@ -1,6 +1,7 @@
 import React, { useState, useRef } from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
+import { useTranslation } from "react-i18next";
 import {
   Send,
   Phone,
@@ -22,6 +23,7 @@ const MotionDiv = motion.div as any;
 const MotionSection = motion.section as any;
 
 const ContactPage: React.FC = () => {
+  const { t } = useTranslation("contact");
   type FormStatus = "idle" | "submitting" | "success" | "error";
 
   const [inquiryData, setInquiryData] = useState({
@@ -135,20 +137,20 @@ const ContactPage: React.FC = () => {
 
   const contactInfo = [
     {
+      key: "call",
       icon: <Phone className="text-brand-blue" size={22} />,
-      title: "Call Us",
       details: ["+91 9930349472", "+91 9930349421"],
       link: "tel:+919930349472",
     },
     {
+      key: "email",
       icon: <Mail className="text-brand-blue" size={22} />,
-      title: "Email Us",
       details: ["info@fixoboard.com"],
       link: "mailto:info@fixoboard.com",
     },
     {
+      key: "visit",
       icon: <MapPin className="text-brand-blue" size={22} />,
-      title: "Visit Us",
       details: [
         "Sejal Encasa, Office No. 4A, 4th Floor, S.V. Road, Kandivali (W), Mumbai - 400067",
       ],
@@ -181,33 +183,31 @@ const ContactPage: React.FC = () => {
           >
             <div className="flex items-center justify-center gap-2 text-slate-400 text-xs mb-6">
               <Link to="/" className="hover:text-white transition-colors">
-                Home
+                {t("common:nav.home")}
               </Link>
               <ChevronRight size={12} />
-              <span className="text-white">Contact</span>
+              <span className="text-white">{t("hero.breadcrumbCurrent")}</span>
             </div>
 
             {/* Section label */}
             <div className="flex items-center justify-center gap-2 mb-6">
               <div className="w-6 h-0.5 bg-brand-red" />
               <span className="text-brand-red text-xs font-semibold uppercase tracking-[0.25em]">
-                Get In Touch
+                {t("hero.sectionLabel")}
               </span>
               <div className="w-6 h-0.5 bg-brand-red" />
             </div>
 
             {/* Two-line heading */}
             <h1 className="font-display text-4xl md:text-5xl font-black text-white leading-tight mb-2">
-              Let's Build Something
+              {t("hero.headingLine1")}
             </h1>
             <h1 className="font-display text-4xl md:text-5xl font-black text-brand-red leading-tight mb-6">
-              Sustainable Together.
+              {t("hero.headingLine2")}
             </h1>
 
             <p className="text-slate-400 text-base leading-relaxed max-w-2xl mx-auto">
-              Whether you're an architect, contractor, or distributor — we're
-              here to help. Reach out and our team will get back to you within
-              24 hours.
+              {t("hero.description")}
             </p>
           </MotionDiv>
         </div>
@@ -220,22 +220,22 @@ const ContactPage: React.FC = () => {
           <div className="flex items-center justify-center gap-2 mb-4">
             <div className="w-6 h-0.5 bg-brand-blue" />
             <span className="text-brand-blue text-xs font-semibold uppercase tracking-[0.25em]">
-              Reach Out
+              {t("infoCards.sectionLabel")}
             </span>
             <div className="w-6 h-0.5 bg-brand-blue" />
           </div>
 
           <h2 className="font-display text-3xl md:text-4xl font-black text-slate-900 leading-tight text-center mb-2">
-            We're Always
+            {t("infoCards.headingLine1")}
           </h2>
           <h2 className="font-display text-3xl md:text-4xl font-black text-brand-red leading-tight text-center mb-16">
-            Here For You.
+            {t("infoCards.headingLine2")}
           </h2>
 
           <div className="grid md:grid-cols-3 gap-8">
             {contactInfo.map((info, idx) => (
               <MotionDiv
-                key={idx}
+                key={info.key}
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
@@ -253,7 +253,7 @@ const ContactPage: React.FC = () => {
                 </div>
 
                 <h3 className="font-display text-lg font-black text-slate-900 mb-4">
-                  {info.title}
+                  {t(`infoCards.cards.${info.key}`)}
                 </h3>
 
                 <div className="space-y-1">
@@ -280,15 +280,15 @@ const ContactPage: React.FC = () => {
           <div className="flex items-center gap-2 mb-4">
             <div className="w-6 h-0.5 bg-brand-red" />
             <span className="text-brand-red text-xs font-semibold uppercase tracking-[0.25em]">
-              Inquiries
+              {t("inquiryForm.sectionLabel")}
             </span>
           </div>
 
           <h2 className="font-display text-3xl md:text-4xl font-black text-slate-900 leading-tight mb-2">
-            Request a Quote
+            {t("inquiryForm.headingLine1")}
           </h2>
           <h2 className="font-display text-3xl md:text-4xl font-black text-brand-red leading-tight mb-16">
-            or Ask Us Anything.
+            {t("inquiryForm.headingLine2")}
           </h2>
 
           <div className="grid lg:grid-cols-3 gap-12">
@@ -307,9 +307,11 @@ const ContactPage: React.FC = () => {
                     <MessageSquare size={22} />
                   </div>
                   <h3 className="font-display text-2xl font-black text-slate-900">
-                    Inquiry / Quote Request
+                    {t("inquiryForm.cardTitle")}
                   </h3>
                 </div>
+
+                {/* Section label + heading (add above the card if not already present in your layout — see note below) */}
 
                 {/* Success state */}
                 {inquiryStatus === "success" ? (
@@ -323,11 +325,10 @@ const ContactPage: React.FC = () => {
                       <CheckCircle2 className="text-green-500" size={32} />
                     </div>
                     <h4 className="font-display text-xl font-black text-slate-900 mb-2">
-                      Thank You!
+                      {t("inquiryForm.success.title")}
                     </h4>
                     <p className="text-slate-500 text-sm leading-relaxed">
-                      Your inquiry has been received. Our technical team will
-                      contact you within 24 hours.
+                      {t("inquiryForm.success.message")}
                     </p>
                   </MotionDiv>
                 ) : (
@@ -338,7 +339,7 @@ const ContactPage: React.FC = () => {
                     {/* Name */}
                     <div className="space-y-2">
                       <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                        Your Name *
+                        {t("inquiryForm.labels.name")}
                       </label>
                       <input
                         required
@@ -346,17 +347,17 @@ const ContactPage: React.FC = () => {
                         name="name"
                         value={inquiryData.name}
                         onChange={handleInquiryChange}
-                        placeholder="Full Name"
+                        placeholder={t("inquiryForm.placeholders.name")}
                         className="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm
-       focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
-       transition-all"
+                        focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
+                        transition-all"
                       />
                     </div>
 
                     {/* Email */}
                     <div className="space-y-2">
                       <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                        Email Address *
+                        {t("inquiryForm.labels.email")}
                       </label>
                       <input
                         required
@@ -364,7 +365,7 @@ const ContactPage: React.FC = () => {
                         name="email"
                         value={inquiryData.email}
                         onChange={handleInquiryChange}
-                        placeholder="email@company.com"
+                        placeholder={t("inquiryForm.placeholders.email")}
                         className="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm
                              focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
                              transition-all"
@@ -374,7 +375,7 @@ const ContactPage: React.FC = () => {
                     {/* Phone */}
                     <div className="space-y-2">
                       <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                        Phone Number *
+                        {t("inquiryForm.labels.phone")}
                       </label>
                       <input
                         required
@@ -382,7 +383,7 @@ const ContactPage: React.FC = () => {
                         name="phone"
                         value={inquiryData.phone}
                         onChange={handleInquiryChange}
-                        placeholder="+91 XXXXX XXXXX"
+                        placeholder={t("inquiryForm.placeholders.phone")}
                         className="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm
                            focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
                                transition-all"
@@ -392,14 +393,14 @@ const ContactPage: React.FC = () => {
                     {/* Company */}
                     <div className="space-y-2">
                       <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                        Company (Optional)
+                        {t("inquiryForm.labels.company")}
                       </label>
                       <input
                         type="text"
                         name="company"
                         value={inquiryData.company}
                         onChange={handleInquiryChange}
-                        placeholder="Business Name"
+                        placeholder={t("inquiryForm.placeholders.company")}
                         className="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm
                              focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
                              transition-all"
@@ -409,7 +410,7 @@ const ContactPage: React.FC = () => {
                     {/* Message */}
                     <div className="md:col-span-2 space-y-2">
                       <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                        Message *
+                        {t("inquiryForm.labels.message")}
                       </label>
                       <textarea
                         required
@@ -417,7 +418,7 @@ const ContactPage: React.FC = () => {
                         name="message"
                         value={inquiryData.message}
                         onChange={handleInquiryChange}
-                        placeholder="Describe your project requirements, quantities needed, or any questions..."
+                        placeholder={t("inquiryForm.placeholders.message")}
                         className="w-full bg-white border border-slate-200 rounded-xl px-4 py-3 text-sm
                              focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
                              transition-all resize-none"
@@ -440,8 +441,8 @@ const ContactPage: React.FC = () => {
                          disabled:opacity-60 disabled:cursor-not-allowed disabled:hover:scale-100"
                       >
                         {inquiryStatus === "submitting"
-                          ? "Sending..."
-                          : "Submit Inquiry"}{" "}
+                          ? t("inquiryForm.submittingButton")
+                          : t("inquiryForm.submitButton")}{" "}
                         <Send size={15} />
                       </button>
                     </div>
@@ -469,55 +470,55 @@ const ContactPage: React.FC = () => {
                   </div>
 
                   <h3 className="font-display text-xl font-black text-white mb-2">
-                    Partner With Us
+                    {t("distributor.title")}
                   </h3>
                   <p className="font-display text-xl font-black text-brand-red mb-6">
-                    Become a Distributor.
+                    {t("distributor.titleAccent")}
                   </p>
 
                   <p className="text-slate-400 text-sm leading-relaxed mb-8">
-                    Join India's most innovative PVC/WPC network. We're
-                    expanding across 20+ states and seeking committed partners
-                    to grow with the Green Revolution.
+                    {t("distributor.description")}
                   </p>
 
                   <ul className="space-y-3 mb-8">
-                    {[
-                      "Industrial Support",
-                      "Marketing Collaterals",
-                      "Logistics Assistance",
-                    ].map((item) => (
-                      <li
-                        key={item}
-                        className="flex items-center gap-3 text-sm text-slate-300"
-                      >
-                        <CheckCircle2
-                          size={15}
-                          className="text-brand-blue shrink-0"
-                        />
-                        {item}
-                      </li>
-                    ))}
+                    {(["support", "marketing", "logistics"] as const).map(
+                      (key) => (
+                        <li
+                          key={key}
+                          className="flex items-center gap-3 text-sm text-slate-300"
+                        >
+                          <CheckCircle2
+                            size={15}
+                            className="text-brand-blue shrink-0"
+                          />
+                          {t(`distributor.checklist.${key}`)}
+                        </li>
+                      ),
+                    )}
                   </ul>
 
-                  <Link
-                    to="/contact"
+                  <a
+                    href={`https://mail.google.com/mail/?view=cm&fs=1&to=info@fixoboard.com&su=${encodeURIComponent(
+                      t("distributor.applySubject"),
+                    )}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 bg-brand-blue hover:bg-brand-blue-dark text-white
                          px-6 py-3 rounded-xl text-sm font-bold uppercase tracking-wider
                          transition-all w-full justify-center"
                   >
-                    Apply for Distributorship <ArrowRight size={15} />
-                  </Link>
+                    {t("distributor.applyButton")} <ArrowRight size={15} />
+                  </a>
                 </div>
               </div>
 
               {/* WhatsApp card */}
               <div className="bg-slate-50 rounded-2xl p-8 border border-slate-100">
                 <h4 className="font-display text-lg font-black text-slate-900 mb-1">
-                  Direct Connect
+                  {t("distributor.whatsapp.title")}
                 </h4>
                 <p className="text-slate-500 text-sm mb-6">
-                  Need instant technical support? Chat with our team directly.
+                  {t("distributor.whatsapp.description")}
                 </p>
 
                 <a
@@ -528,7 +529,7 @@ const ContactPage: React.FC = () => {
                        px-6 py-3 rounded-xl text-sm font-bold uppercase tracking-wider
                        transition-all w-full justify-center shadow-lg shadow-green-600/20"
                 >
-                  Chat on WhatsApp <ArrowRight size={15} />
+                  {t("distributor.whatsapp.button")} <ArrowRight size={15} />
                 </a>
               </div>
             </MotionDiv>
@@ -550,20 +551,18 @@ const ContactPage: React.FC = () => {
             <div className="flex items-center justify-center gap-2 mb-4">
               <div className="w-6 h-0.5 bg-brand-red" />
               <span className="text-brand-red text-xs font-semibold uppercase tracking-[0.25em]">
-                Careers
+                {t("careers.sectionLabel")}
               </span>
               <div className="w-6 h-0.5 bg-brand-red" />
             </div>
             <h2 className="font-display text-3xl md:text-4xl font-black text-slate-900 leading-tight mb-2">
-              Work With
+              {t("careers.headingLine1")}
             </h2>
             <h2 className="font-display text-3xl md:text-4xl font-black text-brand-red leading-tight mb-6">
-              Us.
+              {t("careers.headingLine2")}
             </h2>
             <p className="text-slate-500 text-sm leading-relaxed">
-              Join Atlantic Polymers Pvt. Ltd. and be part of the future of
-              building materials. We're always looking for driven people who
-              want to grow with us.
+              {t("careers.description")}
             </p>
           </MotionDiv>
 
@@ -582,7 +581,7 @@ const ContactPage: React.FC = () => {
                   <Briefcase size={22} />
                 </div>
                 <h3 className="font-display text-2xl font-black text-slate-900">
-                  Apply Now
+                  {t("careers.cardTitle")}
                 </h3>
               </div>
 
@@ -598,11 +597,10 @@ const ContactPage: React.FC = () => {
                     <CheckCircle2 className="text-brand-blue" size={32} />
                   </div>
                   <h4 className="font-display text-xl font-black text-slate-900 mb-2">
-                    Application Sent!
+                    {t("careers.success.title")}
                   </h4>
                   <p className="text-slate-500 text-sm leading-relaxed">
-                    Our HR team will review your profile and get back to you
-                    soon.
+                    {t("careers.success.message")}
                   </p>
                 </MotionDiv>
               ) : (
@@ -611,7 +609,7 @@ const ContactPage: React.FC = () => {
                   <div className="grid md:grid-cols-2 gap-6">
                     <div className="space-y-2">
                       <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                        Full Name *
+                        {t("careers.labels.fullName")}
                       </label>
                       <input
                         required
@@ -619,7 +617,7 @@ const ContactPage: React.FC = () => {
                         name="fullName"
                         value={careerData.fullName}
                         onChange={handleCareerChange}
-                        placeholder="Your Name"
+                        placeholder={t("careers.placeholders.fullName")}
                         className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm
                         focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
                         transition-all"
@@ -627,7 +625,7 @@ const ContactPage: React.FC = () => {
                     </div>
                     <div className="space-y-2">
                       <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                        Post Applied For *
+                        {t("careers.labels.postAppliedFor")}
                       </label>
                       <input
                         required
@@ -635,7 +633,7 @@ const ContactPage: React.FC = () => {
                         name="postAppliedFor"
                         value={careerData.postAppliedFor}
                         onChange={handleCareerChange}
-                        placeholder="e.g. Area Sales Manager"
+                        placeholder={t("careers.placeholders.postAppliedFor")}
                         className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm
                              focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
                              transition-all"
@@ -647,7 +645,7 @@ const ContactPage: React.FC = () => {
                   <div className="grid md:grid-cols-2 gap-6">
                     <div className="space-y-2">
                       <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                        Email Address *
+                        {t("careers.labels.email")}
                       </label>
                       <input
                         required
@@ -655,7 +653,7 @@ const ContactPage: React.FC = () => {
                         name="email"
                         value={careerData.email}
                         onChange={handleCareerChange}
-                        placeholder="email@example.com"
+                        placeholder={t("careers.placeholders.email")}
                         className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm
                              focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
                              transition-all"
@@ -663,7 +661,7 @@ const ContactPage: React.FC = () => {
                     </div>
                     <div className="space-y-2">
                       <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                        Phone Number *
+                        {t("careers.labels.phone")}
                       </label>
                       <input
                         required
@@ -671,7 +669,7 @@ const ContactPage: React.FC = () => {
                         name="phone"
                         value={careerData.phone}
                         onChange={handleCareerChange}
-                        placeholder="+91 XXXXX XXXXX"
+                        placeholder={t("careers.placeholders.phone")}
                         className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm
                         focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
                         transition-all"
@@ -682,14 +680,14 @@ const ContactPage: React.FC = () => {
                   {/* Cover message */}
                   <div className="space-y-2">
                     <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                      Cover Message
+                      {t("careers.labels.coverMessage")}
                     </label>
                     <textarea
                       rows={4}
                       name="coverMessage"
                       value={careerData.coverMessage}
                       onChange={handleCareerChange}
-                      placeholder="Tell us about your experience and why you'd like to join us..."
+                      placeholder={t("careers.placeholders.coverMessage")}
                       className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm
                            focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
                            transition-all resize-none"
@@ -699,7 +697,7 @@ const ContactPage: React.FC = () => {
                   {/* File upload */}
                   <div className="space-y-2">
                     <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                      Upload CV (PDF / DOC)
+                      {t("careers.labels.upload")}
                     </label>
 
                     {/* Hidden real input */}
@@ -750,10 +748,10 @@ const ContactPage: React.FC = () => {
                             />
                           </div>
                           <p className="text-slate-500 text-sm font-medium mb-1">
-                            Click to upload your CV
+                            {t("careers.upload.prompt")}
                           </p>
                           <p className="text-slate-400 text-xs">
-                            PDF, DOC, or DOCX — max 5MB
+                            {t("careers.upload.hint")}
                           </p>
                         </>
                       )}
@@ -776,8 +774,8 @@ const ContactPage: React.FC = () => {
                       disabled:opacity-60 disabled:cursor-not-allowed"
                     >
                       {careerStatus === "submitting"
-                        ? "Submitting..."
-                        : "Submit Application"}{" "}
+                        ? t("careers.submittingButton")
+                        : t("careers.submitButton")}{" "}
                       <Briefcase size={15} />
                     </button>
                   </div>
@@ -802,15 +800,15 @@ const ContactPage: React.FC = () => {
             <div className="flex items-center justify-center gap-2 mb-4">
               <div className="w-6 h-0.5 bg-brand-blue" />
               <span className="text-brand-blue text-xs font-semibold uppercase tracking-[0.25em]">
-                Find Us
+                {t("map.sectionLabel")}
               </span>
               <div className="w-6 h-0.5 bg-brand-blue" />
             </div>
             <h2 className="font-display text-3xl md:text-4xl font-black text-slate-900 leading-tight mb-2">
-              Come Visit Our
+              {t("map.headingLine1")}
             </h2>
             <h2 className="font-display text-3xl md:text-4xl font-black text-brand-red leading-tight mb-6">
-              Office.
+              {t("map.headingLine2")}
             </h2>
             <p className="text-slate-500 text-sm leading-relaxed">
               Sejal Encasa, Office No. 4A, 4th Floor, S.V. Road, Kandivali
@@ -843,7 +841,7 @@ const ContactPage: React.FC = () => {
                 <Navigation className="text-brand-blue" size={18} />
               </div>
               <h4 className="font-display font-black text-slate-900 text-base mb-1">
-                Our Office
+                {t("map.card.title")}
               </h4>
               <p className="text-slate-500 text-xs leading-relaxed mb-4">
                 Sejal Encasa, Office No. 4A, 4th Floor, Kandivali (West), Mumbai
@@ -856,7 +854,7 @@ const ContactPage: React.FC = () => {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 text-sm font-semibold text-brand-blue hover:gap-4 transition-all duration-200"
               >
-                Get Directions <ArrowRight size={14} />
+                {t("map.card.directionsLabel")} <ArrowRight size={14} />
               </a>
             </div>
           </MotionDiv>

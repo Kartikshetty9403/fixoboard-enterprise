@@ -1,0 +1,103 @@
+{
+  "hero": {
+    "breadcrumbCurrent": "Contact",
+    "sectionLabel": "Get In Touch",
+    "headingLine1": "Let's Build Something",
+    "headingLine2": "Sustainable Together.",
+    "description": "Whether you're an architect, contractor, or distributor — we're here to help. Reach out and our team will get back to you within 24 hours."
+  },
+  "infoCards": {
+    "sectionLabel": "Reach Out",
+    "headingLine1": "We're Always",
+    "headingLine2": "Here For You.",
+    "cards": {
+      "call": "Call Us",
+      "email": "Email Us",
+      "visit": "Visit Us"
+    }
+  },
+  "inquiryForm": {
+    "sectionLabel": "Inquiries",
+    "headingLine1": "Request a Quote",
+    "headingLine2": "or Ask Us Anything.",
+    "cardTitle": "Inquiry / Quote Request",
+    "labels": {
+      "name": "Your Name *",
+      "email": "Email Address *",
+      "phone": "Phone Number *",
+      "company": "Company (Optional)",
+      "message": "Message *"
+    },
+    "placeholders": {
+      "name": "Full Name",
+      "email": "email@company.com",
+      "phone": "+91 XXXXX XXXXX",
+      "company": "Business Name",
+      "message": "Describe your project requirements, quantities needed, or any questions..."
+    },
+    "success": {
+      "title": "Thank You!",
+      "message": "Your inquiry has been received. Our technical team will contact you within 24 hours."
+    },
+    "submitButton": "Submit Inquiry",
+    "submittingButton": "Sending..."
+  },
+  "distributor": {
+    "title": "Partner With Us",
+    "titleAccent": "Become a Distributor.",
+    "description": "Join India's most innovative PVC/WPC network. We're expanding across 20+ states and seeking committed partners to grow with the Green Revolution.",
+    "checklist": {
+      "support": "Industrial Support",
+      "marketing": "Marketing Collaterals",
+      "logistics": "Logistics Assistance"
+    },
+    "applyButton": "Apply for Distributorship",
+    "applySubject": "Distributorship Inquiry",
+    "whatsapp": {
+      "title": "Direct Connect",
+      "description": "Need instant technical support? Chat with our team directly.",
+      "button": "Chat on WhatsApp"
+    }
+  },
+  "careers": {
+    "sectionLabel": "Careers",
+    "headingLine1": "Work With",
+    "headingLine2": "Us.",
+    "description": "Join Atlantic Polymers Pvt. Ltd. and be part of the future of building materials. We're always looking for driven people who want to grow with us.",
+    "cardTitle": "Apply Now",
+    "labels": {
+      "fullName": "Full Name *",
+      "postAppliedFor": "Post Applied For *",
+      "email": "Email Address *",
+      "phone": "Phone Number *",
+      "coverMessage": "Cover Message",
+      "upload": "Upload CV (PDF / DOC)"
+    },
+    "placeholders": {
+      "fullName": "Your Name",
+      "postAppliedFor": "e.g. Area Sales Manager",
+      "email": "email@example.com",
+      "phone": "+91 XXXXX XXXXX",
+      "coverMessage": "Tell us about your experience and why you'd like to join us..."
+    },
+    "upload": {
+      "prompt": "Click to upload your CV",
+      "hint": "PDF, DOC, or DOCX — max 5MB"
+    },
+    "success": {
+      "title": "Application Sent!",
+      "message": "Our HR team will review your profile and get back to you soon."
+    },
+    "submitButton": "Submit Application",
+    "submittingButton": "Submitting..."
+  },
+  "map": {
+    "sectionLabel": "Find Us",
+    "headingLine1": "Come Visit Our",
+    "headingLine2": "Office.",
+    "card": {
+      "title": "Our Office",
+      "directionsLabel": "Get Directions"
+    }
+  }
+}
