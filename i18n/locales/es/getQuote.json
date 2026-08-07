@@ -1,0 +1,118 @@
+{
+  "hero": {
+    "breadcrumbCurrent": "Solicitar Cotización",
+    "sectionLabel": "Solicitar una Cotización",
+    "headingLine1": "Precios Adaptados a",
+    "headingLine2": "Su Requerimiento.",
+    "description": "Comparta sus necesidades de producto y detalles de aplicación. Nuestro equipo se pondrá en contacto con usted con la solución más adecuada y precios específicos para su proyecto."
+  },
+  "trustStrip": {
+    "response": "Respuesta en 24h",
+    "sgsTested": "Productos Probados por SGS",
+    "pricingSupport": "Soporte de Precios de Proyecto",
+    "applicationAdvice": "Asesoría de Aplicación"
+  },
+  "form": {
+    "sectionLabel": "Comenzar",
+    "headingLine1": "Cuéntenos su",
+    "headingLine2": "Requerimiento.",
+    "description": "Complete el formulario a continuación y nuestro equipo de ventas técnicas preparará una cotización personalizada para su proyecto.",
+    "success": {
+      "title": "¡Cotización Solicitada!",
+      "description": "Gracias por su interés en Fixoboard. Nuestro equipo de ventas técnicas revisará su requerimiento y se pondrá en contacto con usted dentro de las 24 horas.",
+      "continueLink": "Seguir Explorando Productos"
+    },
+    "labels": {
+      "fullName": "Nombre Completo *",
+      "companyName": "Nombre de la Empresa",
+      "email": "Correo Electrónico *",
+      "phone": "Número de Teléfono *",
+      "productCategory": "Categoría de Producto *",
+      "application": "Aplicación *",
+      "quantity": "Cantidad Requerida",
+      "thicknessSize": "Grosor / Tamaño (Opcional)",
+      "message": "Mensaje del Proyecto / Requerimientos"
+    },
+    "placeholders": {
+      "fullName": "Nombre Apellido",
+      "companyName": "Nombre de su empresa",
+      "email": "nombre@empresa.com",
+      "phone": "+91 XXXXX XXXXX",
+      "quantity": "ej. 100 Láminas / 20 Puertas",
+      "thicknessSize": "ej. 18mm, 8x4ft",
+      "message": "Cuéntenos más sobre el cronograma de su proyecto, ubicación o cualquier requerimiento específico..."
+    },
+    "selectPlaceholders": {
+      "productCategory": "Seleccionar Categoría",
+      "application": "Seleccionar Aplicación"
+    },
+    "productCategoryOptions": {
+      "pvcWpcPly": "PVC / WPC Ply",
+      "wpcDoor": "Puerta WPC",
+      "prelaminatePly": "Contrachapado Prelaminado",
+      "wpcDoorFrames": "Marcos de Puerta WPC",
+      "pvcMarbleSheets": "Láminas de Mármol PVC"
+    },
+    "applicationOptions": {
+      "kitchen": "Cocina",
+      "wardrobe": "Armario y Gabinete",
+      "office": "Oficina",
+      "grills": "Rejillas WPC",
+      "threeDPanels": "Paneles de Pared 3D",
+      "shuttering": "Encofrado y Centrado",
+      "other": "Otro"
+    },
+    "submitButton": "Solicitar Cotización",
+    "submittingButton": "Procesando..."
+  },
+  "process": {
+    "sectionLabel": "Nuestro Proceso",
+    "headingLine1": "¿Qué Sucede Después",
+    "headingLine2": "de su Envío?",
+    "stepLabel": "Paso",
+    "steps": [
+      {
+        "key": "review",
+        "step": "01",
+        "title": "Revisión Interna",
+        "desc": "Nuestro equipo revisa sus requerimientos de material específicos y el alcance del proyecto."
+      },
+      {
+        "key": "suitability",
+        "step": "02",
+        "title": "Verificación de Idoneidad",
+        "desc": "Nos aseguramos de que las especificaciones y el grado elegidos coincidan perfectamente con su aplicación."
+      },
+      {
+        "key": "pricing",
+        "step": "03",
+        "title": "Borrador de Precio",
+        "desc": "Calculamos precios al por mayor y de proyecto según la cantidad y disponibilidad."
+      },
+      {
+        "key": "contact",
+        "step": "04",
+        "title": "Contacto Directo",
+        "desc": "Un experto en ventas técnicas se pondrá en contacto con la oferta final personalizada."
+      }
+    ]
+  },
+  "assistance": {
+    "sectionLabel": "Contáctenos",
+    "headingLine1": "¿Necesita Asistencia",
+    "headingLine2": "Inmediata?",
+    "orDivider": "o",
+    "phoneCard": {
+      "label": "Llamar a Ventas Técnicas"
+    },
+    "emailCard": {
+      "label": "Correo Directo"
+    }
+  },
+  "trustSignals": {
+    "sgsCertified": "Certificado SGS",
+    "leadFree": "100% Libre de Plomo",
+    "panIndia": "Distribución en Toda India",
+    "legacy": "Más de 30 Años de Legado"
+  }
+}

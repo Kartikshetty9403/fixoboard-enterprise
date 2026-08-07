@@ -1,0 +1,118 @@
+{
+  "hero": {
+    "breadcrumbCurrent": "Demander un Devis",
+    "sectionLabel": "Demander un Devis",
+    "headingLine1": "Des Tarifs Adaptés à",
+    "headingLine2": "Votre Besoin.",
+    "description": "Partagez vos besoins en produits et les détails de votre application. Notre équipe vous contactera avec la solution la plus adaptée et une tarification spécifique à votre projet."
+  },
+  "trustStrip": {
+    "response": "Réponse sous 24h",
+    "sgsTested": "Produits Testés SGS",
+    "pricingSupport": "Support Tarifaire Projet",
+    "applicationAdvice": "Conseil d'Application"
+  },
+  "form": {
+    "sectionLabel": "Commencer",
+    "headingLine1": "Parlez-nous de Votre",
+    "headingLine2": "Besoin.",
+    "description": "Remplissez le formulaire ci-dessous et notre équipe commerciale technique préparera un devis personnalisé pour votre projet.",
+    "success": {
+      "title": "Devis Demandé !",
+      "description": "Merci de votre intérêt pour Fixoboard. Notre équipe commerciale technique examinera votre besoin et vous contactera sous 24 heures.",
+      "continueLink": "Continuer à Parcourir les Produits"
+    },
+    "labels": {
+      "fullName": "Nom Complet *",
+      "companyName": "Nom de l'Entreprise",
+      "email": "Adresse E-mail *",
+      "phone": "Numéro de Téléphone *",
+      "productCategory": "Catégorie de Produit *",
+      "application": "Application *",
+      "quantity": "Quantité Requise",
+      "thicknessSize": "Épaisseur / Taille (Facultatif)",
+      "message": "Message du Projet / Exigences"
+    },
+    "placeholders": {
+      "fullName": "Prénom Nom",
+      "companyName": "Nom de votre entreprise",
+      "email": "nom@entreprise.com",
+      "phone": "+91 XXXXX XXXXX",
+      "quantity": "ex. 100 Panneaux / 20 Portes",
+      "thicknessSize": "ex. 18mm, 8x4ft",
+      "message": "Parlez-nous davantage du calendrier de votre projet, du lieu ou de toute exigence spécifique..."
+    },
+    "selectPlaceholders": {
+      "productCategory": "Sélectionner une Catégorie",
+      "application": "Sélectionner une Application"
+    },
+    "productCategoryOptions": {
+      "pvcWpcPly": "PVC / WPC Ply",
+      "wpcDoor": "Porte WPC",
+      "prelaminatePly": "Contreplaqué Préstratifié",
+      "wpcDoorFrames": "Cadres de Porte WPC",
+      "pvcMarbleSheets": "Plaques Marbre PVC"
+    },
+    "applicationOptions": {
+      "kitchen": "Cuisine",
+      "wardrobe": "Armoire et Placard",
+      "office": "Bureau",
+      "grills": "Grilles WPC",
+      "threeDPanels": "Panneaux Muraux 3D",
+      "shuttering": "Coffrage et Étayage",
+      "other": "Autre"
+    },
+    "submitButton": "Demander un Devis",
+    "submittingButton": "Traitement en cours..."
+  },
+  "process": {
+    "sectionLabel": "Notre Processus",
+    "headingLine1": "Que se Passe-t-il Après",
+    "headingLine2": "Votre Envoi ?",
+    "stepLabel": "Étape",
+    "steps": [
+      {
+        "key": "review",
+        "step": "01",
+        "title": "Examen Interne",
+        "desc": "Notre équipe examine vos exigences spécifiques en matériaux et le périmètre du projet."
+      },
+      {
+        "key": "suitability",
+        "step": "02",
+        "title": "Vérification d'Adéquation",
+        "desc": "Nous nous assurons que les spécifications et la qualité choisies correspondent parfaitement à votre application."
+      },
+      {
+        "key": "pricing",
+        "step": "03",
+        "title": "Ébauche Tarifaire",
+        "desc": "Nous calculons les tarifs en gros et par projet selon la quantité et la disponibilité."
+      },
+      {
+        "key": "contact",
+        "step": "04",
+        "title": "Contact Direct",
+        "desc": "Un expert commercial technique vous contacte avec l'offre finale personnalisée."
+      }
+    ]
+  },
+  "assistance": {
+    "sectionLabel": "Contactez-nous",
+    "headingLine1": "Besoin d'une Assistance",
+    "headingLine2": "Immédiate ?",
+    "orDivider": "ou",
+    "phoneCard": {
+      "label": "Appeler le Service Technique"
+    },
+    "emailCard": {
+      "label": "E-mail Direct"
+    }
+  },
+  "trustSignals": {
+    "sgsCertified": "Certifié SGS",
+    "leadFree": "100% Sans Plomb",
+    "panIndia": "Distribution Pan-Indienne",
+    "legacy": "Plus de 30 Ans d'Héritage"
+  }
+}

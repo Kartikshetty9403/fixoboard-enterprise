@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { Link } from "react-router-dom";
+import { useTranslation } from "react-i18next";
 import {
   Send,
   ChevronRight,
@@ -21,6 +22,7 @@ import {
 const MotionDiv = motion.div as any;
 
 const GetQuotePage: React.FC = () => {
+  const { t } = useTranslation("getQuote");
   type FormStatus = "idle" | "submitting" | "success" | "error";
 
   const [quoteData, setQuoteData] = useState({
@@ -103,33 +105,31 @@ const GetQuotePage: React.FC = () => {
             {/* Breadcrumb */}
             <div className="flex items-center justify-center gap-2 text-slate-400 text-xs mb-6">
               <Link to="/" className="hover:text-white transition-colors">
-                Home
+                {t("common:nav.home")}
               </Link>
               <ChevronRight size={12} />
-              <span className="text-white">Get Quote</span>
+              <span className="text-white">{t("hero.breadcrumbCurrent")}</span>
             </div>
 
             {/* Section label */}
             <div className="flex items-center justify-center gap-2 mb-6">
               <div className="w-6 h-0.5 bg-brand-red" />
               <span className="text-brand-red text-xs font-semibold uppercase tracking-[0.25em]">
-                Request a Quote
+                {t("hero.sectionLabel")}
               </span>
               <div className="w-6 h-0.5 bg-brand-red" />
             </div>
 
             {/* Two-line heading */}
             <h1 className="font-display text-4xl md:text-5xl font-black text-white leading-tight mb-2">
-              Pricing Tailored to
+              {t("hero.headingLine1")}
             </h1>
             <h1 className="font-display text-4xl md:text-5xl font-black text-brand-red leading-tight mb-6">
-              Your Requirement.
+              {t("hero.headingLine2")}
             </h1>
 
             <p className="text-slate-400 text-base leading-relaxed max-w-2xl mx-auto">
-              Share your product needs and application details. Our team will
-              get back to you with the most suitable solution and
-              project-specific pricing.
+              {t("hero.description")}
             </p>
           </MotionDiv>
         </div>
@@ -139,28 +139,36 @@ const GetQuotePage: React.FC = () => {
       <section className="py-12 bg-white border-b border-slate-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
-            {[
-              { icon: <Clock size={18} />, text: "24hr Response" },
-              { icon: <ShieldCheck size={18} />, text: "SGS Tested Products" },
-              { icon: <Award size={18} />, text: "Project Pricing Support" },
-              { icon: <CheckCircle2 size={18} />, text: "Application Advice" },
-            ].map((item, idx) => (
-              <MotionDiv
-                key={idx}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.4, delay: idx * 0.1 }}
-                className="flex items-center justify-center gap-3"
-              >
-                <div className="w-9 h-9 bg-brand-red/10 rounded-xl flex items-center justify-center text-brand-red shrink-0">
-                  {item.icon}
-                </div>
-                <span className="text-xs font-semibold uppercase tracking-widest text-slate-500 leading-tight">
-                  {item.text}
-                </span>
-              </MotionDiv>
-            ))}
+            {Object.entries(
+              t("trustStrip", { returnObjects: true }) as Record<
+                string,
+                string
+              >,
+            ).map(([key, text], idx) => {
+              const icons: Record<string, React.ReactNode> = {
+                response: <Clock size={18} />,
+                sgsTested: <ShieldCheck size={18} />,
+                pricingSupport: <Award size={18} />,
+                applicationAdvice: <CheckCircle2 size={18} />,
+              };
+              return (
+                <MotionDiv
+                  key={key}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.4, delay: idx * 0.1 }}
+                  className="flex items-center justify-center gap-3"
+                >
+                  <div className="w-9 h-9 bg-brand-red/10 rounded-xl flex items-center justify-center text-brand-red shrink-0">
+                    {icons[key]}
+                  </div>
+                  <span className="text-xs font-semibold uppercase tracking-widest text-slate-500 leading-tight">
+                    {text}
+                  </span>
+                </MotionDiv>
+              );
+            })}
           </div>
         </div>
       </section>
@@ -179,19 +187,18 @@ const GetQuotePage: React.FC = () => {
             <div className="flex items-center justify-center gap-2 mb-4">
               <div className="w-6 h-0.5 bg-brand-red" />
               <span className="text-brand-red text-xs font-semibold uppercase tracking-[0.25em]">
-                Get Started
+                {t("form.sectionLabel")}
               </span>
               <div className="w-6 h-0.5 bg-brand-red" />
             </div>
             <h2 className="font-display text-3xl md:text-4xl font-black text-slate-900 leading-tight mb-2">
-              Tell Us Your
+              {t("form.headingLine1")}
             </h2>
             <h2 className="font-display text-3xl md:text-4xl font-black text-brand-red leading-tight mb-6">
-              Requirement.
+              {t("form.headingLine2")}
             </h2>
             <p className="text-slate-500 text-sm leading-relaxed">
-              Fill in the form below and our technical sales team will prepare a
-              customised quote for your project.
+              {t("form.description")}
             </p>
           </MotionDiv>
 
@@ -216,18 +223,16 @@ const GetQuotePage: React.FC = () => {
                     <CheckCircle2 className="text-green-500" size={32} />
                   </div>
                   <h3 className="font-display text-2xl font-black text-slate-900 mb-2">
-                    Quote Requested!
+                    {t("form.success.title")}
                   </h3>
                   <p className="text-slate-500 text-sm leading-relaxed max-w-md mx-auto mb-8">
-                    Thank you for your interest in Fixoboard. Our technical
-                    sales team will review your requirement and contact you
-                    within 24 hours.
+                    {t("form.success.description")}
                   </p>
                   <Link
                     to="/products"
                     className="inline-flex items-center gap-2 text-sm font-semibold text-brand-blue hover:gap-4 transition-all duration-200"
                   >
-                    Continue Browsing Products <ArrowRight size={15} />
+                    {t("form.sucess.continueLink")} <ArrowRight size={15} />
                   </Link>
                 </MotionDiv>
               ) : (
@@ -238,7 +243,7 @@ const GetQuotePage: React.FC = () => {
                   {/* Full Name */}
                   <div className="space-y-2">
                     <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                      Full Name *
+                      {t("form.labels.fullName")}
                     </label>
                     <input
                       required
@@ -246,7 +251,7 @@ const GetQuotePage: React.FC = () => {
                       name="fullName"
                       value={quoteData.fullName}
                       onChange={handleQuoteChange}
-                      placeholder="First Last"
+                      placeholder={t("form.placeholders.fullName")}
                       className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm
                            focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
                            transition-all"
@@ -256,14 +261,14 @@ const GetQuotePage: React.FC = () => {
                   {/* Company */}
                   <div className="space-y-2">
                     <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                      Company Name
+                      {t("form.labels.companyName")}
                     </label>
                     <input
                       type="text"
                       name="companyName"
                       value={quoteData.companyName}
                       onChange={handleQuoteChange}
-                      placeholder="Your business name"
+                      placeholder={t("form.placeholders.companyName")}
                       className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm
                            focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
                            transition-all"
@@ -273,7 +278,7 @@ const GetQuotePage: React.FC = () => {
                   {/* Email */}
                   <div className="space-y-2">
                     <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                      Email Address *
+                      {t("form.labels.email")}
                     </label>
                     <input
                       required
@@ -281,7 +286,7 @@ const GetQuotePage: React.FC = () => {
                       name="email"
                       value={quoteData.email}
                       onChange={handleQuoteChange}
-                      placeholder="name@company.com"
+                      placeholder={t("form.placeholders.email")}
                       className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm
                            focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
                            transition-all"
@@ -291,7 +296,7 @@ const GetQuotePage: React.FC = () => {
                   {/* Phone */}
                   <div className="space-y-2">
                     <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                      Phone Number *
+                      {t("form.labels.phone")}
                     </label>
                     <input
                       required
@@ -299,7 +304,7 @@ const GetQuotePage: React.FC = () => {
                       name="phone"
                       value={quoteData.phone}
                       onChange={handleQuoteChange}
-                      placeholder="+91 XXXXX XXXXX"
+                      placeholder={t("form.placeholders.phone")}
                       className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm
                            focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
                            transition-all"
@@ -309,7 +314,7 @@ const GetQuotePage: React.FC = () => {
                   {/* Product Category */}
                   <div className="space-y-2">
                     <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                      Product Category *
+                      {t("form.labels.productCategory")}
                     </label>
                     <div className="relative">
                       <select
@@ -321,13 +326,23 @@ const GetQuotePage: React.FC = () => {
                              focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
                              transition-all appearance-none pr-10 text-slate-700"
                       >
-                        <option value="">Select Category</option>
-                        <option value="pvc-wpc-ply">PVC / WPC Ply</option>
-                        <option value="wpc-door">WPC Door</option>
-                        <option value="prelaminate-ply">Prelaminate Ply</option>
-                        <option value="wpc-door-frames">WPC Door Frames</option>
+                        <option value="">
+                          {t("form.selectPlaceholders.productCategory")}
+                        </option>
+                        <option value="pvc-wpc-ply">
+                          {t("form.productCategoryOptions.pvcWpcPly")}
+                        </option>
+                        <option value="wpc-door">
+                          {t("form.productCategoryOptions.wpcDoor")}
+                        </option>
+                        <option value="prelaminate-ply">
+                          {t("form.productCategoryOptions.prelaminatePly")}
+                        </option>
+                        <option value="wpc-door-frames">
+                          {t("form.productCategoryOptions.wpcDoorFrames")}
+                        </option>
                         <option value="pvc-marble-sheets">
-                          PVC Marble Sheets
+                          {t("form.productCategoryOptions.pvcMarbleSheets")}
                         </option>
                       </select>
                       <ChevronDown
@@ -340,7 +355,7 @@ const GetQuotePage: React.FC = () => {
                   {/* Application */}
                   <div className="space-y-2">
                     <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                      Application *
+                      {t("form.labels.application")}
                     </label>
                     <div className="relative">
                       <select
@@ -352,16 +367,30 @@ const GetQuotePage: React.FC = () => {
                              focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
                              transition-all appearance-none pr-10 text-slate-700"
                       >
-                        <option value="">Select Application</option>
-                        <option value="kitchen">Kitchen</option>
-                        <option value="wardrobe">Wardrobe & Cabinet</option>
-                        <option value="office">Office</option>
-                        <option value="grills">WPC Grills</option>
-                        <option value="3d-panels">3D Wall Panels</option>
-                        <option value="shuttering">
-                          Shuttering & Centering
+                        <option value="">
+                          {t("form.selectPlaceholders.application")}
                         </option>
-                        <option value="other">Other</option>
+                        <option value="kitchen">
+                          {t("form.applicationOptions.kitchen")}
+                        </option>
+                        <option value="wardrobe">
+                          {t("form.applicationOptions.wardrobe")}
+                        </option>
+                        <option value="office">
+                          {t("form.applicationOptions.office")}
+                        </option>
+                        <option value="grills">
+                          {t("form.applicationOptions.grills")}
+                        </option>
+                        <option value="3d-panels">
+                          {t("form.applicationOptions.threeDPanels")}
+                        </option>
+                        <option value="shuttering">
+                          {t("form.applicationOptions.shuttering")}
+                        </option>
+                        <option value="other">
+                          {t("form.applicationOptions.other")}
+                        </option>
                       </select>
                       <ChevronDown
                         className="absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 pointer-events-none"
@@ -373,14 +402,14 @@ const GetQuotePage: React.FC = () => {
                   {/* Quantity */}
                   <div className="space-y-2">
                     <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                      Quantity Requirement
+                      {t("form.labels.quantity")}
                     </label>
                     <input
                       type="text"
                       name="quantity"
                       value={quoteData.quantity}
                       onChange={handleQuoteChange}
-                      placeholder="e.g. 100 Sheets / 20 Doors"
+                      placeholder={t("form.placeholders.quantity")}
                       className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm
                            focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
                            transition-all"
@@ -390,14 +419,14 @@ const GetQuotePage: React.FC = () => {
                   {/* Thickness */}
                   <div className="space-y-2">
                     <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                      Thickness / Size (Optional)
+                      {t("form.labels.thicknessSize")}
                     </label>
                     <input
                       type="text"
                       name="thicknessSize"
                       value={quoteData.thicknessSize}
                       onChange={handleQuoteChange}
-                      placeholder="e.g. 18mm, 8x4ft"
+                      placeholder={t("form.placeholders.thicknessSize")}
                       className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm
                            focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
                            transition-all"
@@ -407,14 +436,14 @@ const GetQuotePage: React.FC = () => {
                   {/* Message */}
                   <div className="md:col-span-2 space-y-2">
                     <label className="text-[10px] font-semibold uppercase tracking-widest text-slate-400">
-                      Project Message / Requirements
+                      {t("form.labels.message")}
                     </label>
                     <textarea
                       rows={4}
                       name="message"
                       value={quoteData.message}
                       onChange={handleQuoteChange}
-                      placeholder="Tell us more about your project timeline, location, or any specific requirements..."
+                      placeholder={t("form.placeholders.message")}
                       className="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-sm
                            focus:outline-none focus:ring-2 focus:ring-brand-blue/40 focus:border-brand-blue
                            transition-all resize-none"
@@ -437,10 +466,10 @@ const GetQuotePage: React.FC = () => {
                            transition-all hover:scale-[1.02] shadow-lg shadow-brand-red/20"
                     >
                       {formStatus === "submitting" ? (
-                        "Processing..."
+                        t("form.submittingButton")
                       ) : (
                         <>
-                          Request Quote <Send size={15} />
+                          {t("form.submitButton")} <Send size={15} />
                         </>
                       )}
                     </button>
@@ -466,83 +495,73 @@ const GetQuotePage: React.FC = () => {
             <div className="flex items-center justify-center gap-2 mb-4">
               <div className="w-6 h-0.5 bg-brand-blue" />
               <span className="text-brand-blue text-xs font-semibold uppercase tracking-[0.25em]">
-                Our Process
+                {t("process.sectionLabel")}
               </span>
               <div className="w-6 h-0.5 bg-brand-blue" />
             </div>
             <h2 className="font-display text-3xl md:text-4xl font-black text-slate-900 leading-tight mb-2">
-              What Happens After
+              {t("process.headingLine1")}
             </h2>
             <h2 className="font-display text-3xl md:text-4xl font-black text-brand-red leading-tight">
-              You Submit?
+              {t("process.headingLine2")}
             </h2>
           </MotionDiv>
 
           {/* Steps grid */}
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {[
-              {
-                icon: <ClipboardList size={28} />,
-                step: "01",
-                title: "Internal Review",
-                desc: "Our team reviews your specific material requirements and project scope.",
-              },
-              {
-                icon: <Factory size={28} />,
-                step: "02",
-                title: "Suitability Check",
-                desc: "We ensure the chosen specs and grade match your application perfectly.",
-              },
-              {
-                icon: <ShieldCheck size={28} />,
-                step: "03",
-                title: "Pricing Draft",
-                desc: "We calculate bulk and project pricing based on quantity and availability.",
-              },
-              {
-                icon: <Phone size={28} />,
-                step: "04",
-                title: "Direct Contact",
-                desc: "A technical sales expert reaches out with the final tailored offer.",
-              },
-            ].map((item, idx) => (
-              <MotionDiv
-                key={idx}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: idx * 0.1 }}
-                className="group"
-              >
-                <div
-                  className="p-8 bg-slate-50 rounded-2xl border border-slate-100
-                          hover:shadow-lg hover:border-brand-blue/20
-                          transition-all duration-300 h-full"
+            {(
+              t("process.steps", { returnObjects: true }) as {
+                key: string;
+                step: string;
+                title: string;
+                desc: string;
+              }[]
+            ).map((item, idx) => {
+              const icons: Record<string, React.ReactNode> = {
+                review: <ClipboardList size={28} />,
+                suitability: <Factory size={28} />,
+                pricing: <ShieldCheck size={28} />,
+                contact: <Phone size={28} />,
+              };
+              return (
+                <MotionDiv
+                  key={item.key}
+                  initial={{ opacity: 0, y: 20 }}
+                  whileInView={{ opacity: 1, y: 0 }}
+                  viewport={{ once: true }}
+                  transition={{ duration: 0.5, delay: idx * 0.1 }}
+                  className="group"
                 >
-                  {/* Step number */}
-                  <span className="text-[10px] font-semibold uppercase tracking-widest text-brand-red mb-4 block">
-                    Step {item.step}
-                  </span>
-
-                  {/* Icon */}
                   <div
-                    className="w-12 h-12 bg-brand-blue/10 rounded-xl flex items-center justify-center
-                            text-brand-blue mb-6 group-hover:bg-brand-blue group-hover:text-white
-                            transition-all duration-300"
+                    className="p-8 bg-slate-50 rounded-2xl border border-slate-100
+                            hover:shadow-lg hover:border-brand-blue/20
+                            transition-all duration-300 h-full"
                   >
-                    {item.icon}
-                  </div>
+                    {/* Step number */}
+                    <span className="text-[10px] font-semibold uppercase tracking-widest text-brand-red mb-4 block">
+                      {t("process.stepLabel")} {item.step}
+                    </span>
 
-                  {/* Text */}
-                  <h3 className="font-display text-lg font-black text-slate-900 mb-3">
-                    {item.title}
-                  </h3>
-                  <p className="text-slate-500 text-sm leading-relaxed">
-                    {item.desc}
-                  </p>
-                </div>
-              </MotionDiv>
-            ))}
+                    {/* Icon */}
+                    <div
+                      className="w-12 h-12 bg-brand-blue/10 rounded-xl flex items-center justify-center
+                              text-brand-blue mb-6 group-hover:bg-brand-blue group-hover:text-white
+                              transition-all duration-300"
+                    >
+                      {icons[item.key]}
+                    </div>
+
+                    {/* Text */}
+                    <h3 className="font-display text-lg font-black text-slate-900 mb-3">
+                      {item.title}
+                    </h3>
+                    <p className="text-slate-500 text-sm leading-relaxed">
+                      {item.desc}
+                    </p>
+                  </div>
+                </MotionDiv>
+              );
+            })}
           </div>
         </div>
       </section>
@@ -560,15 +579,15 @@ const GetQuotePage: React.FC = () => {
             <div className="flex items-center justify-center gap-2 mb-4">
               <div className="w-6 h-0.5 bg-brand-red" />
               <span className="text-brand-red text-xs font-semibold uppercase tracking-[0.25em]">
-                Contact Us
+                {t("assistance.sectionLabel")}
               </span>
               <div className="w-6 h-0.5 bg-brand-red" />
             </div>
             <h2 className="font-display text-3xl md:text-4xl font-black text-slate-900 leading-tight mb-2">
-              Need Immediate
+              {t("assistance.headingLine1")}
             </h2>
             <h2 className="font-display text-3xl md:text-4xl font-black text-brand-red leading-tight">
-              Assistance?
+              {t("assistance.headingLine2")}
             </h2>
           </MotionDiv>
 
@@ -596,7 +615,7 @@ const GetQuotePage: React.FC = () => {
                 </div>
                 <div>
                   <span className="block text-[10px] font-semibold uppercase tracking-widest text-slate-400 mb-1">
-                    Call Technical Sales
+                    {t("assistance.phoneCard.label")}
                   </span>
                   <span className="font-display font-black text-slate-900 text-lg">
                     +91 99303 49472
@@ -607,7 +626,7 @@ const GetQuotePage: React.FC = () => {
 
             {/* Divider */}
             <span className="text-slate-300 font-semibold hidden md:block">
-              or
+              {t("assistance.orDivider")}
             </span>
 
             {/* Email */}
@@ -633,7 +652,7 @@ const GetQuotePage: React.FC = () => {
                 </div>
                 <div>
                   <span className="block text-[10px] font-semibold uppercase tracking-widest text-slate-400 mb-1">
-                    Direct Email
+                    {t("assistance.emailCard.label")}
                   </span>
                   <span className="font-display font-black text-slate-900 text-lg">
                     info@fixoboard.com
@@ -648,29 +667,44 @@ const GetQuotePage: React.FC = () => {
       {/* ── SECTION 6: TRUST SIGNAL STRIP ── */}
       <section className="py-12 bg-brand-dark">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <MotionDiv
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="flex flex-wrap justify-between items-center gap-8
+          <section className="py-12 bg-brand-dark">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+              <MotionDiv
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.6 }}
+                className="flex flex-wrap justify-between items-center gap-8
                  opacity-50 grayscale hover:grayscale-0 hover:opacity-100
                  transition-all duration-700"
-          >
-            {[
-              { icon: <CheckCircle2 size={16} />, text: "SGS Certified" },
-              { icon: <CheckCircle2 size={16} />, text: "100% Lead-Free" },
-              { icon: <Globe size={16} />, text: "Pan-India Distribution" },
-              { icon: <HistoryIcon size={16} />, text: "30+ Years Legacy" },
-            ].map((item, idx) => (
-              <div key={idx} className="flex items-center gap-2 text-white">
-                <span className="text-brand-red">{item.icon}</span>
-                <span className="text-[10px] font-semibold uppercase tracking-[0.2em]">
-                  {item.text}
-                </span>
-              </div>
-            ))}
-          </MotionDiv>
+              >
+                {Object.entries(
+                  t("trustSignals", { returnObjects: true }) as Record<
+                    string,
+                    string
+                  >,
+                ).map(([key, text]) => {
+                  const icons: Record<string, React.ReactNode> = {
+                    sgsCertified: <CheckCircle2 size={16} />,
+                    leadFree: <CheckCircle2 size={16} />,
+                    panIndia: <Globe size={16} />,
+                    legacy: <HistoryIcon size={16} />,
+                  };
+                  return (
+                    <div
+                      key={key}
+                      className="flex items-center gap-2 text-white"
+                    >
+                      <span className="text-brand-red">{icons[key]}</span>
+                      <span className="text-[10px] font-semibold uppercase tracking-[0.2em]">
+                        {text}
+                      </span>
+                    </div>
+                  );
+                })}
+              </MotionDiv>
+            </div>
+          </section>
         </div>
       </section>
     </div>
