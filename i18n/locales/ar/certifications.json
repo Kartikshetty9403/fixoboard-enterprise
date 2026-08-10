@@ -1,0 +1,182 @@
+{
+  "hero": {
+    "breadcrumbCurrent": "Certifications",
+    "sectionLabel": "Quality Assurance",
+    "headingLine1": "Tested. Certified.",
+    "headingLine2": "Trusted Worldwide.",
+    "description": "Fixoboard PVC / WPC products are independently tested by globally recognized laboratories to ensure safety, durability, and international quality standards.",
+    "pills": {
+      "sgs": "SGS Certified",
+      "astm": "ASTM Standards",
+      "iso": "ISO Compliant",
+      "leadFree": "Lead-Free"
+    }
+  },
+  "overview": {
+    "sectionLabel": "Compliance Overview",
+    "headingLine1": "Independently Tested.",
+    "headingLine2": "Internationally Compliant.",
+    "cards": {
+      "mechanical": {
+        "title": "Mechanical Strength",
+        "desc": "High-load performance tested under extreme pressure."
+      },
+      "fire": {
+        "title": "Fire Safety",
+        "desc": "Self-extinguishing materials certified for safety."
+      },
+      "electrical": {
+        "title": "Electrical Safety",
+        "desc": "Excellent dielectric strength for safe installations."
+      },
+      "thermal": {
+        "title": "Thermal Stability",
+        "desc": "Maintains structural integrity in varying temperatures."
+      },
+      "structural": {
+        "title": "Structural Integrity",
+        "desc": "Superior density and bonding for long-term use."
+      }
+    }
+  },
+  "featured": {
+    "report": {
+      "sectionLabel": "Primary Report",
+      "headingLine1": "SGS Test",
+      "headingLine2": "Report.",
+      "labels": {
+        "testingAgency": "Testing Agency",
+        "reportNo": "Report No.",
+        "standard": "Standard"
+      },
+      "cta": "View Full Report"
+    },
+    "results": {
+      "sectionLabel": "Test Results",
+      "headingLine1": "Key Performance",
+      "headingLine2": "Metrics.",
+      "description": "Independently verified laboratory results for FixoBoard PVC/WPC Ply."
+    },
+    "accordion": {
+      "labels": {
+        "result": "Test Result",
+        "meaning": "What It Means"
+      },
+      "items": {
+        "impactStrength": {
+          "title": "Impact Strength",
+          "test": "Charpy Notched Impact Strength Test",
+          "explanation": "Demonstrates the board's ability to withstand sudden impact without brittle failure, ensuring durability during installation and use."
+        },
+        "heatResistance": {
+          "title": "Heat Resistance",
+          "test": "Deflection Temperature Under Load",
+          "explanation": "Confirms thermal stability under load, making the product suitable for kitchens, interiors, and warm environments."
+        },
+        "electricalInsulation": {
+          "title": "Electrical Insulation",
+          "test": "Dielectric Breakdown Voltage & Strength",
+          "explanation": "Indicates strong electrical insulation properties, enhancing safety in residential and commercial installations."
+        },
+        "flexuralProperties": {
+          "title": "Flexural Properties",
+          "test": "Flexural Strength & Modulus",
+          "explanation": "Shows excellent load-bearing capacity and stiffness, ensuring structural reliability under bending stress."
+        },
+        "fireBehavior": {
+          "title": "Fire Behavior",
+          "test": "Horizontal Burning Test",
+          "explanation": "Confirms fire resistance and self-extinguishing behavior, significantly improving safety in interior applications."
+        },
+        "fallingWeightImpact": {
+          "title": "Falling Weight Impact",
+          "test": "Striker Impacted By A Falling Weight",
+          "explanation": "Demonstrates high resistance against sudden heavy impact loads, proving material toughness."
+        },
+        "tensileProperties": {
+          "title": "Tensile Properties",
+          "test": "Tensile Modulus & Strength",
+          "explanation": "Confirms material flexibility and strength balance, preventing cracking and breakage during stress."
+        },
+        "screwWithdrawal": {
+          "title": "Screw Withdrawal Resistance",
+          "test": "Resistance to Screw Withdrawal",
+          "explanation": "Ensures excellent screw-holding capacity, making the product highly reliable and carpenter-friendly."
+        }
+      }
+    }
+  },
+  "otherCerts": {
+    "sectionLabel": "Additional Evidence",
+    "headingLine1": "Other Test",
+    "headingLine2": "Certificates.",
+    "verifiedBy": "Verified by {{body}}",
+    "actions": {
+      "view": "View",
+      "pdf": "PDF"
+    },
+    "cards": {
+      "tensileStrength": {
+        "title": "Tensile Strength Report",
+        "body": "SGS India",
+        "type": "Mechanical"
+      },
+      "fireSafety": {
+        "title": "Fire Safety (HB) Report",
+        "body": "ASTM Labs",
+        "type": "Safety"
+      },
+      "leadFree": {
+        "title": "Lead-Free Validation",
+        "body": "Third Party QC",
+        "type": "Health"
+      },
+      "screwHolding": {
+        "title": "Screw Holding Capacity",
+        "body": "In-House QC",
+        "type": "Industrial"
+      },
+      "electricalInsulation": {
+        "title": "Electrical Insulation",
+        "body": "SGS India",
+        "type": "Safety"
+      },
+      "heatDeflection": {
+        "title": "Heat Deflection (HDT)",
+        "body": "SGS Labs",
+        "type": "Thermal"
+      }
+    }
+  },
+  "whyMatters": {
+    "sectionLabel": "Why It Matters",
+    "headingLine1": "Why These Certifications",
+    "headingLine2": "Matter.",
+    "cards": {
+      "saferInteriors": {
+        "title": "Safer Interiors",
+        "desc": "Lead-free and fire-resistant certifications ensure a healthy and safe environment for occupants."
+      },
+      "longerLifespan": {
+        "title": "Longer Lifespan",
+        "desc": "Mechanical strength tests guarantee that the product won't warp, crack, or rot over decades."
+      },
+      "architecturalTrust": {
+        "title": "Architectural Trust",
+        "desc": "Standardized data allows architects to specify Fixoboard with scientific confidence."
+      },
+      "globalCompliance": {
+        "title": "Global Compliance",
+        "desc": "Our ASTM and SGS testing ensures compatibility with international building codes and standards."
+      }
+    }
+  },
+  "cta": {
+    "sectionLabel": "Get Started",
+    "headingLine1": "Ready for Certified,",
+    "headingLine2": "Future-Ready Materials?",
+    "description": "Download our full test reports or speak directly with our technical team to specify Fixoboard with confidence.",
+    "primaryButton": "Contact Technical Team",
+    "secondaryButton": "Download All Certificates"
+  }
+}

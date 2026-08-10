@@ -45,19 +45,23 @@ const HomePage: React.FC = () => {
     <div className="overflow-hidden bg-white">
       {/* 1. HERO SECTION */}
       <section className="relative min-h-screen flex items-center bg-brand-dark text-white">
-        {/* Background image with overlay */}
+        {/* Background video with overlay */}
         <div className="absolute inset-0">
-          <img
-            src="https://images.unsplash.com/photo-1518005020453-1bb7446ef47c?auto=format&fit=crop&q=80&w=2070"
-            alt="Advanced Manufacturing"
-            className="w-full h-full object-cover opacity-10"
-          />
+          <video
+            autoPlay
+            muted
+            loop
+            playsInline
+            className="w-full h-full object-cover opacity-30"
+          >
+            <source src="/assets/video/hero-bg.mp4" type="video/mp4" />
+          </video>
           {/* 
-      Two-layer gradient:
-      Left side is solid dark (text lives here)
-      Right side fades to transparent (image shows through)
-    */}
-          <div className="absolute inset-0 bg-gradient-to-r from-brand-dark via-brand-dark/90 to-brand-dark/40" />
+           Two-layer gradient:
+           Left side is solid dark (text lives here)
+           Right side fades to transparent (image shows through)
+        */}
+          <div className="absolute inset-0 bg-gradient-to-r from-brand-dark/70 via-brand-dark/60 to-brand-dark/20" />
 
           {/* Subtle blue accent glow — bottom left */}
           <div className="absolute bottom-0 left-0 w-[600px] h-[400px] bg-brand-blue/10 blur-[120px] rounded-full" />
@@ -83,7 +87,7 @@ const HomePage: React.FC = () => {
           Heading hierarchy:
           Line 1 — white, lighter weight = context
           Line 2 — brand-red, heavier = the hero statement
-        */}
+            */}
               <h1 className="font-display mb-6">
                 <span className="block text-3xl md:text-4xl lg:text-5xl font-bold text-slate-300 leading-tight">
                   {t("hero.headingLine1")}
@@ -105,10 +109,10 @@ const HomePage: React.FC = () => {
               </p>
 
               {/* 
-          Two CTAs:
-          Primary = solid brand-red (main action)
-          Secondary = outlined ghost (secondary action)
-        */}
+               Two CTAs:
+               Primary = solid brand-red (main action)
+               Secondary = outlined ghost (secondary action)
+            */}
               <div className="flex flex-wrap gap-4">
                 <Link
                   to="/products"
@@ -119,7 +123,9 @@ const HomePage: React.FC = () => {
                 </Link>
 
                 <a
-                  href="#"
+                  href="/assets/catalogue/fixoboard-catalogue.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 border border-white/20 hover:border-brand-blue hover:text-brand-blue text-slate-300 px-8 py-4 rounded-xl font-bold text-sm uppercase tracking-wider transition-all"
                 >
                   <FileDown size={16} />
@@ -162,10 +168,10 @@ const HomePage: React.FC = () => {
       {/* 2. BRAND LEGACY & GLOBAL STRENGTH */}
       <section className="bg-white border-b border-slate-100">
         {/* 
-    This is a "stats bar" layout — common on industrial/B2B sites.
-    Instead of floating cards, we use a horizontal strip divided by borders.
-    Much cleaner and takes less vertical space.
-  */}
+         This is a "stats bar" layout — common on industrial/B2B sites.
+         Instead of floating cards, we use a horizontal strip divided by borders.
+         Much cleaner and takes less vertical space.
+       */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 lg:grid-cols-4 divide-y lg:divide-y-0 divide-x-0 lg:divide-x divide-slate-100">
             {[

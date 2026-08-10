@@ -1,0 +1,292 @@
+{
+  "catalog": {
+    "label": "Product Catalog",
+    "headingLine1": "Our Product",
+    "headingLine2": "Range.",
+    "description": "Explore our comprehensive range of high-performance PVC and WPC materials engineered for structural integrity and environmental sustainability.",
+    "searchPlaceholder": "Search products or specs...",
+    "filter": "Filter"
+  },
+  "features": {
+    "label": "Technical Data Hub",
+    "headingLine1": "Why Choose",
+    "headingLine2": "Fixoboard?",
+    "description": "Industrial performance metrics that explain why Fixoboard is the definitive substitute for traditional plywood and MDF.",
+    "groups": {
+      "coreResilience": {
+        "title": "Core Resilience",
+        "termiteProof": {
+          "title": "Termite Proof",
+          "desc": "Naturally resistant to biological decay and all types of pests without toxic chemical treatments."
+        },
+        "waterProof": {
+          "title": "Water Proof",
+          "desc": "Guarantees zero symptoms of delamination, swelling, or water damage even if submerged."
+        },
+        "fireResistant": {
+          "title": "Fire Resistant",
+          "desc": "Self-extinguishing properties that ensure structural safety in high-risk zones like kitchens."
+        }
+      },
+      "healthSafety": {
+        "title": "Health & Safety",
+        "leadFree": {
+          "title": "100% Lead Free",
+          "desc": "Zero lead content prevents damage to kidneys, liver, and nervous system. Essential for healthcare."
+        },
+        "nonToxic": {
+          "title": "Non-Toxic / Zero Emission",
+          "desc": "VOC-free boards that maintain indoor air quality. 100% recyclable and eco-friendly."
+        },
+        "antiBacterial": {
+          "title": "Anti-Bacterial",
+          "desc": "Anti-fungal and hygienic surface that is easy to sanitize, perfect for kitchens and hospitals."
+        }
+      },
+      "industrialPerformance": {
+        "title": "Industrial Performance",
+        "uvChemical": {
+          "title": "UV & Chemical Resistant",
+          "desc": "Resistant to mild acids, alkalis, and sunlight. Ideal for both interior and exterior use."
+        },
+        "noShrinkage": {
+          "title": "No Shrinkage or Swelling",
+          "desc": "High dimensional stability ensures boards do not warp or expand under varying weather conditions."
+        },
+        "carpenterFriendly": {
+          "title": "Carpenter Friendly",
+          "desc": "Engineered for superior screw-holding. Compatible with standard woodworking tools."
+        }
+      }
+    },
+    "comparison": {
+      "label": "Technical Analysis",
+      "headingLine1": "Performance",
+      "headingLine2": "Comparison.",
+      "table": {
+        "feature": "Feature",
+        "plywood": "Plywood",
+        "mdf": "MDF",
+        "particleBoard": "Particle Board",
+        "fixoboard": "FixoBoard"
+      },
+      "rows": {
+        "termiteProof": "Termite Proof",
+        "waterProof": "100% Water Proof",
+        "leadFree": "Lead Free / Non-Toxic",
+        "fireRetardant": "Fire Retardant",
+        "antiFungal": "Anti-Fungal / Bacterial",
+        "hardness": "Shore D Hardness (50-80)",
+        "recyclable": "100% Recyclable"
+      }
+    }
+  },
+  "shared": {
+    "breadcrumb": {
+      "home": "Home",
+      "products": "Products"
+    },
+    "cta": {
+      "requestPricing": "Request Pricing",
+      "downloadCatalog": "Download Catalog",
+      "getQuote": "Get Quote",
+      "catalogue": "Catalogue"
+    },
+    "leadFreeBadge": {
+      "title": "Lead Free Certified",
+      "desc": "Safe for healthcare & food prep areas"
+    },
+    "comparison": {
+      "label": "Performance Analysis",
+      "headingLine1": "Comparative",
+      "headingLine2": "Performance."
+    },
+    "technicalData": {
+      "label": "Technical Data",
+      "customSizesLabel": "Custom Sizes",
+      "customSizesDesc": "We offer custom cutting and thickness production for project-specific requirements."
+    },
+    "finishes": {
+      "label": "Finishing Options",
+      "headingLine1": "Infinite Finish",
+      "headingLine2": "Possibilities.",
+      "description": "FixoBoard surface acts as a perfect canvas for all traditional and modern finishing techniques.",
+      "items": {
+        "puGloss": "PU Gloss / Matt",
+        "directPaint": "Direct Paint",
+        "digitalPrinting": "Digital Printing",
+        "pvcFoil": "PVC Foil / Laminate"
+      }
+    },
+    "specLabels": {
+      "densityRange": "Density Range",
+      "shoreHardness": "Shore Hardness",
+      "thickness": "Thickness",
+      "standardSize": "Standard Size",
+      "standardSizes": "Standard Sizes",
+      "leadContent": "Lead Content",
+      "construction": "Construction",
+      "designTypes": "Design Types",
+      "finish": "Finish",
+      "durability": "Durability",
+      "weight": "Weight",
+      "application": "Application",
+      "surface": "Surface",
+      "core": "Core",
+      "edges": "Edges",
+      "structure": "Structure",
+      "screwHolding": "Screw Holding",
+      "weathering": "Weathering"
+    }
+  },
+  "pvcWpcPly": {
+    "breadcrumbCurrent": "PVC / WPC Ply",
+    "sectionLabel": "Industrial Grade Boards",
+    "headingLine1": "PVC / WPC",
+    "headingLine2": "Ply.",
+    "description": "A new generation eco-friendly board — highly durable with features superior to traditional plywood. Resistant to weather, moisture, fire, and termites."
+  },
+  "wpcDoors": {
+    "breadcrumbCurrent": "WPC Solid Doors",
+    "sectionLabel": "Industrial Products",
+    "headingLine1": "WPC Solid",
+    "headingLine2": "Doors.",
+    "description": "Plain WPC and CNC-designed doors that are moisture-resistant, warp-free, and termite proof. Maintenance-free aesthetic solution for modern architecture.",
+    "floatingBadge": "Warp-Free for Life",
+    "benefits": {
+      "label": "Technical Benefits",
+      "headingLine1": "Engineered to",
+      "headingLine2": "Last.",
+      "items": {
+        "moistureProof": {
+          "title": "Moisture & Damp Proof",
+          "desc": "Ideal for bathrooms and balconies where traditional wood doors swell or rot."
+        },
+        "warpFree": {
+          "title": "Warp-Free Construction",
+          "desc": "Solid extruded composite material ensures dimensions remain stable for decades."
+        },
+        "termiteProof": {
+          "title": "Termite Proof",
+          "desc": "Naturally resistant to all biological pests without chemical coating."
+        },
+        "designFlexibility": {
+          "title": "Design Flexibility",
+          "desc": "Easily CNC-machined for decorative patterns or surface treatments."
+        }
+      }
+    },
+    "applications": {
+      "label": "Core Use Cases"
+    }
+  },
+  "prelaminatePly": {
+    "breadcrumbCurrent": "Prelaminate WPC Ply",
+    "sectionLabel": "Factory Finished Boards",
+    "headingLine1": "Prelaminate",
+    "headingLine2": "WPC Ply.",
+    "description": "Ready-to-use boards factory-laminated in multiple shades and textures. Eliminates the need for external lamination, saving time and labor cost.",
+    "tags": {
+      "readyToUse": "Ready-to-Use",
+      "scratchResistant": "Scratch Resistant"
+    },
+    "benefits": {
+      "label": "Key Benefits",
+      "headingLine1": "Why Choose",
+      "headingLine2": "Prelaminate?",
+      "items": {
+        "costEfficiency": {
+          "title": "Cost Efficiency",
+          "desc": "Zero labor cost for lamination and zero raw material wastage."
+        },
+        "surfaceDurability": {
+          "title": "Surface Durability",
+          "desc": "High-pressure factory bonding ensures no edge delamination over time."
+        },
+        "designConsistency": {
+          "title": "Design Consistency",
+          "desc": "Uniform shades and patterns across multiple sheets for large projects."
+        },
+        "scratchResistance": {
+          "title": "Scratch Resistance",
+          "desc": "Industrial-grade top coat protects against daily wear and tear."
+        }
+      }
+    },
+    "cta": {
+      "requestShades": "Request Shades"
+    }
+  },
+  "wpcDoorFrames": {
+    "breadcrumbCurrent": "WPC Door Frames",
+    "sectionLabel": "Structural Solutions",
+    "headingLine1": "WPC Door",
+    "headingLine2": "Frames.",
+    "description": "The high-strength replacement for traditional wooden door frames. Termite-proof, moisture-proof, and engineered for high structural stability.",
+    "tags": {
+      "highStability": "High Stability",
+      "easyInstallation": "Easy Installation"
+    },
+    "benefits": {
+      "label": "Key Advantages",
+      "headingLine1": "Better Than",
+      "headingLine2": "Natural Wood.",
+      "items": {
+        "noCracking": {
+          "title": "No Cracking or Splitting",
+          "desc": "Unlike natural wood, WPC profiles do not expand or contract with heat."
+        },
+        "paintable": {
+          "title": "Paintable & Laminatable",
+          "desc": "Smooth surface allows for direct painting or foil lamination to match interiors."
+        },
+        "zeroMaintenance": {
+          "title": "Zero Maintenance",
+          "desc": "Does not require polishing or pest treatments during its entire lifespan."
+        },
+        "screwRetention": {
+          "title": "High Screw Retention",
+          "desc": "Solid composite core ensures hinges remain firm and doors do not sag."
+        }
+      }
+    }
+  },
+  "pvcMarbleSheets": {
+    "breadcrumbCurrent": "PVC Marble Sheets",
+    "sectionLabel": "Interior Decorative",
+    "headingLine1": "PVC Marble",
+    "headingLine2": "Sheets.",
+    "description": "Premium high-gloss wall panels with natural marble aesthetics. Lightweight, moisture-proof, and designed for modern, hygienic interiors.",
+    "tags": {
+      "marbleAesthetics": "Marble Aesthetics",
+      "hygienicFinish": "Hygienic Finish"
+    },
+    "benefits": {
+      "label": "Key Benefits",
+      "headingLine1": "Built for Modern",
+      "headingLine2": "Interiors.",
+      "items": {
+        "lightweight": {
+          "title": "Lightweight Material",
+          "desc": "Easy to handle and install even on vertical walls without heavy structural reinforcement."
+        },
+        "hygienic": {
+          "title": "Hygienic & Anti-Bacterial",
+          "desc": "Non-porous surface prevents bacterial growth. Ideal for hospitals and wet areas."
+        },
+        "quickInstall": {
+          "title": "Quick Installation",
+          "desc": "Directly adhesive-based application on smooth surfaces. No curing time required."
+        },
+        "waterproof": {
+          "title": "Waterproof Performance",
+          "desc": "Perfect for high-moisture zones like bathrooms and kitchens where natural marble may stain."
+        }
+      }
+    },
+    "applications": {
+      "label": "Applications",
+      "text": "Lobbies, Bathrooms, Retail Walls, Elevators, Showrooms."
+    }
+  }
+}

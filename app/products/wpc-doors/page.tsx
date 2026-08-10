@@ -95,9 +95,15 @@ const WPCDoorPage: React.FC = () => {
                 >
                   {t("shared.cta.getQuote")} <ArrowRight size={15} />
                 </Link>
-                <button className="inline-flex items-center gap-2 bg-white/10 border border-white/10 hover:bg-white/20 text-white px-6 py-3 rounded-xl text-sm font-bold uppercase tracking-wider transition-all">
+
+                <a
+                  href="/assets/catalogue/fixoboard-catalogue.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 bg-white/10 border border-white/10 hover:bg-white/20 text-white px-6 py-3 rounded-xl text-sm font-bold uppercase tracking-wider transition-all"
+                >
                   {t("shared.cta.catalogue")}
-                </button>
+                </a>
               </div>
             </MotionDiv>
 

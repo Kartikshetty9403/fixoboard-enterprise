@@ -1,0 +1,473 @@
+{
+  "shared": {
+    "breadcrumb": {
+      "home": "Home",
+      "applications": "Applications"
+    },
+    "recommendedProducts": {
+      "sectionLabel": "Recommended Products",
+      "headingLine1": "Best Boards for"
+    }
+  },
+  "kitchen": {
+    "breadcrumbCurrent": "Kitchen",
+    "sectionLabel": "Modular Kitchen & Storage",
+    "headingLine1": "Kitchen",
+    "headingLine2": "Excellence.",
+    "description": "Industrial grade boards designed to withstand moisture, heat, and high-frequency usage typical in modern modular kitchen systems.",
+    "pills": {
+      "moistureResistant": "Moisture Resistant",
+      "heatTolerant": "Heat Tolerant",
+      "hygienicSurface": "Hygienic Surface",
+      "antiBacterial": "Anti-Bacterial"
+    },
+    "featuresSection": {
+      "sectionLabel": "Built for Kitchens",
+      "headingLine1": "Engineered for",
+      "headingLine2": "Harsh Conditions.",
+      "cards": [
+        {
+          "key": "moisture",
+          "title": "Moisture Resistance",
+          "desc": "Impervious to steam and water exposure near sinks and appliances."
+        },
+        {
+          "key": "hygiene",
+          "title": "Hygienic Finish",
+          "desc": "Anti-bacterial surface that prevents fungal growth in humid cabinets."
+        },
+        {
+          "key": "heat",
+          "title": "Heat Tolerance",
+          "desc": "Stable under ambient kitchen temperatures near ovens and hobs."
+        }
+      ]
+    },
+    "recommendedHeadingLine2": "Your Kitchen.",
+    "swatchSection": {
+      "sectionLabel": "Visual Shade Options",
+      "title": "Finish Palette",
+      "description": "For Prelaminate Ply and factory finishes, choose from our high-gloss and matt palettes.",
+      "ctaLabel": "Request Swatch Catalog",
+      "swatches": [
+        { "key": "pureWhite", "name": "Pure White", "color": "#FFFFFF" },
+        { "key": "sleekGrey", "name": "Sleek Grey", "color": "#94A3B8" },
+        { "key": "modernOak", "name": "Modern Oak", "color": "#B5A08A" },
+        { "key": "ebonyMatt", "name": "Ebony Matt", "color": "#1E293B" }
+      ]
+    }
+  },
+  "doors": {
+    "breadcrumbCurrent": "Doors",
+    "sectionLabel": "Residential & Commercial Doors",
+    "headingLine1": "Entrance",
+    "headingLine2": "Excellence.",
+    "description": "Why settle for wooden doors that rot and warp? WPC doors offer lifetime durability with zero maintenance.",
+    "pills": {
+      "termiteProof": "100% Termite Proof",
+      "moistureGuard": "Moisture Guard",
+      "noWarping": "No Warping",
+      "zeroMaintenance": "Zero Maintenance"
+    },
+    "benefitsSection": {
+      "sectionLabel": "Why WPC Doors",
+      "headingLine1": "Total Protection",
+      "headingLine2": "For Your Entries.",
+      "benefits": [
+        {
+          "key": "termite",
+          "title": "100% Termite Proof",
+          "desc": "Solid WPC material is naturally repellent to all wood-eating pests."
+        },
+        {
+          "key": "moisture",
+          "title": "Lifetime Moisture Guard",
+          "desc": "Ideal for bathroom doors where water exposure is constant."
+        },
+        {
+          "key": "warping",
+          "title": "No Warping or Cracking",
+          "desc": "Unlike natural wood, WPC remains dimensionally stable in all seasons."
+        }
+      ]
+    },
+    "designSection": {
+      "sectionLabel": "Design Possibilities",
+      "headingLine1": "From Minimalist",
+      "headingLine2": "To Ornate.",
+      "cards": [
+        {
+          "key": "plain",
+          "title": "Plain WPC",
+          "desc": "Sleek, modern, and ready for lamination or paint."
+        },
+        {
+          "key": "cnc",
+          "title": "CNC Designed",
+          "desc": "Deep routing for classical or abstract patterns."
+        },
+        {
+          "key": "decorative",
+          "title": "Decorative Finishes",
+          "desc": "Industrial foil bonding for wood-like texture."
+        }
+      ]
+    }
+  },
+  "wardrobe": {
+    "breadcrumbCurrent": "Wardrobe",
+    "sectionLabel": "Living & Commercial Storage",
+    "headingLine1": "Wardrobes &",
+    "headingLine2": "Cabinets.",
+    "description": "Stable, swell-proof, and aesthetic storage solutions for residential and high-traffic commercial projects.",
+    "pills": {
+      "noSwelling": "No Swelling",
+      "leadFree": "Lead-Free",
+      "highScrewHolding": "High Screw Holding",
+      "cleanFinishes": "Clean Finishes"
+    },
+    "useCasesSection": {
+      "sectionLabel": "Where It's Used",
+      "headingLine1": "Storage for Every",
+      "headingLine2": "Space.",
+      "cards": [
+        {
+          "key": "bedrooms",
+          "title": "Bedrooms",
+          "desc": "Sleek, no-maintenance wardrobes that maintain structural integrity for life."
+        },
+        {
+          "key": "bathrooms",
+          "title": "Bathrooms",
+          "desc": "Moisture-proof cabinets that will not swell or delaminate under damp conditions."
+        },
+        {
+          "key": "hotels",
+          "title": "Hotels",
+          "desc": "High-durability storage units designed for heavy use and long-term ROI."
+        }
+      ]
+    },
+    "whyFixoboardSection": {
+      "sectionLabel": "Why FixoBoard",
+      "headingLine1": "Built to Last",
+      "headingLine2": "A Lifetime.",
+      "checklist": [
+        {
+          "key": "noSwelling",
+          "title": "No Swelling",
+          "desc": "Impervious to ambient humidity and direct moisture."
+        },
+        {
+          "key": "leadFree",
+          "title": "Lead Free",
+          "desc": "Non-toxic storage for personal items and clothing."
+        },
+        {
+          "key": "screwHolding",
+          "title": "High Screw Holding",
+          "desc": "Hinges and hardware remain secure after years of use."
+        },
+        {
+          "key": "cleanFinishes",
+          "title": "Clean Finishes",
+          "desc": "Smooth factory-bonded prelaminated surfaces."
+        }
+      ]
+    }
+  },
+  "office": {
+    "breadcrumbCurrent": "Office",
+    "sectionLabel": "Professional Workspaces",
+    "headingLine1": "Office",
+    "headingLine2": "Workstations.",
+    "description": "Modular partitions and workstations designed for acoustic performance and long-term durability.",
+    "pills": {
+      "quickInstall": "Quick Install",
+      "noiseReduction": "Noise Reduction",
+      "leadFree": "Lead-Free",
+      "zeroMaintenance": "Zero Maintenance"
+    },
+    "cornerstoneSection": {
+      "sectionLabel": "Corporate Standard",
+      "headingLine1": "Modern Corporate",
+      "headingLine2": "Standard.",
+      "intro": "Fixoboard products are increasingly specified for corporate fit-outs due to their low maintenance and high dimensional stability.",
+      "miniCards": [
+        {
+          "key": "quickInstall",
+          "title": "Quick Install",
+          "desc": "Easy routing and cutting for modular components."
+        },
+        {
+          "key": "noiseReduction",
+          "title": "Noise Reduction",
+          "desc": "Dense composite material provides better acoustics than thin MDF."
+        }
+      ]
+    },
+    "advantagesSection": {
+      "sectionLabel": "Key Advantages",
+      "headingLine1": "Why Architects",
+      "headingLine2": "Choose Fixoboard.",
+      "items": [
+        { "key": "maintenance", "text": "Zero maintenance requirements." },
+        { "key": "wear", "text": "High resistance to daily wear and tear." },
+        {
+          "key": "cabling",
+          "text": "Compatible with advanced cabling and routing."
+        },
+        {
+          "key": "leadFree",
+          "text": "Lead-free for a healthy work environment."
+        }
+      ]
+    },
+    "suggestedSection": {
+      "sectionLabel": "Suggested Materials",
+      "headingLine2": "Your Office."
+    }
+  },
+  "wpcGrills": {
+    "breadcrumbCurrent": "WPC Grills",
+    "sectionLabel": "Decorative CNC Applications",
+    "headingLine1": "WPC",
+    "headingLine2": "Grills.",
+    "description": "Intricate CNC-cut decorative grills for interior partitions and exterior elevation treatments.",
+    "pills": {
+      "precisionCut": "Precision CNC Cut",
+      "uvResistant": "UV Resistant",
+      "lightweight": "Lightweight",
+      "directFinishing": "Direct Finishing"
+    },
+    "featuresSection": {
+      "sectionLabel": "Aesthetic Flexibility",
+      "headingLine1": "Crafted with",
+      "headingLine2": "Precision.",
+      "cards": [
+        {
+          "key": "cncCutting",
+          "title": "Precision CNC Cutting",
+          "desc": "Easily carve complex geometric or floral patterns with clean edges."
+        },
+        {
+          "key": "lightweight",
+          "title": "Lightweight Structure",
+          "desc": "Reduces load on mounting surfaces compared to metal or stone grills."
+        },
+        {
+          "key": "directFinishing",
+          "title": "Direct Finishing",
+          "desc": "Smooth material ready for high-gloss PU paint or natural wood textures."
+        }
+      ],
+      "statBadge": {
+        "value": "CNC",
+        "label": "Precision Cut"
+      }
+    },
+    "scopeSection": {
+      "sectionLabel": "Interior & Exterior Scope",
+      "headingLine1": "Durable in All",
+      "headingLine2": "Conditions.",
+      "cards": [
+        {
+          "key": "interior",
+          "badge": "Indoor",
+          "title": "Interior Partitions",
+          "desc": "Create airy, elegant dividers in living rooms or office lobbies that allow light while maintaining privacy."
+        },
+        {
+          "key": "exterior",
+          "badge": "Outdoor",
+          "title": "Exterior Elevation",
+          "desc": "UV-resistant WPC grills designed for duct coverings, balcony privacy screens, and modern architectural façades."
+        }
+      ]
+    }
+  },
+  "threeDPanels": {
+    "breadcrumbCurrent": "3D Wall Panels",
+    "sectionLabel": "Decorative Wall Elevation",
+    "headingLine1": "3D Wall Panels",
+    "headingLine2": "For Modern Interiors.",
+    "description": "Textured, moisture-resistant surfaces that add depth and luxury to modern interior wall treatments.",
+    "pills": {
+      "moistureResistant": "Moisture Resistant",
+      "leadFree": "Lead-Free",
+      "easyInstallation": "Easy Installation",
+      "washableSurface": "Washable Surface"
+    },
+    "featuresSection": {
+      "sectionLabel": "Why Choose 3D Panels",
+      "headingLine1": "Surface That Speaks",
+      "headingLine2": "For Itself.",
+      "cards": [
+        {
+          "key": "richPatterns",
+          "title": "Rich Patterns",
+          "desc": "Available in wave, brick, and geometric textures that react beautifully to directional lighting."
+        },
+        {
+          "key": "moistureResistant",
+          "title": "Moisture Resistant",
+          "desc": "Unlike gypsum or wood panels, FixoBoard will not rot or decay in humid environments."
+        },
+        {
+          "key": "easyMaintenance",
+          "title": "Easy Maintenance",
+          "desc": "Washable surface that remains clean and hygienic for years without special treatment."
+        }
+      ]
+    },
+    "detailsSection": {
+      "sectionLabel": "Technical Advantages",
+      "headingLine1": "Built for",
+      "headingLine2": "Longevity.",
+      "checklist": [
+        {
+          "key": "puPaint",
+          "text": "Compatible with PU paint and metallic finishes"
+        },
+        {
+          "key": "zeroShrinkage",
+          "text": "Zero shrinkage ensures joint gaps remain invisible"
+        },
+        {
+          "key": "lightweight",
+          "text": "Lightweight panels for fast wall installation"
+        },
+        {
+          "key": "leadFree",
+          "text": "Non-toxic and Lead-Free for residential interiors"
+        }
+      ],
+      "cta": "Download Pattern Catalog",
+      "statBadge": {
+        "value": "12+",
+        "label": "Pattern Designs"
+      }
+    }
+  },
+  "shuttering": {
+    "breadcrumbCurrent": "Shuttering",
+    "sectionLabel": "Industrial Construction Formwork",
+    "headingLine1": "Shuttering &",
+    "headingLine2": "Centering.",
+    "description": "Revolutionizing concrete construction with high-reusability WPC panels that eliminate water absorption and surface finishing costs.",
+    "pills": {
+      "reuses": "60+ Reuses",
+      "zeroWaterSoak": "Zero Water Soak",
+      "mirrorFinish": "Mirror Finish",
+      "alkaliResistant": "Alkali Resistant"
+    },
+    "featuresSection": {
+      "sectionLabel": "Why WPC for Formwork",
+      "headingLine1": "Built for the",
+      "headingLine2": "Toughest Sites.",
+      "cards": [
+        {
+          "key": "reusability",
+          "title": "High Reusability",
+          "desc": "Superior repetitions (up to 60) in concrete formwork compared to traditional ply."
+        },
+        {
+          "key": "zeroWaterSoak",
+          "title": "Zero Water Soak",
+          "desc": "Maintains weight and dimensions as it does not absorb water from concrete mix."
+        },
+        {
+          "key": "mirrorFinish",
+          "title": "Mirror Finish",
+          "desc": "Leaves a smooth, paint-ready concrete surface that requires zero extra plastering."
+        }
+      ]
+    },
+    "technicalSection": {
+      "sectionLabel": "Technical Superiority",
+      "headingLine1": "Where Traditional",
+      "headingLine2": "Plywood Fails.",
+      "description": "Standard construction plywood fails due to delamination. FixoBoard WPC panels remain structurally sound after multiple cycles.",
+      "checklist": [
+        {
+          "key": "alkaliResistant",
+          "text": "Alkali & Corrosion Resistant"
+        },
+        {
+          "key": "easyRemoval",
+          "text": "Easy Nail & Screw Removal"
+        },
+        {
+          "key": "zeroMaintenance",
+          "text": "Zero Maintenance Requirement"
+        }
+      ]
+    }
+  },
+  "other": {
+    "breadcrumbCurrent": "Other",
+    "sectionLabel": "Industrial Versatility",
+    "headingLine1": "Beyond",
+    "headingLine2": "The Traditional.",
+    "description": "From retail to critical healthcare environments, Fixoboard provides the necessary certification and durability for specialized infrastructure.",
+    "pills": {
+      "sgsTested": "SGS Tested",
+      "hospitalGrade": "Hospital Grade",
+      "leadFree": "Lead-Free",
+      "safetyCompliant": "Safety Compliant"
+    },
+    "sectorsSection": {
+      "sectionLabel": "Where We're Used",
+      "headingLine1": "Built for Every",
+      "headingLine2": "Environment.",
+      "cards": [
+        {
+          "key": "retail",
+          "title": "Retail Interiors",
+          "desc": "Durable display units and partitions for high-traffic stores."
+        },
+        {
+          "key": "hospitals",
+          "title": "Hospitals",
+          "desc": "Anti-bacterial and lead-free surfaces essential for clinical zones."
+        },
+        {
+          "key": "schools",
+          "title": "Schools",
+          "desc": "Impact-resistant furniture that withstands intense daily usage."
+        },
+        {
+          "key": "commercial",
+          "title": "Commercial",
+          "desc": "Long-term cladding and utility solutions for public buildings."
+        }
+      ]
+    },
+    "certificationSection": {
+      "sectionLabel": "Certified for Specialized Use",
+      "headingLine1": "Trusted by",
+      "headingLine2": "Critical Industries.",
+      "description": "Fixoboard is often selected for projects requiring strict environmental and safety compliance.",
+      "checklist": [
+        {
+          "key": "sgsTested",
+          "text": "SGS Laboratory Tested"
+        },
+        {
+          "key": "hospitalHygiene",
+          "text": "Hospital-Grade Hygiene"
+        },
+        {
+          "key": "safetyCompliance",
+          "text": "Public Safety Compliance"
+        }
+      ],
+      "consultation": {
+        "sectionLabel": "Expert Consultation",
+        "heading": "Talk to Our Technical Team.",
+        "description": "Discuss your specific institutional requirements with our technical team to identify the right density and shore hardness for your project.",
+        "cta": "Talk to a Tech Expert"
+      }
+    }
+  }
+}

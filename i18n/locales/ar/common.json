@@ -1,3 +1,60 @@
 {
-    "test": "Hello, Fixoboard"
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "products": "Products",
+    "applications": "Applications",
+    "certifications": "Certifications",
+    "gallery": "Gallery",
+    "news": "News",
+    "contact": "Contact",
+    "productsMega": {
+      "features": "Product Features",
+      "pvcWpcPly": "PVC / WPC Ply",
+      "wpcDoors": "WPC Doors",
+      "prelaminatePly": "Prelaminate Ply",
+      "wpcDoorFrames": "WPC Door Frames",
+      "pvcMarbleSheets": "PVC Marble Sheets"
+    },
+    "applicationsMega": {
+      "kitchen": "Modular Kitchen",
+      "doors": "WPC Doors Application",
+      "wardrobe": "Wardrobes & Cabinets",
+      "office": "Office Workstations",
+      "wpcGrills": "WPC Grills",
+      "panels3d": "3D Wall Panels",
+      "shuttering": "Shuttering & Centering",
+      "other": "Other Applications"
+    }
+  },
+  "cta": {
+    "getQuote": "Get Quote",
+    "call": "Call",
+    "email": "Email"
+  },
+  "topbar": {
+    "locations": "Mumbai · Dubai · Silvassa"
+  },
+  "aria": {
+    "toggleMenu": "Toggle menu"
+  },
+
+  "footer": {
+    "tagline": "Atlantic Polymers Pvt. Ltd. is a pioneer in PVC manufacturing for over three decades. Makers of FixoBoard - India's most trusted advanced marine ply.",
+    "productsHeading": "Products Quick Links",
+    "navHeading": "Quick Navigation",
+    "contactHeading": "Contact Information",
+    "downloadCatalogue": "Download Catalogue",
+    "wpcSolidDoors": "WPC Solid Doors",
+    "corporateProfile": "Corporate Profile",
+    "newsUpdates": "News & Updates",
+    "applications": "Applications",
+    "distributorship": "Distributorship",
+    "adminPortal": "Admin Portal",
+    "address": "Sejal Encasa, Office No. 4A, 4th Floor, S.V. Road, Kandivali (West), Mumbai – 400067, Maharashtra, India.",
+    "copyright": "© {{year}} Fixoboard. All rights reserved.",
+    "privacyPolicy": "Privacy Policy",
+    "termsOfService": "Terms of Service",
+    "sitemap": "Sitemap"
+  }
 }
